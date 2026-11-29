@@ -508,6 +508,13 @@
       .disclaimer{ max-width:34rem; font-size:.82rem; }
       @media (max-width: 900px){ .app-grid{ grid-template-columns:1fr 1fr; } }
       @media (max-width: 600px){ .q-grid, .app-grid{ grid-template-columns:1fr; } }
+      .app-grid{ grid-template-columns:repeat(3,1fr); }
+      .app-grid .bento-card{ padding:22px; }
+      .app-grid .bento-card h3{ font-size:1.4rem; }
+      .app-tag{ font-family:var(--font-mono); font-size:.66rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--green); }
+      .app-tag.amber{ color:#8A5A0F; }
+      @media (max-width: 900px){ .app-grid{ grid-template-columns:1fr 1fr; } }
+      @media (max-width: 600px){ .app-grid{ grid-template-columns:1fr; } }
     </style>
   </head>
   <body>
@@ -595,17 +602,18 @@
       <section class="section bento-section" id="applications">
         <div class="wrap">
           <div class="section-head">
-            <h2>Applications across industries</h2>
-            <p>The methods behind these engines can be adapted to help organizations evaluate options, forecast outcomes, consolidate information and automate recurring analysis.</p>
+            <h2>What the engines can do for a small business</h2>
+            <p>The same two engines, set up on your own numbers. A person reviews the results before anyone acts on them.</p>
           </div>
           <div class="app-grid">
-            <article class="bento-card"><h3>Workflow automation</h3><p>Streamline reporting, routing and routine reviews.</p></article>
-            <article class="bento-card"><h3>Operational forecasting</h3><p>Anticipate demand, staffing needs and workloads.</p></article>
-            <article class="bento-card"><h3>Decision support</h3><p>Compare options using consistent criteria.</p></article>
-            <article class="bento-card"><h3>Data consolidation</h3><p>Bring multiple sources into one clear view.</p></article>
-            <article class="bento-card"><h3>AI-assisted analysis</h3><p>Summarize findings and flag exceptions for human review.</p></article>
+            <article class="bento-card"><span class="app-tag">Insight Engine</span><h3>KPI tracking</h3><p>Bring your key numbers into one weekly view, flag what moved, and project where each one is heading.</p></article>
+            <article class="bento-card"><span class="app-tag">Insight Engine</span><h3>Sales &amp; demand forecasting</h3><p>Estimate next week's or next month's orders from your own history, with the reasons shown.</p></article>
+            <article class="bento-card"><span class="app-tag">Insight Engine</span><h3>Inventory &amp; reordering</h3><p>Project when stock will run low so the reorder goes out before the shelf is empty.</p></article>
+            <article class="bento-card"><span class="app-tag">Insight Engine</span><h3>Scheduling &amp; logistics</h3><p>Anticipate busy days, delivery loads and staffing needs so the schedule fits the work.</p></article>
+            <article class="bento-card"><span class="app-tag amber">Consolidation Analyzer</span><h3>Invoices &amp; cash flow</h3><p>Compare invoices, payments and bank records, and surface what is late, missing or mismatched.</p></article>
+            <article class="bento-card"><span class="app-tag amber">Consolidation Analyzer</span><h3>Customer &amp; vendor records</h3><p>Reconcile lists kept in different systems into one clean view, with every difference shown.</p></article>
           </div>
-          <p class="app-note">Each application requires relevant data, configuration and validation for its intended use. <a href="../index.html#contact">Discuss your workflow with us.</a></p>
+          <p class="app-note">These are uses the engines can be configured for, not off-the-shelf features. Each one needs your data, setup and validation before it is relied on. <a href="../index.html#contact">Discuss your workflow with us.</a></p>
         </div>
       </section>
 

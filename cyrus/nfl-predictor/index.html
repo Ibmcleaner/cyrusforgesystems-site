@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/styles.css?v=202611152000">
+<link rel="stylesheet" href="../../assets/styles.css?v=202611291400">
 <style>
 /* Call badges (QB passing yards) */
 .chip-over { background: #E3F1E9; color: #14492F; }
@@ -88,7 +88,7 @@
 <h3>Publication and evaluation</h3>
 <p>The documented schedule runs Wednesday and Friday at 6:45 PM Central. The last projection published before kickoff counts for grading. Grading starts no earlier than 12 hours after kickoff using weekly player statistics; a missing player statistics row when the team played is treated as void under the current rules. The public record begins with 2026 Week 8.</p>
 <h3>Use the example</h3>
-<p>Search for a player or select a tab below. Compare the estimate, benchmark, confidence and the reasons behind each call; a player Cyrus is not calling comes with the reasons for that too. The track record shows recorded outcomes; it does not establish that future predictions will be accurate.</p>
+<p>Search for a player, or read both lists below. Compare the estimate, benchmark, confidence and the reasons behind each call; a player Cyrus is not calling comes with the reasons for that too. The track record shows recorded outcomes; it does not establish that future predictions will be accurate.</p>
 <div class="pred-head"><div><h2>Published player projections</h2></div><div><span class="week-badge" id="week-badge">—</span><span class="updated" id="updated"></span></div></div>
 </section>
   <section class="stat-tiles" aria-label="This week at a glance">
@@ -114,12 +114,8 @@
     <div id="lookup-result" class="lookup-result" hidden></div>
   </section>
 
-  <div class="tabs" role="tablist" aria-label="Market">
-    <button class="tab" role="tab" id="tab-rb" aria-controls="panel-rb" aria-selected="true">RB anytime touchdown</button>
-    <button class="tab" role="tab" id="tab-qb" aria-controls="panel-qb" aria-selected="false" tabindex="-1">QB passing yards</button>
-  </div>
-
-  <section class="panel" id="panel-rb" role="tabpanel" aria-labelledby="tab-rb">
+  <div class="two-up">
+  <section class="panel" id="panel-rb" aria-label="Anytime touchdown projections">
     <div class="panel-head">
       <h2>Anytime touchdown, rushing or receiving</h2>
       <p>Cyrus's chance that each back scores a rushing or receiving touchdown, and the biggest reason behind the call.</p>
@@ -132,7 +128,7 @@
     </div>
   </section>
 
-  <section class="panel" id="panel-qb" role="tabpanel" aria-labelledby="tab-qb" hidden>
+  <section class="panel" id="panel-qb" aria-label="Passing yards projections">
     <div class="panel-head">
       <h2>Passing yards: Cyrus vs the market line</h2>
       <p>Market line at update time; lines move, so check before kickoff.</p>
@@ -145,6 +141,7 @@
       </table>
     </div>
   </section>
+  </div>
 
   <section class="card passed" aria-label="Passed this week">
     <h2>Passed this week</h2>
