@@ -2,7 +2,7 @@
 window.CYRUS_CHRONICLE = {
  "season": 2026,
  "start_week": 8,
- "generated": "Sat Nov 28, 7:40 AM CT",
+ "generated": "Sun Nov 29, 7:40 AM CT",
  "label": "2026 Weeks 8-12",
  "core_tiers": [
   "STRONG",
@@ -448,14 +448,14 @@ window.CYRUS_CHRONICLE = {
    "official": true,
    "status": "partial",
    "rb": {
-    "logged": 12,
-    "picks": 4,
+    "logged": 11,
+    "picks": 5,
     "wins": 4,
-    "losses": 0,
+    "losses": 1,
     "voids": 2,
-    "pending": 6,
-    "win_pct": 1.0,
-    "expected_pct": 0.64075,
+    "pending": 4,
+    "win_pct": 0.8,
+    "expected_pct": 0.6128,
     "core": {
      "logged": 4,
      "picks": 3,
@@ -467,34 +467,34 @@ window.CYRUS_CHRONICLE = {
      "expected_pct": 0.6709999999999999
     },
     "slight": {
-     "logged": 8,
-     "picks": 1,
+     "logged": 7,
+     "picks": 2,
      "wins": 1,
-     "losses": 0,
+     "losses": 1,
      "voids": 2,
-     "pending": 5,
-     "win_pct": 1.0,
-     "expected_pct": 0.55
+     "pending": 3,
+     "win_pct": 0.5,
+     "expected_pct": 0.5255000000000001
     }
    },
    "qb": {
     "logged": 15,
-    "picks": 5,
+    "picks": 6,
     "wins": 3,
-    "losses": 2,
+    "losses": 3,
     "voids": 0,
-    "pending": 10,
-    "win_pct": 0.6,
-    "expected_pct": 0.5594,
+    "pending": 9,
+    "win_pct": 0.5,
+    "expected_pct": 0.5616666666666666,
     "core": {
      "logged": 10,
-     "picks": 4,
+     "picks": 5,
      "wins": 2,
-     "losses": 2,
+     "losses": 3,
      "voids": 0,
-     "pending": 6,
-     "win_pct": 0.5,
-     "expected_pct": 0.5640000000000001
+     "pending": 5,
+     "win_pct": 0.4,
+     "expected_pct": 0.5658000000000001
     },
     "slight": {
      "logged": 5,
@@ -516,25 +516,33 @@ window.CYRUS_CHRONICLE = {
      "commit": "7da1530"
     },
     {
-     "logged": "Fri Nov 27, 6:47 PM CT",
+     "logged": "",
      "day": "Fri",
      "published": "auto",
      "pushed": "Fri Nov 27, 6:47 PM CT",
-     "commit": "0fee178"
+     "commit": "0fee178",
+     "note": "Week 12 card (Fri run, 2026-11-27 CT)"
+    },
+    {
+     "logged": "Sat Nov 28, 6:48 PM CT",
+     "day": "Sat",
+     "published": "auto",
+     "pushed": "Sat Nov 28, 6:48 PM CT",
+     "commit": "f946eee"
     }
    ]
   }
  ],
  "totals": {
   "rb": {
-   "logged": 49,
-   "picks": 38,
+   "logged": 48,
+   "picks": 39,
    "wins": 27,
-   "losses": 11,
+   "losses": 12,
    "voids": 5,
-   "pending": 6,
-   "win_pct": 0.7105263157894737,
-   "expected_pct": 0.6232105263157894,
+   "pending": 4,
+   "win_pct": 0.6923076923076923,
+   "expected_pct": 0.6200769230769231,
    "core": {
     "logged": 28,
     "picks": 25,
@@ -546,34 +554,34 @@ window.CYRUS_CHRONICLE = {
     "expected_pct": 0.6644800000000001
    },
    "slight": {
-    "logged": 21,
-    "picks": 13,
+    "logged": 20,
+    "picks": 14,
     "wins": 8,
-    "losses": 5,
+    "losses": 6,
     "voids": 3,
-    "pending": 5,
-    "win_pct": 0.6153846153846154,
-    "expected_pct": 0.5438461538461539
+    "pending": 3,
+    "win_pct": 0.5714285714285714,
+    "expected_pct": 0.5407857142857143
    }
   },
   "qb": {
    "logged": 89,
-   "picks": 79,
+   "picks": 80,
    "wins": 38,
-   "losses": 41,
+   "losses": 42,
    "voids": 0,
-   "pending": 10,
-   "win_pct": 0.4810126582278481,
-   "expected_pct": 0.555860759493671,
+   "pending": 9,
+   "win_pct": 0.475,
+   "expected_pct": 0.5560750000000001,
    "core": {
     "logged": 64,
-    "picks": 58,
+    "picks": 59,
     "wins": 30,
-    "losses": 28,
+    "losses": 29,
     "voids": 0,
-    "pending": 6,
-    "win_pct": 0.5172413793103449,
-    "expected_pct": 0.5666551724137932
+    "pending": 5,
+    "win_pct": 0.5084745762711864,
+    "expected_pct": 0.5667627118644067
    },
    "slight": {
     "logged": 25,
@@ -590,14 +598,14 @@ window.CYRUS_CHRONICLE = {
  "last_week": {
   "week": 12,
   "rb": {
-   "logged": 12,
-   "picks": 4,
+   "logged": 11,
+   "picks": 5,
    "wins": 4,
-   "losses": 0,
+   "losses": 1,
    "voids": 2,
-   "pending": 6,
-   "win_pct": 1.0,
-   "expected_pct": 0.64075,
+   "pending": 4,
+   "win_pct": 0.8,
+   "expected_pct": 0.6128,
    "core": {
     "logged": 4,
     "picks": 3,
@@ -609,34 +617,34 @@ window.CYRUS_CHRONICLE = {
     "expected_pct": 0.6709999999999999
    },
    "slight": {
-    "logged": 8,
-    "picks": 1,
+    "logged": 7,
+    "picks": 2,
     "wins": 1,
-    "losses": 0,
+    "losses": 1,
     "voids": 2,
-    "pending": 5,
-    "win_pct": 1.0,
-    "expected_pct": 0.55
+    "pending": 3,
+    "win_pct": 0.5,
+    "expected_pct": 0.5255000000000001
    }
   },
   "qb": {
    "logged": 15,
-   "picks": 5,
+   "picks": 6,
    "wins": 3,
-   "losses": 2,
+   "losses": 3,
    "voids": 0,
-   "pending": 10,
-   "win_pct": 0.6,
-   "expected_pct": 0.5594,
+   "pending": 9,
+   "win_pct": 0.5,
+   "expected_pct": 0.5616666666666666,
    "core": {
     "logged": 10,
-    "picks": 4,
+    "picks": 5,
     "wins": 2,
-    "losses": 2,
+    "losses": 3,
     "voids": 0,
-    "pending": 6,
-    "win_pct": 0.5,
-    "expected_pct": 0.5640000000000001
+    "pending": 5,
+    "win_pct": 0.4,
+    "expected_pct": 0.5658000000000001
    },
    "slight": {
     "logged": 5,
@@ -670,6 +678,10 @@ window.CYRUS_CHRONICLE = {
   {
    "date": "Nov 20, 2026",
    "text": "Week 11: first clean Friday run, and the first week with both scheduled runs (Wed and Fri) published automatically. The Friday job pushed the card to GitHub (6:47 PM CT) and saved the ledger to Drive (6:49 PM CT) with no hand on any step."
+  },
+  {
+   "date": "Nov 28, 2026",
+   "text": "Week 12: first clean Saturday run, and the first week with all three scheduled runs (Wed, Fri, Sat) published automatically. The Saturday job pushed the card to GitHub (6:48 PM CT) and saved the ledger to Drive (6:50 PM CT) with no hand on any step."
   }
  ]
 };
