@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/styles.css?v=202611291435">
+<link rel="stylesheet" href="../../assets/styles.css?v=202611291450">
 <style>
 /* Call badges (QB passing yards) */
 .chip-over { background: #E3F1E9; color: #14492F; }
@@ -81,6 +81,7 @@
 <section id="example" aria-labelledby="example-title" style="padding:40px 0 24px;border-top:1px solid #d8dee5">
 <p class="eyebrow">Worked example · NFL player statistics</p><h2 id="example-title">Applying the Insight Engine to player projections</h2>
 <p>This implementation uses NFL player statistics to demonstrate two measurable outcomes: quarterback passing yards and the probability that a running back scores at least one rushing or receiving touchdown. These are the example's measures, not the engine's product name.</p>
+<aside class="why-sports"><strong>Why sports?</strong> Cyrus Forge Systems is an AI automation company, not a sports betting service. We test our engines on professional sports because it is public data with real moving parts and a scoreboard that grades our work every week. Nothing here is betting advice.</aside>
 <h3>Inputs and calculation</h3>
 <p><strong>Passing yards:</strong> The model uses an exponentially weighted average of prior starts, with a half-life of eight games, shrunk toward the league average. It applies an opponent pass-defense factor and adjustments fitted on 2021–2025 starts for home field, division games, a dome, a missing top target, the spread and the game total.</p>
 <p>Its estimate of the chance of finishing above or below the reference line uses a 50/50 blend of the projection and that line, with an assumed spread of 30% of the mean. This makes the estimate market-informed; it is not independent of that reference.</p>
