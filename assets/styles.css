@@ -377,3 +377,8 @@ main.wrap > section#example > p a:not(.btn) { color: var(--accent); }
 main.wrap > section#example .updated { color: var(--muted); }
 main.wrap > section:not([class]):not([style*="background"]), main.wrap > section.panel[style] { padding-top: 56px !important; padding-bottom: 56px !important; }
 main.wrap > section:first-of-type { padding-top: 28px !important; }
+
+/* Logo tile: warm paper with an orange ring */
+.brand { position: relative; }
+.brand::before { content: ""; position: absolute; left: 0; top: 50%; width: 38px; height: 38px; transform: translateY(-50%); border-radius: 9px; background: #FAF5EC; box-shadow: 0 0 0 2px var(--ember); }
+.brand-mark { position: relative; background: transparent; mix-blend-mode: multiply; }
