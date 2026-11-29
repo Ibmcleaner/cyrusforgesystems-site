@@ -515,6 +515,53 @@
       .app-tag.amber{ color:#8A5A0F; }
       @media (max-width: 900px){ .app-grid{ grid-template-columns:1fr 1fr; } }
       @media (max-width: 600px){ .app-grid{ grid-template-columns:1fr; } }
+
+      /* ---------- dark-dominant palette ---------- */
+      body{ background:var(--navy); }
+      .section{ padding:60px 0; }
+      .picker, #applications{ background:var(--navy); color:var(--on-navy); }
+      #services, #about, #how{ background:var(--navy-2) !important; color:var(--on-navy); }
+      #services, #applications{ border-color:var(--line-dark); }
+      .picker h2, #services h2, #about h2, #how h2, #applications h2{ color:#fff; }
+      .picker .section-head p, #services .section-head p, #about .section-head p, #how .section-head p, #applications .section-head p{ color:var(--on-navy-soft); }
+      #about a:not(.btn), #applications a:not(.btn), #how a:not(.btn){ color:#7FD1A8; }
+      .chip{ background:var(--navy-2); color:var(--on-navy); border-color:var(--line-dark); }
+      .chip:hover{ border-color:#7FD1A8; }
+      .picker-panel{ background:var(--navy-2); border-color:var(--line-dark); box-shadow:none; }
+      .ba-before{ background:rgba(232,98,42,.12); border-color:rgba(232,98,42,.45); }
+      .ba-after{ background:rgba(46,158,107,.13); border-color:rgba(46,158,107,.45); }
+      .ba-before h4{ color:#F2A27E; }
+      .ba-after h4{ color:#7FD1A8; }
+      .ba p{ color:var(--on-navy); }
+      .ba .big{ color:#fff; }
+      .picker-meta{ border-top-color:var(--line-dark); }
+      .picker-meta p, .picker-fine{ color:var(--on-navy-soft); }
+      .phase-tag{ background:var(--navy-3); border:1px solid var(--line-dark); }
+      #services .bento-card{ background:var(--navy); border-color:var(--line-dark); }
+      #services .bento-card h3{ color:#fff; }
+      #services .bento-card p{ color:var(--on-navy-soft); }
+      #services .bento-num{ color:#7FD1A8; }
+      #services .bento-big{ background:var(--navy-3); border-color:var(--navy-3); }
+      #services .flow-step{ background:var(--navy); }
+      #services .bento-wide{ border-color:var(--amber); }
+      #services .platform-list{ color:#F3D9A4; }
+      .founder-card{ border:1px solid var(--line-dark); }
+      .about-copy{ background:var(--navy); border-color:var(--line-dark); }
+      .about-copy p{ color:var(--on-navy-soft); }
+      .about-copy p b{ color:#fff; }
+      .about-copy .cred-label{ color:#7FD1A8; }
+      .cred-list{ color:var(--on-navy); }
+      .cred-list li::before{ background:#7FD1A8; }
+      #how .q-card{ background:var(--navy); border-left-color:var(--line-dark); border-right-color:var(--line-dark); border-bottom-color:var(--line-dark); }
+      #how .q-card h3{ color:#fff; }
+      #how .q-card p{ color:var(--on-navy-soft); }
+      #how .q-card .uses{ color:var(--on-navy); }
+      #applications .bento-card{ background:var(--navy-2); border-color:var(--line-dark); }
+      #applications .bento-card h3{ color:#fff; }
+      #applications .bento-card p, #applications .app-note{ color:var(--on-navy-soft); }
+      #applications .app-tag{ color:#7FD1A8; }
+      #applications .app-tag.amber{ color:#F3D9A4; }
+      @media (max-width: 900px){ .section{ padding:46px 0; } }
     </style>
   </head>
   <body>
