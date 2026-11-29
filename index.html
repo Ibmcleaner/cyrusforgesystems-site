@@ -1,285 +1,1126 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cyrus Forge Systems | AI automation</title>
-<meta name="description" content="Cyrus Forge Systems builds custom automations, integrations, AI assistants and forecasting systems for small businesses and larger teams in Dallas-Fort Worth.">
-<link rel="icon" href="assets/favicon.png" type="image/png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Cyrus Forge Systems">
-<meta property="og:title" content="Cyrus Forge Systems | AI Automation Engines">
-<meta property="og:description" content="We build engines, not one-off tools. Transferable automation with human-in-the-loop by design, for business and operational workflows.">
-<meta property="og:url" content="https://www.cyrusforgesystems.com/">
-<meta property="og:image" content="https://www.cyrusforgesystems.com/assets/og-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cyrus Forge Systems | AI Automation Engines">
-<meta name="twitter:description" content="We build engines, not one-off tools. Transferable automation with human-in-the-loop by design.">
-<meta name="twitter:image" content="https://www.cyrusforgesystems.com/assets/og-card.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=202610282235">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <title>Cyrus Forge Systems | AI automation</title>
+    <meta name="description" content="Cyrus Forge Systems builds custom automations, integrations and AI assistants for small businesses and larger teams. Start with one process, make it work, then grow from there." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Cyrus Forge Systems" />
+    <meta property="og:title" content="Cyrus Forge Systems | AI Automation Engines" />
+    <meta property="og:description" content="We build engines, not one-off tools. Automation with a person in the loop by design, for business and operational workflows." />
+    <meta property="og:url" content="https://www.cyrusforgesystems.com/" />
+    <meta property="og:image" content="https://www.cyrusforgesystems.com/assets/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --navy:#0E1A2B;
+        --navy-2:#132539;
+        --navy-3:#1B324E;
+        --green:#1E6B4A;
+        --green-bright:#2E9E6B;
+        --green-soft:#E3EFE8;
+        --ember:#E8622A;
+        --amber:#C98A2B;
+        --paper:#F6F7F9;
+        --paper-warm:#FAF5EC;
+        --card:#FFFFFF;
+        --ink:#16222F;
+        --ink-soft:#42536A;
+        --line:#DCE3EA;
+        --line-dark:#2A415C;
+        --on-navy:#EAF0F6;
+        --on-navy-soft:#A9BCD2;
+        --radius:14px;
+        --font-head:"Barlow Condensed", "Arial Narrow", sans-serif;
+        --font-body:"Inter", system-ui, sans-serif;
+        --font-mono:"JetBrains Mono", ui-monospace, monospace;
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0;
+        font-family:var(--font-body);
+        color:var(--ink);
+        background:var(--paper);
+        line-height:1.55;
+        -webkit-font-smoothing:antialiased;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]), textarea{ min-height:2.25rem; }
+      img{ max-width:100%; display:block; }
+      a{ color:var(--green); }
+      :focus-visible{ outline:3px solid var(--amber); outline-offset:2px; border-radius:4px; }
 
-<header class="site-header">
-  <nav class="wrap site-nav" aria-label="Site">
-    <a class="brand" href="index.html" aria-current="page">
-      <video class="brand-mark" autoplay muted loop playsinline preload="auto" poster="assets/hawk-poster.jpg" aria-hidden="true" width="84" height="50"><source src="assets/hawk-loop.webm" type="video/webm"><source src="assets/hawk-loop.mp4" type="video/mp4"></video>
-      <span>CYRUS FORGE SYSTEMS</span>
-    </a>
-    <div class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#approach">How we work</a>
-      <a href="#about">About</a>
-      <a class="nav-cta" href="#contact">Book a consultation</a>
-    </div>
-  </nav>
-</header>
+      .wrap{ max-width:1180px; margin:0 auto; padding:0 20px; }
 
-<main id="main">
-  <section class="wrap hero">
-    <div class="hero-text">
-      <p class="eyebrow">Automate one thing well. The rest will follow.</p>
-      <h1>Practical AI automation, built around how you already work.</h1>
-      <p class="lead">Cyrus Forge Systems builds custom automations, integrations and AI assistants for small businesses and larger teams. We start with one process, make it work, and grow from there, on whichever AI platform fits you best.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#contact">Book a free consultation
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M4 9h10"/><path d="M10 5l4 4-4 4"/></svg></a>
-        <a class="btn btn-secondary" href="#services">See what we build</a>
+      h1,h2,h3{ font-family:var(--font-head); line-height:1.02; margin:0; letter-spacing:.01em; }
+      h2{ font-size:clamp(2rem, 4.6vw, 3.1rem); font-weight:600; text-transform:uppercase; }
+      h3{ font-size:1.45rem; font-weight:600; }
+      .section{ padding:72px 0; }
+      .section-head{ max-width:640px; margin-bottom:34px; }
+      .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin:12px 0 0; }
+      .kicker{
+        display:inline-block; font-family:var(--font-mono); font-size:.72rem; font-weight:600;
+        letter-spacing:.16em; text-transform:uppercase; color:var(--green);
+        border:1px solid currentColor; border-radius:999px; padding:5px 12px; margin-bottom:16px;
+      }
+      .kicker.on-dark{ color:#7FD1A8; }
+
+      /* ---------- Nav ---------- */
+      .nav{
+        position:sticky; top:0; z-index:50;
+        background:rgba(14,26,43,.97); color:var(--on-navy);
+        border-bottom:1px solid var(--line-dark);
+      }
+      .nav-inner{ display:flex; align-items:center; gap:18px; padding:12px 0; flex-wrap:wrap; }
+      .brand{ display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--on-navy); margin-right:auto; }
+      .brand-mark{
+        width:38px; height:38px; border-radius:9px; background:var(--green);
+        display:grid; place-items:center; font-family:var(--font-head); font-weight:700;
+        font-size:1.05rem; color:#fff; letter-spacing:.03em; flex:none;
+      }
+      .brand-name{ font-family:var(--font-head); font-size:1.3rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; line-height:1; }
+      .brand-name small{ display:block; font-family:var(--font-mono); font-size:.58rem; letter-spacing:.22em; color:var(--on-navy-soft); margin-top:3px; }
+      .nav-links{ display:flex; gap:4px; flex-wrap:wrap; }
+      .nav-links a{
+        color:var(--on-navy-soft); text-decoration:none; font-size:.92rem; font-weight:500;
+        padding:9px 12px; border-radius:8px; min-height:2.25rem; display:inline-flex; align-items:center;
+      }
+      .nav-links a:hover{ color:#fff; background:var(--navy-3); }
+
+      .btn{
+        display:inline-flex; align-items:center; justify-content:center; gap:8px;
+        font-family:var(--font-body); font-weight:600; font-size:.98rem;
+        padding:12px 22px; border-radius:10px; border:2px solid transparent;
+        text-decoration:none; cursor:pointer; min-height:3rem; transition:background .15s ease, transform .15s ease;
+      }
+      .btn-ember{ background:var(--ember); color:#fff; }
+      .btn-ember:hover{ background:#D14E1D; }
+      .btn-green{ background:var(--green); color:#fff; }
+      .btn-green:hover{ background:#17573C; }
+      .btn-ghost{ background:transparent; color:var(--on-navy); border-color:var(--line-dark); }
+      .btn-ghost:hover{ border-color:var(--on-navy-soft); }
+      .btn-ghost-dark{ background:transparent; color:var(--ink); border-color:#B9C6D2; }
+      .btn-ghost-dark:hover{ border-color:var(--ink); }
+      .btn-sm{ padding:8px 16px; min-height:2.5rem; font-size:.9rem; }
+
+      /* ---------- Hero ---------- */
+      .hero{ background:var(--navy); color:var(--on-navy); overflow:hidden; }
+      .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:0; align-items:stretch; }
+      .hero-copy{ padding:64px 20px 56px max(20px, calc((100vw - 1180px)/2 + 20px)); padding-right:28px; }
+      .hero h1{
+        font-size:clamp(2.9rem, 6.4vw, 4.9rem); font-weight:700; text-transform:uppercase;
+        line-height:.98; margin:18px 0 0;
+      }
+      .hero h1 .accent{ color:var(--ember); }
+      .hero-position{
+        font-family:var(--font-head); font-size:clamp(1.35rem,2.6vw,1.8rem); font-weight:500;
+        color:#7FD1A8; letter-spacing:.02em; margin:20px 0 0; text-transform:uppercase;
+      }
+      .hero-lede{ color:var(--on-navy-soft); font-size:1.08rem; max-width:34rem; margin:14px 0 0; }
+      .hero-cta{ display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+      .hero-stats{ display:flex; gap:0; flex-wrap:wrap; margin-top:40px; border-top:1px solid var(--line-dark); padding-top:22px; }
+      .hero-stat{ padding-right:26px; margin-right:26px; border-right:1px solid var(--line-dark); }
+      .hero-stat:last-child{ border-right:none; margin-right:0; padding-right:0; }
+      .hero-stat b{ display:block; font-family:var(--font-head); font-size:1.7rem; font-weight:600; color:#fff; line-height:1; }
+      .hero-stat span{ font-size:.8rem; color:var(--on-navy-soft); }
+      .hero-art{ position:relative; min-height:420px; }
+      .hero-art img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:72% center; }
+      .hero-art::after{
+        content:""; position:absolute; inset:0;
+        background:linear-gradient(to right, var(--navy) 0%, rgba(14,26,43,0) 26%);
+      }
+      .hero-badge{
+        position:absolute; left:18px; bottom:18px; z-index:2;
+        background:rgba(14,26,43,.88); border:1px solid var(--amber); color:#F3D9A4;
+        font-family:var(--font-mono); font-size:.72rem; letter-spacing:.08em;
+        padding:8px 13px; border-radius:999px;
+      }
+      .hero-badge b{ color:#fff; }
+
+      /* ---------- Ticker ---------- */
+      .ticker{ background:var(--green); color:#DFF2E7; overflow:hidden; }
+      .ticker-track{
+        display:flex; gap:0; white-space:nowrap; width:max-content;
+        animation:tick 30s linear infinite; padding:11px 0;
+        font-family:var(--font-mono); font-size:.82rem; letter-spacing:.14em; text-transform:uppercase;
+      }
+      .ticker-track span{ padding:0 26px; }
+      .ticker-track i{ color:#8FD3AE; font-style:normal; }
+      @keyframes tick{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+
+      /* ---------- Process picker ---------- */
+      .picker{ background:var(--paper); }
+      .chips{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
+      .chip{
+        font-family:var(--font-body); font-size:.95rem; font-weight:600;
+        background:var(--card); color:var(--ink); border:2px solid var(--line);
+        border-radius:999px; padding:10px 20px; cursor:pointer; min-height:2.75rem;
+      }
+      .chip:hover{ border-color:var(--green); }
+      .chip[aria-pressed="true"]{ background:var(--green); border-color:var(--green); color:#fff; }
+      .picker-panel{
+        background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+        padding:28px; display:grid; grid-template-columns:1fr auto 1fr; gap:22px; align-items:stretch;
+        box-shadow:0 10px 30px rgba(14,26,43,.06);
+      }
+      .picker-panel.swap{ animation:swap .28s ease; }
+      @keyframes swap{ from{ opacity:.25; transform:translateY(5px); } to{ opacity:1; transform:none; } }
+      .ba{ border-radius:10px; padding:18px 20px; }
+      .ba-before{ background:#FBEEE9; border:1px solid #F0CDBE; }
+      .ba-after{ background:var(--green-soft); border:1px solid #BCD8C8; }
+      .ba h4{ margin:0 0 8px; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; }
+      .ba-before h4{ color:#B34A24; }
+      .ba-after h4{ color:var(--green); }
+      .ba p{ margin:0; font-size:.98rem; }
+      .ba .big{ font-family:var(--font-head); font-size:1.6rem; font-weight:600; display:block; margin-top:10px; line-height:1.05; }
+      .picker-arrow{ align-self:center; font-size:1.7rem; color:var(--ember); font-weight:700; }
+      .picker-meta{ grid-column:1 / -1; display:flex; gap:12px; flex-wrap:wrap; align-items:center; border-top:1px dashed var(--line); padding-top:18px; }
+      .phase-tag{
+        font-family:var(--font-mono); font-size:.74rem; font-weight:600; letter-spacing:.1em;
+        background:var(--navy); color:#fff; border-radius:6px; padding:6px 11px; text-transform:uppercase;
+      }
+      .picker-meta p{ margin:0; color:var(--ink-soft); font-size:.94rem; flex:1; min-width:220px; }
+
+      /* ---------- Bento ---------- */
+      .bento-section{ background:var(--card); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+      .bento{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+      .bento-card{
+        border:1px solid var(--line); border-radius:var(--radius); padding:26px;
+        background:var(--paper); display:flex; flex-direction:column; gap:10px;
+      }
+      .bento-card h3{ font-size:1.55rem; text-transform:uppercase; }
+      .bento-card p{ margin:0; color:var(--ink-soft); font-size:.97rem; }
+      .bento-big{ grid-column:span 2; grid-row:span 2; background:var(--navy); color:var(--on-navy); border-color:var(--navy); padding:32px; }
+      .bento-big h3{ font-size:2.1rem; color:#fff; }
+      .bento-big p{ color:var(--on-navy-soft); font-size:1.02rem; max-width:30rem; }
+      .flow{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:14px 0 4px; }
+      .flow-step{
+        background:var(--navy-3); border:1px solid var(--line-dark); color:#fff;
+        font-family:var(--font-mono); font-size:.8rem; font-weight:600; letter-spacing:.06em;
+        padding:10px 14px; border-radius:8px;
+      }
+      .flow-arrow{ color:var(--ember); font-weight:700; }
+      .flow-note{ font-size:.85rem; color:var(--on-navy-soft); }
+      .big-example{
+        margin-top:auto; background:var(--navy-2); border:1px solid var(--line-dark);
+        border-left:4px solid var(--ember); border-radius:10px; padding:16px 18px;
+        display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+      }
+      .big-example .from{ font-family:var(--font-head); font-size:1.5rem; color:var(--on-navy-soft); text-decoration:line-through; text-decoration-color:var(--ember); text-decoration-thickness:2px; }
+      .big-example .to{ font-family:var(--font-head); font-size:2rem; font-weight:700; color:#7FD1A8; }
+      .big-example span{ font-size:.88rem; color:var(--on-navy-soft); }
+      .bento-num{ font-family:var(--font-mono); font-size:.72rem; color:var(--green); letter-spacing:.14em; font-weight:600; }
+      .bento-wide{ grid-column:span 3; background:var(--paper-warm); border-color:#EADFC8; flex-direction:row; align-items:center; gap:18px; flex-wrap:wrap; }
+      .bento-wide p{ flex:1; min-width:240px; }
+      .platform-list{ font-family:var(--font-mono); font-size:.8rem; letter-spacing:.05em; color:var(--ink); font-weight:600; }
+
+      /* ---------- Engines ---------- */
+      .engines{ background:var(--navy); color:var(--on-navy); }
+      .engines .section-head p{ color:var(--on-navy-soft); }
+      .engines h2{ color:#fff; }
+      .engine-grid{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+      .engine-card{
+        background:var(--navy-2); border:1px solid var(--line-dark); border-radius:var(--radius);
+        padding:28px; display:flex; flex-direction:column; gap:16px;
+      }
+      .engine-top{ display:flex; align-items:flex-start; gap:14px; }
+      .engine-icon{
+        width:46px; height:46px; flex:none; border-radius:11px; display:grid; place-items:center;
+        background:var(--green); color:#fff;
+      }
+      .engine-icon.amber{ background:var(--amber); color:#241A05; }
+      .engine-icon svg{ width:24px; height:24px; }
+      .engine-top h3{ color:#fff; font-size:1.7rem; text-transform:uppercase; }
+      .engine-top p{ margin:4px 0 0; color:var(--on-navy-soft); font-size:.93rem; }
+      .live-dot{ margin-left:auto; display:inline-flex; align-items:center; gap:7px; font-family:var(--font-mono); font-size:.68rem; letter-spacing:.14em; color:#7FD1A8; flex:none; padding-top:6px; }
+      .live-dot::before{ content:""; width:8px; height:8px; border-radius:50%; background:var(--green-bright); animation:pulse 1.8s ease infinite; }
+      @keyframes pulse{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+      .sample-note{ font-family:var(--font-mono); font-size:.68rem; letter-spacing:.1em; color:var(--on-navy-soft); text-transform:uppercase; }
+
+      .forecast{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:20px; }
+      .forecast-head{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+      .forecast-head b{ font-size:1.06rem; color:#fff; }
+      .forecast-head .game{ color:var(--on-navy-soft); font-size:.86rem; }
+      .pill{
+        margin-left:auto; font-family:var(--font-mono); font-size:.7rem; font-weight:600;
+        letter-spacing:.12em; padding:6px 12px; border-radius:999px; text-transform:uppercase;
+      }
+      .pill-strong{ background:var(--green); color:#fff; }
+      .pill-moderate{ background:#2F5D8A; color:#fff; }
+      .chance-row{ display:flex; align-items:center; gap:14px; margin-top:16px; }
+      .chance-num{ font-family:var(--font-head); font-size:2.5rem; font-weight:700; color:#fff; line-height:1; }
+      .chance-num small{ font-size:1.1rem; color:var(--on-navy-soft); font-weight:500; }
+      .chance-bar{ flex:1; height:12px; background:var(--navy-3); border-radius:999px; overflow:hidden; }
+      .chance-fill{ height:100%; width:0; background:linear-gradient(to right, var(--green), var(--green-bright)); border-radius:999px; transition:width 1s ease; }
+      .chance-fill.moderate{ background:linear-gradient(to right, #2F5D8A, #4E86B8); }
+      .forecast-why{ margin:14px 0 0; color:var(--on-navy-soft); font-size:.93rem; }
+      .forecast-why b{ color:var(--on-navy); }
+      .forecast-details{ display:none; margin-top:14px; border-top:1px dashed var(--line-dark); padding-top:14px; }
+      .forecast-details.open{ display:block; }
+      .forecast-details ul{ margin:0; padding-left:18px; color:var(--on-navy-soft); font-size:.92rem; }
+      .forecast-details li{ margin-bottom:6px; }
+      .forecast-details li b{ color:var(--on-navy); }
+      .text-btn{
+        background:none; border:none; color:#7FD1A8; font-family:var(--font-body); font-weight:600;
+        font-size:.92rem; cursor:pointer; padding:10px 4px; min-height:2.5rem; text-align:left;
+      }
+      .text-btn:hover{ text-decoration:underline; }
+      .engine-tabs{ display:flex; gap:8px; flex-wrap:wrap; }
+      .engine-tab{
+        font-family:var(--font-body); font-weight:600; font-size:.88rem; cursor:pointer;
+        background:var(--navy-3); color:var(--on-navy-soft); border:1px solid var(--line-dark);
+        border-radius:999px; padding:9px 16px; min-height:2.5rem;
+      }
+      .engine-tab[aria-pressed="true"]{ background:#fff; color:var(--navy); border-color:#fff; }
+
+      .source-row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+      .source-box{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:16px 18px; }
+      .source-box .src-name{ font-family:var(--font-head); font-size:1.25rem; font-weight:600; color:#fff; text-transform:uppercase; letter-spacing:.03em; }
+      .source-box .src-status{ display:flex; align-items:center; gap:8px; color:#7FD1A8; font-size:.88rem; font-weight:600; margin-top:4px; }
+      .check{
+        width:20px; height:20px; border-radius:50%; background:var(--green); color:#fff; flex:none;
+        display:inline-grid; place-items:center; font-size:.72rem; font-weight:700;
+      }
+      .source-box p{ margin:8px 0 0; color:var(--on-navy-soft); font-size:.86rem; }
+      .consensus{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; text-align:center; }
+      .consensus div{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:14px 8px; }
+      .consensus b{ display:block; font-family:var(--font-head); font-size:1.8rem; color:#fff; line-height:1; }
+      .consensus span{ font-size:.76rem; color:var(--on-navy-soft); letter-spacing:.04em; }
+      .exception-list{ margin:0; padding:0; list-style:none; }
+      .exception-list li{
+        display:flex; gap:10px; align-items:flex-start; padding:10px 0; border-top:1px dashed var(--line-dark);
+        color:var(--on-navy-soft); font-size:.92rem;
+      }
+      .exception-list li:first-child{ border-top:none; padding-top:2px; }
+      .flag{
+        flex:none; font-family:var(--font-mono); font-size:.64rem; font-weight:600; letter-spacing:.1em;
+        background:var(--amber); color:#241A05; border-radius:5px; padding:4px 8px; margin-top:2px; text-transform:uppercase;
+      }
+      .engine-foot{ margin-top:auto; display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+      .engine-foot .sample-note{ margin-left:auto; }
+
+      /* calibration mini chart */
+      .calib{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:18px 20px; }
+      .calib h4{ margin:0 0 12px; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.15em; text-transform:uppercase; color:var(--on-navy-soft); font-weight:600; }
+      .calib-row{ display:grid; grid-template-columns:86px 1fr 74px; gap:12px; align-items:center; margin-bottom:10px; font-size:.85rem; }
+      .calib-row:last-child{ margin-bottom:0; }
+      .calib-row .tier{ color:var(--on-navy); font-weight:600; }
+      .calib-track{ height:9px; background:var(--navy-3); border-radius:99px; position:relative; }
+      .calib-fill{ position:absolute; inset:0 auto 0 0; border-radius:99px; background:var(--green-bright); width:0; transition:width 1s ease; }
+      .calib-fill.mod{ background:#4E86B8; }
+      .calib-fill.slight{ background:#8CA3BC; }
+      .calib-row .vals{ font-family:var(--font-mono); font-size:.76rem; color:var(--on-navy-soft); text-align:right; }
+
+      /* ---------- Timeline ---------- */
+      .process{ background:var(--paper-warm); }
+      .timeline{ position:relative; max-width:760px; margin:0 auto; }
+      .timeline::before{
+        content:""; position:absolute; left:37px; top:12px; bottom:12px; width:3px;
+        background:linear-gradient(to bottom, var(--green), var(--ember));
+        border-radius:99px;
+      }
+      .step{ position:relative; display:grid; grid-template-columns:76px 1fr; gap:22px; padding:26px 0; }
+      .step-num{
+        width:76px; height:76px; border-radius:50%; background:var(--navy); color:#fff; z-index:1;
+        display:grid; place-items:center; font-family:var(--font-head); font-size:1.7rem; font-weight:700;
+        border:4px solid var(--paper-warm); box-shadow:0 0 0 2px var(--line);
+      }
+      .step:nth-child(2) .step-num{ background:var(--green); }
+      .step:nth-child(3) .step-num{ background:var(--ember); }
+      .step-body{ background:var(--card); border:1px solid #EADFC8; border-radius:var(--radius); padding:24px 26px; }
+      .step-body h3{ font-size:1.8rem; text-transform:uppercase; }
+      .step-body h3 span{ color:var(--green); }
+      .step-body p{ margin:8px 0 0; color:var(--ink-soft); }
+      .deliverable{
+        margin-top:14px; display:flex; gap:10px; align-items:flex-start;
+        background:var(--paper-warm); border-radius:9px; padding:12px 14px; font-size:.92rem;
+      }
+      .deliverable b{ font-family:var(--font-mono); font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ember); padding-top:3px; flex:none; }
+
+      /* ---------- About ---------- */
+      .about-grid{ display:grid; grid-template-columns:380px 1fr; gap:20px; align-items:start; }
+      .founder-card{ background:var(--navy); color:var(--on-navy); border-radius:var(--radius); padding:30px; }
+      .founder-initials{
+        width:74px; height:74px; border-radius:16px; background:var(--green); color:#fff;
+        display:grid; place-items:center; font-family:var(--font-head); font-size:1.9rem; font-weight:700;
+        margin-bottom:18px;
+      }
+      .founder-card h3{ color:#fff; font-size:1.9rem; }
+      .founder-card .role{ color:#7FD1A8; font-weight:600; font-size:.94rem; margin-top:2px; }
+      .founder-card p{ color:var(--on-navy-soft); font-size:.95rem; margin:14px 0 0; }
+      .founder-stats{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:22px; }
+      .founder-stats div{ border-top:1px solid var(--line-dark); padding-top:12px; }
+      .founder-stats b{ display:block; font-family:var(--font-head); font-size:1.55rem; color:#fff; line-height:1; }
+      .founder-stats span{ font-size:.78rem; color:var(--on-navy-soft); }
+      .about-copy{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:30px; }
+      .about-copy p{ margin:0 0 16px; color:var(--ink-soft); font-size:1rem; }
+      .about-copy p b{ color:var(--ink); }
+      .cred-label{ font-family:var(--font-mono); font-size:.7rem; letter-spacing:.15em; text-transform:uppercase; color:var(--ink-soft); margin:22px 0 10px; }
+      .cred-chips{ display:flex; gap:9px; flex-wrap:wrap; }
+      .cred-chips span{
+        background:var(--green-soft); color:var(--green); border:1px solid #BCD8C8; font-weight:600;
+        font-size:.86rem; border-radius:999px; padding:8px 15px;
+      }
+
+      /* ---------- Contact ---------- */
+      .contact{ background:var(--navy); color:var(--on-navy); }
+      .contact-grid{ display:grid; grid-template-columns:1fr 1.1fr; gap:36px; align-items:start; }
+      .contact h2{ color:#fff; }
+      .contact .lede{ color:var(--on-navy-soft); font-size:1.05rem; margin-top:14px; max-width:26rem; }
+      .contact-points{ margin:26px 0 0; padding:0; list-style:none; }
+      .contact-points li{ display:flex; gap:12px; padding:10px 0; color:var(--on-navy-soft); font-size:.97rem; align-items:flex-start; }
+      .contact-points b{ color:#fff; }
+      .contact-form{ background:var(--navy-2); border:1px solid var(--line-dark); border-top:4px solid var(--amber); border-radius:var(--radius); padding:28px; }
+      .contact-form label{ display:block; font-size:.86rem; font-weight:600; color:var(--on-navy); margin-bottom:16px; }
+      .contact-form input, .contact-form textarea, .contact-form select{
+        width:100%; margin-top:7px; background:var(--navy); border:1px solid var(--line-dark);
+        border-radius:9px; color:#fff; font-family:var(--font-body); font-size:.97rem; padding:12px 14px;
+      }
+      .contact-form input::placeholder, .contact-form textarea::placeholder{ color:#5F7794; }
+      .form-row{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+      .form-promise{ display:flex; gap:9px; align-items:center; color:#F3D9A4; font-size:.88rem; margin-top:14px; }
+      .form-success{ display:none; text-align:center; padding:26px 10px; }
+      .form-success.show{ display:block; }
+      .form-success .check{ width:52px; height:52px; font-size:1.3rem; margin-bottom:14px; }
+      .form-success h3{ color:#fff; font-size:1.7rem; text-transform:uppercase; }
+      .form-success p{ color:var(--on-navy-soft); margin:10px 0 18px; }
+
+      footer{ background:var(--navy); color:var(--on-navy-soft); border-top:1px solid var(--line-dark); padding:30px 0 38px; }
+      .footer-inner{ display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:space-between; font-size:.88rem; }
+      footer a{ color:var(--on-navy); }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 900px){
+        .hero-grid{ grid-template-columns:1fr; }
+        .hero-copy{ padding:44px 20px 34px; }
+        .hero-art{ min-height:300px; order:2; }
+        .hero-art::after{ background:linear-gradient(to bottom, var(--navy) 0%, rgba(14,26,43,0) 30%); }
+        .bento{ grid-template-columns:1fr 1fr; }
+        .bento-big{ grid-column:span 2; grid-row:auto; }
+        .bento-wide{ grid-column:span 2; }
+        .engine-grid{ grid-template-columns:1fr; }
+        .about-grid{ grid-template-columns:1fr; }
+        .contact-grid{ grid-template-columns:1fr; }
+        .section{ padding:54px 0; }
+      }
+      @media (max-width: 600px){
+        .nav-inner{ gap:8px; padding:10px 0; }
+        .brand-mark{ width:32px; height:32px; font-size:.9rem; border-radius:8px; }
+        .brand-name{ font-size:1.08rem; }
+        .brand-name small{ font-size:.52rem; }
+        .nav .btn-sm{ padding:7px 14px; min-height:2.25rem; font-size:.86rem; }
+        .nav-links{ gap:0; }
+        .nav-links a{ padding:7px 9px; font-size:.88rem; }
+        .picker-panel{ grid-template-columns:1fr; }
+        .picker-arrow{ transform:rotate(90deg); justify-self:center; }
+        .bento{ grid-template-columns:1fr; }
+        .bento-big, .bento-wide{ grid-column:span 1; }
+        .source-row, .form-row{ grid-template-columns:1fr; }
+        .consensus{ grid-template-columns:repeat(3,1fr); gap:8px; }
+        .step{ grid-template-columns:56px 1fr; gap:14px; }
+        .step-num{ width:56px; height:56px; font-size:1.25rem; }
+        .timeline::before{ left:27px; }
+        .hero-stat{ padding-right:16px; margin-right:16px; }
+        .nav-links{ order:3; width:100%; }
+        .chance-num{ font-size:2rem; }
+        .calib-row{ grid-template-columns:74px 1fr 64px; gap:8px; }
+      }
+      @media (prefers-reduced-motion: reduce){
+        html{ scroll-behavior:auto; }
+        .ticker-track{ animation:none; flex-wrap:wrap; width:auto; white-space:normal; }
+        .live-dot::before{ animation:none; }
+        .chance-fill, .calib-fill{ transition:none; }
+        .picker-panel.swap{ animation:none; }
+      }
+
+      /* ---------- v2 additions ---------- */
+      .skip{ position:absolute; left:-9999px; top:0; z-index:100; background:#fff; color:var(--navy); padding:10px 14px; font-weight:600; border-radius:0 0 8px 0; }
+      .skip:focus{ left:0; }
+      .brand-mark{ background:#fff; overflow:hidden; }
+      .brand-mark img{ width:90%; height:90%; object-fit:contain; }
+      .brand-mark video{ width:100%; height:100%; object-fit:contain; }
+      .nav-toggle{
+        display:none; background:transparent; color:var(--on-navy); border:1px solid var(--line-dark);
+        border-radius:8px; font-family:var(--font-body); font-weight:600; font-size:.88rem; padding:7px 12px; cursor:pointer;
+      }
+      .live-dot{ border:1px solid var(--line-dark); border-radius:999px; padding:5px 10px; color:var(--on-navy-soft); }
+      .live-dot::before{ display:none; }
+      .contact a:not(.btn){ color:#7FD1A8; }
+      .engines-more{ margin:22px 0 0; color:var(--on-navy-soft); font-size:.95rem; }
+      .engines-more a{ color:#7FD1A8; font-weight:600; }
+      .picker-fine{ margin:14px 0 0; color:var(--ink-soft); font-size:.84rem; }
+      .cred-list{ margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:8px 22px; color:var(--ink); font-size:.95rem; }
+      .cred-list li{ position:relative; padding-left:16px; }
+      .cred-list li::before{ content:""; position:absolute; left:0; top:.62em; width:6px; height:6px; border-radius:50%; background:var(--green); }
+      .nav-inner{ padding-left:20px; padding-right:20px; }
+      .nav-links .nav-cta-mobile{ display:none; }
+      section[id]{ scroll-margin-top:72px; }
+      .about-copy .cred-label{ margin:22px 0 10px; }
+      .engine-grid > *{ min-width:0; }
+      .engine-top > div{ min-width:0; }
+      @media (max-width: 600px){
+        .engine-card{ padding:20px; }
+        .engine-top{ flex-wrap:wrap; }
+        .engine-top .live-dot{ margin-left:auto; padding-top:5px; align-self:center; }
+        .engine-top > div{ order:1; flex-basis:100%; }
+        .nav-toggle{ display:inline-flex; align-items:center; order:1; }
+        .nav .btn-sm{ display:none; }
+        .nav-links .nav-cta-mobile{ display:inline-flex; color:#fff; background:var(--ember); margin:6px 0 4px; padding:9px 14px; align-self:flex-start; }
+        .nav-links{ display:none; flex-direction:column; order:3; width:100%; }
+        .nav-links.open{ display:flex; }
+        .cred-list{ grid-template-columns:1fr; }
+      }
+      .public-run{
+        margin-top:22px; display:flex; gap:26px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+        background:linear-gradient(100deg, #17304A 0%, #132539 60%); border:1px solid var(--line-dark);
+        border-left:6px solid var(--ember); border-radius:var(--radius); padding:30px 32px;
+      }
+      .public-run > div{ flex:1; min-width:260px; max-width:44rem; }
+      .public-tag{ font-family:var(--font-mono); font-size:.7rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:#F3D9A4; }
+      .public-run h3{ color:#fff; font-size:clamp(1.7rem,3.2vw,2.3rem); text-transform:uppercase; margin:8px 0 10px; }
+      .public-run p{ margin:0; color:var(--on-navy-soft); font-size:1rem; }
+      .btn-light{ background:#fff; color:var(--navy); font-size:1.05rem; padding:14px 26px; }
+      .btn-light:hover{ background:#E3EFE8; }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#top">Skip to content</a>
+
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="Cyrus Forge Systems — home">
+          <span class="brand-mark"><video autoplay muted loop playsinline preload="auto" poster="assets/hawk-poster.jpg" aria-hidden="true"><source src="assets/hawk-loop.webm" type="video/webm"><source src="assets/hawk-loop.mp4" type="video/mp4"></video></span>
+          <span class="brand-name">Cyrus Forge Systems<small>AI Automation · Bedford, Texas</small></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+        <nav class="nav-links" id="navLinks" aria-label="Page sections">
+          <a href="#picker">Start here</a>
+          <a href="#services">What we build</a>
+          <a href="#engines">Engines</a>
+          <a href="#process">Process</a>
+          <a href="#about">About</a>
+          <a class="nav-cta-mobile" href="#contact">Let's talk</a>
+        </nav>
+        <a class="btn btn-ember btn-sm" href="#contact">Let's talk</a>
       </div>
-    </div>
-    <div class="hero-card-col">
-      <div class="smith-stage">
-        <svg xmlns="http://www.w3.org/2000/svg" id="smith" class="smith" width="560" height="560" role="img" aria-label="The Cyrus Forge smith striking code out of an anvil" viewBox="0 0 200 200">
-<defs><style>@keyframes swing{0%,16%{transform:rotate(-52deg)}36%{transform:rotate(6deg)}44%{transform:rotate(1deg)}68%,100%{transform:rotate(-52deg)}}
-@keyframes fly1{0%,34%{opacity:0;transform:translate(0,0) scale(.5)}40%{opacity:1;transform:translate(-6px,-18px) scale(1)}60%{transform:translate(-14px,-44px)}94%,100%{opacity:0;transform:translate(-18px,-60px)}}
-@keyframes fly2{0%,34%{opacity:0;transform:translate(0,0) scale(.5)}40%{opacity:1;transform:translate(4px,-22px) scale(1)}60%{transform:translate(8px,-54px)}95%,100%{opacity:0;transform:translate(10px,-72px)}}
-@keyframes fly3{0%,34%{opacity:0;transform:translate(0,0) scale(.5)}40%{opacity:1;transform:translate(12px,-14px) scale(1)}60%{transform:translate(28px,-38px)}93%,100%{opacity:0;transform:translate(34px,-52px)}}
-@keyframes fl{0%,34%{opacity:0;transform:scale(.2)}38%{opacity:1;transform:scale(1.2)}50%,100%{opacity:0;transform:scale(1.6)}}
-.arm{transform-box:view-box;transform-origin:88px 98px;animation:swing 2.6s cubic-bezier(.5,0,.3,1) infinite}
-.c1{animation:fly1 2.6s ease-out infinite}.c2{animation:fly2 2.6s ease-out infinite}.c3{animation:fly3 2.6s ease-out infinite}
-.flash{transform-box:fill-box;transform-origin:center;animation:fl 2.6s infinite}
+    </header>
 
-.code text{fill:#E8622A}.code .c2 text{fill:#0E1A2B}.code .c3 text{fill:#B5411A}
-#smith2 .code text{fill:#F7A67F}#smith2 .code .c2 text{fill:#FFD2B8}#smith2 .code .c3 text{fill:#F07A45}</style>
-<linearGradient id="steelA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A4A66"/><stop offset="1" stop-color="#121C2E"/></linearGradient>
-<linearGradient id="steelB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55688A"/><stop offset="1" stop-color="#1B2740"/></linearGradient>
-<linearGradient id="steelC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E1A2B"/><stop offset="1" stop-color="#2A3A56"/></linearGradient>
-<linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D3E2"/><stop offset=".5" stop-color="#7F8FA8"/><stop offset="1" stop-color="#46546E"/></linearGradient>
-<radialGradient id="ember" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#FFD2B8"/><stop offset=".35" stop-color="#F07A45"/><stop offset="1" stop-color="#B5411A"/></radialGradient>
-<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F07A45" stop-opacity=".55"/><stop offset="1" stop-color="#F07A45" stop-opacity="0"/></radialGradient>
-<linearGradient id="hammer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F28A5A"/><stop offset="1" stop-color="#B5411A"/></linearGradient>
-</defs>
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="kicker on-dark">AI automation for business</span>
+            <h1>Architected around your business. <span class="accent">Built to last.</span></h1>
+            <p class="hero-lede">Practical AI automation, built around how you already work. Custom automations, integrations and AI assistants for small businesses and larger teams — starting with one process, made to work, then grown from there, on whichever AI platform fits you best.</p>
+            <div class="hero-cta">
+              <a class="btn btn-ember" href="#picker">Start with one process</a>
+              <a class="btn btn-ghost" href="#engines">See the engines at work</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat"><b>100+</b><span>contact centers our founder supported</span></div>
+              <div class="hero-stat"><b>~30 yrs</b><span>founder's telecom &amp; enterprise experience</span></div>
+              <div class="hero-stat"><b>1</b><span>process is where every project starts</span></div>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img src="assets/smith-hero.webp" width="1920" height="1280" alt="Illustration of the Smith — a craftsman raising a hammer over glowing code brackets on an anvil, sparks flying" />
+            <span class="hero-badge">THE SMITH · <b>ONE PROCESS AT A TIME</b></span>
+          </div>
+        </div>
+      </section>
 
-<!-- anvil, faceted -->
-<g>
-<polygon points="92,126 184,126 178,138 98,138" fill="url(#steelB)"/>
-<polygon points="98,138 178,138 172,144 166,146 166,162 100,162 100,146 106,144" fill="url(#steelA)"/>
-<polygon points="92,126 98,138 106,144 96,146 86,140 84,132" fill="#1B2740"/>
-<polygon points="178,138 184,126 190,130 186,142 170,146" fill="#121C2E"/>
-<polygon points="98,162 168,162 174,172 92,172" fill="#0E1A2B"/>
-<polygon points="92,126 184,126 180,122 96,122" fill="#8FA0B8"/>
-<polygon points="100,147 166,147 166,162 100,162" fill="#0B1220"/><polygon points="100,147 166,147 166,149 100,149" fill="#3A4A66"/>
-
-</g>
-
-<!-- hot spot on anvil -->
-<circle cx="150" cy="118" r="26" fill="url(#glow)"/>
-
-<!-- legs -->
-<g>
-<polygon points="46,132 60,132 62,170 44,170" fill="url(#steelA)"/>
-<polygon points="66,132 80,132 82,170 64,170" fill="url(#steelA)"/>
-<polygon points="44,170 62,170 66,178 40,178" fill="#0E1A2B"/>
-<polygon points="64,170 82,170 86,178 60,178" fill="#0E1A2B"/>
-<polygon points="46,132 60,132 58,140 48,140" fill="#55688A"/>
-<polygon points="66,132 80,132 78,140 68,140" fill="#55688A"/>
-</g>
-
-<!-- torso, faceted -->
-<g>
-<polygon points="40,86 86,86 92,100 90,132 36,132 34,100" fill="url(#steelA)"/>
-<polygon points="40,86 63,86 60,110 36,100" fill="#2A3A56"/>
-<polygon points="63,86 86,86 92,100 66,110" fill="#1B2740"/>
-<polygon points="36,100 60,110 58,132 36,132" fill="#1A2638"/>
-<polygon points="66,110 92,100 90,132 58,132 60,110" fill="#263654"/>
-<!-- chest plate -->
-<polygon points="50,114 76,114 74,122 52,122" fill="#0B1220"/>
-<rect x="54" y="116" width="18" height="4" rx="2" fill="url(#ember)"/>
-</g>
-
-<!-- neck -->
-<polygon points="54,76 72,76 74,86 52,86" fill="#121C2E"/>
-
-<!-- head, faceted -->
-<g>
-<polygon points="30,34 96,34 102,44 100,72 92,80 34,80 26,72 24,44" fill="url(#steelB)"/>
-<polygon points="30,34 63,30 96,34 90,44 36,44" fill="#6F8098"/>
-<polygon points="24,44 36,44 34,72 26,72" fill="#2A3A56"/>
-<polygon points="90,44 102,44 100,72 92,72" fill="#1B2740"/>
-<polygon points="34,72 92,72 92,80 34,80" fill="#121C2E"/>
-<!-- visor -->
-<polygon points="36,46 90,46 92,66 34,66" fill="#070C16"/>
-<polygon points="38,48 88,48 86,52 40,52" fill="#1E2D45" opacity=".8"/>
-<!-- eyes -->
-<polygon points="44,52 56,52 58,62 46,62" fill="url(#ember)"/>
-<polygon points="70,52 82,52 80,62 68,62" fill="url(#ember)"/>
-<circle cx="51" cy="57" r="9" fill="url(#glow)"/><circle cx="75" cy="57" r="9" fill="url(#glow)"/>
-<!-- antenna -->
-<polygon points="60,30 66,30 65,20 61,20" fill="url(#chrome)"/>
-<circle cx="63" cy="17" r="5" fill="url(#ember)"/>
-</g>
-
-<!-- arm + hammer -->
-<g id="arm" class="arm">
-<polygon points="86,92 120,92 122,104 84,104" fill="url(#steelB)"/>
-<polygon points="86,92 120,92 118,96 88,96" fill="#8FA0B8"/>
-<polygon points="118,94 150,94 150,102 118,102" fill="url(#chrome)"/>
-<polygon points="146,82 168,82 170,114 144,114" fill="url(#hammer)"/>
-<polygon points="146,82 168,82 166,88 148,88" fill="#F7A67F"/>
-<polygon points="166,82 170,114 174,110 172,86" fill="#8E2F10"/>
-<circle cx="88" cy="98" r="7" fill="url(#chrome)"/>
-</g>
-
-<!-- code off the anvil -->
-<g font-family="JetBrains Mono, Menlo, monospace" font-weight="700" font-size="12" class="code">
-<g class="c1"><text x="146" y="108" fill="#F7A67F">&lt;/&gt;</text></g>
-<g class="c2"><text x="156" y="104" fill="#FFD2B8">{ }</text></g>
-<g class="c3"><text x="140" y="112" fill="#F07A45">01</text></g>
-</g>
-<g class="flash" fill="#FFD2B8"><polygon points="150,104 152,110 158,112 152,114 150,120 148,114 142,112 148,110"/></g>
-</svg>
+      <!-- ============ TICKER ============ -->
+      <div class="ticker" aria-label="Platforms we build on">
+        <div class="ticker-track" id="tickerTrack">
+          <span>Model-agnostic <i>◆</i></span><span>Claude <i>◆</i></span><span>ChatGPT <i>◆</i></span><span>Gemini <i>◆</i></span><span>Meta Muse <i>◆</i></span><span>Microsoft Copilot <i>◆</i></span><span>Google Workspace <i>◆</i></span><span>Custom code where it fits <i>◆</i></span>
+        </div>
       </div>
-    </div>
-  </section>
 
-  <section id="services" class="band">
-    <div class="wrap section">
-      <h2>What we build</h2>
-      <p class="section-intro">Work that removes the copy-paste, the double entry and the weekly report nobody enjoys making.</p>
-      <div class="grid grid-250">
-        <article class="tile">
-          <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#1E6B4A" stroke-width="1.8"><rect x="5" y="5" width="22" height="22" rx="4"/><path d="M10 12h12M10 16h12M10 20h7"/></svg>
-          <h3>Business process automation</h3>
-          <p>Turn repetitive steps such as intake, data entry, reconciliation and reporting into workflows that run on their own.</p>
-        </article>
-        <article class="tile">
-          <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#1E6B4A" stroke-width="1.8"><circle cx="9" cy="16" r="4"/><circle cx="23" cy="9" r="4"/><circle cx="23" cy="23" r="4"/><path d="M12.5 14l7-3.5M12.5 18l7 3.5"/></svg>
-          <h3>Integrations and custom code</h3>
-          <p>Connect the tools you already pay for, such as Google Workspace, spreadsheets and business apps, so data moves without retyping.</p>
-        </article>
-        <article class="tile">
-          <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#1E6B4A" stroke-width="1.8"><rect x="6" y="9" width="20" height="15" rx="4"/><path d="M16 5v4"/><circle cx="12" cy="16" r="1.5"/><circle cx="20" cy="16" r="1.5"/><path d="M12 20h8"/></svg>
-          <h3>AI assistants and agents</h3>
-          <p>Assistants that draft, summarize, sort and answer, built on the AI platform that fits your work and checked before they act.</p>
-        </article>
-        <article class="tile">
-          <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#1E6B4A" stroke-width="1.8"><circle cx="16" cy="11" r="5"/><path d="M7 27c1.5-5 5-7.5 9-7.5s7.5 2.5 9 7.5"/></svg>
-          <h3>Personal automation</h3>
-          <p>Set up for one person: inbox triage, schedules, budgets and reminders that run in the background.</p>
-        </article>
+      <!-- ============ PROCESS PICKER ============ -->
+      <section class="section picker" id="picker">
+        <div class="wrap">
+          <div class="section-head">
+            
+            <h2>Start with the task that eats your week</h2>
+            <p>Tap a process. This is what starting with one process looks like for each one — the before, the after, and which step of the work it is.</p>
+          </div>
+          <div class="chips" role="group" aria-label="Choose a process" id="processChips"></div>
+          <div class="picker-panel" id="pickerPanel" aria-live="polite">
+            <div class="ba ba-before">
+              <h4>Before</h4>
+              <p id="baBeforeText"></p>
+              <span class="big" id="baBeforeTime"></span>
+            </div>
+            <div class="picker-arrow" aria-hidden="true">→</div>
+            <div class="ba ba-after">
+              <h4>After</h4>
+              <p id="baAfterText"></p>
+              <span class="big" id="baAfterTime"></span>
+            </div>
+            <div class="picker-meta">
+              <span class="phase-tag" id="phaseTag"></span>
+              <p id="phaseNote"></p>
+              <a class="btn btn-ember btn-sm" href="#contact">This is my process →</a>
+            </div>
+          </div>
+          <p class="picker-fine">Times shown are typical examples of each task, not client results.</p>
+        </div>
+      </section>
+
+      <!-- ============ BENTO: WHAT WE BUILD ============ -->
+      <section class="section bento-section" id="services">
+        <div class="wrap">
+          <div class="section-head">
+            
+            <h2>Work that removes the copy-paste</h2>
+            <p>The double entry, the retyping, the weekly report nobody enjoys making. One service carries most projects — the rest plug into it.</p>
+          </div>
+          <div class="bento">
+            <article class="bento-card bento-big">
+              <span class="bento-num" style="color:#7FD1A8;">01 · CORE SERVICE</span>
+              <h3>Business process automation</h3>
+              <p>Repetitive steps — intake, data entry, reconciliation, reporting — turned into workflows that run on their own, on your real data, tested before they touch anything important.</p>
+              <div class="flow" aria-label="Example workflow: intake to entry to report">
+                <span class="flow-step">INTAKE</span><span class="flow-arrow">→</span>
+                <span class="flow-step">ENTRY</span><span class="flow-arrow">→</span>
+                <span class="flow-step">REPORT</span>
+                <span class="flow-note">one flow, no retyping between steps</span>
+              </div>
+              <div class="big-example">
+                <span class="from">3 hours</span>
+                <span class="to">→ 5 minutes</span>
+                <span>weekly report, start to sent · typical example</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-num">02</span>
+              <h3>Integrations &amp; custom code</h3>
+              <p>Connect the tools you already pay for — Google Workspace, spreadsheets, business apps — so data moves between them without anyone retyping it.</p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-num">03</span>
+              <h3>AI assistants &amp; agents</h3>
+              <p>Assistants that draft, summarize, sort and answer, built on the platform that fits your work — and checked before they act.</p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-num">04</span>
+              <h3>Personal automation</h3>
+              <p>Set up for one person: inbox triage, schedules, budgets and reminders that run quietly in the background.</p>
+            </article>
+
+            <article class="bento-card bento-wide">
+              <h3 style="text-transform:uppercase;">Built on your platform, not ours</h3>
+              <p>Model-agnostic by design. We build on whichever AI fits the job — and write custom code where that fits better.</p>
+              <span class="platform-list">CLAUDE · CHATGPT · GEMINI · META MUSE · COPILOT · GOOGLE WORKSPACE</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ENGINES ============ -->
+      <section class="section engines" id="engines">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker on-dark">A working demonstration</span>
+            <h2>Forecasting &amp; decision support, with graded results</h2>
+            <p>Two engines we built for ourselves, running the same discipline we sell: explained forecasts, stated confidence, a person in the loop, and a record that gets graded. The cards below use illustrative business data to show how each one reads.</p>
+          </div>
+
+          <div class="engine-grid">
+            <!-- Insight Engine -->
+            <article class="engine-card">
+              <div class="engine-top">
+                <span class="engine-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/></svg>
+                </span>
+                <div>
+                  <h3>Cyrus Insight Engine</h3>
+                  <p>Estimates outcomes from historical data. Every call is explained, reviewed by a person, and graded after the fact.</p>
+                </div>
+                <span class="live-dot">SAMPLE</span>
+              </div>
+
+              <div class="engine-tabs" role="group" aria-label="Choose a sample forecast" id="forecastTabs"></div>
+
+              <div class="forecast" aria-live="polite">
+                <div class="forecast-head">
+                  <b id="fcName">Monday call volume — over the staffing plan</b>
+                  <span class="game" id="fcGame">Support queue · next Monday</span>
+                  <span class="pill pill-strong" id="fcPill">STRONG</span>
+                </div>
+                <div class="chance-row">
+                  <span class="chance-num"><span id="fcChance">74</span><small>% chance</small></span>
+                  <div class="chance-bar"><div class="chance-fill" id="fcFill" style="width:74%;"></div></div>
+                </div>
+                <p class="forecast-why" id="fcWhy"><b>Why:</b> Volume has topped the plan on three of the last four Mondays, and a billing cycle closes the Friday before.</p>
+                <button class="text-btn" id="fcToggle" aria-expanded="false">Why this call? Show the working ↓</button>
+                <div class="forecast-details" id="fcDetails"><ul id="fcReasons">
+                  <li><b>Trend:</b> The last four Mondays averaged 9% over plan.</li>
+                  <li><b>Calendar:</b> A billing cycle closes Friday, and the Monday after usually runs heavy.</li>
+                  <li><b>History:</b> The same week last year ran 12% over.</li>
+                  <li><b>Plan check:</b> The staffing plan assumes a normal Monday. The engine disagrees, and says why.</li>
+                </ul></div>
+              </div>
+
+              <div class="calib" aria-label="Calibration by tier, illustrative data">
+                <h4>Graded against its own confidence · hit rate vs. expected · illustrative</h4>
+                <div class="calib-row"><span class="tier">Strong</span><div class="calib-track"><div class="calib-fill" data-w="78" style="width:78%;"></div></div><span class="vals">78% / 75%</span></div>
+                <div class="calib-row"><span class="tier">Moderate</span><div class="calib-track"><div class="calib-fill mod" data-w="61" style="width:61%;"></div></div><span class="vals">61% / 60%</span></div>
+                <div class="calib-row"><span class="tier">Slight</span><div class="calib-track"><div class="calib-fill slight" data-w="52" style="width:52%;"></div></div><span class="vals">52% / 55%</span></div>
+              </div>
+
+              <div class="engine-foot">
+                <a class="btn btn-ember btn-sm" href="#contact">Talk through your numbers</a>
+                <span class="sample-note">Illustrative sample</span>
+              </div>
+            </article>
+
+            <!-- Consolidation Analyzer -->
+            <article class="engine-card">
+              <div class="engine-top">
+                <span class="engine-icon amber" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M7.5 10.5l2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <h3>Cyrus Consolidation Analyzer</h3>
+                  <p>Validates and compares independent sources. Each one is shown on its own first, and exceptions go to a person instead of being resolved silently.</p>
+                </div>
+                <span class="live-dot">SAMPLE</span>
+              </div>
+
+              <div class="source-row">
+                <div class="source-box">
+                  <span class="src-name">CRM export</span>
+                  <span class="src-status"><span class="check">✓</span> Customer records · pulled</span>
+                  <p>Records staged and checked against the source file.</p>
+                </div>
+                <div class="source-box">
+                  <span class="src-name">Billing export</span>
+                  <span class="src-status"><span class="check">✓</span> Invoices · pulled</span>
+                  <p>Records staged and checked against the source file.</p>
+                </div>
+              </div>
+
+              <div class="consensus" aria-label="Comparison summary, illustrative data">
+                <div><b>42</b><span>records compared</span></div>
+                <div><b>39</b><span>match</span></div>
+                <div><b>3</b><span>exceptions flagged</span></div>
+              </div>
+
+              <ul class="exception-list">
+                <li><span class="flag">Diff</span><span><b style="color:#fff;">2 customers with different addresses</b> in each system — shown side by side, never merged by guesswork.</span></li>
+                <li><span class="flag">Diff</span><span><b style="color:#fff;">1 invoice with no matching customer</b> — carried as its own line, not dropped.</span></li>
+                <li><span class="flag">Check</span><span><b style="color:#fff;">Stale file caught</b> — an export date mismatch was flagged before anything was combined.</span></li>
+              </ul>
+
+              <div class="engine-foot">
+                <a class="btn btn-ghost btn-sm" href="#contact">Talk through your sources</a>
+                <span class="sample-note">Illustrative sample</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="public-run">
+            <div>
+              <span class="public-tag">Running in public</span>
+              <h3>See both engines work on real NFL data, graded every week</h3>
+              <p>The cards above are samples. The real thing runs on public NFL game and player statistics: analysis, weekly projections with the reasoning shown, and a scorecard that grades each one against what actually happened.</p>
+            </div>
+            <a class="btn btn-light" href="cyrus/index.html">Explore the Cyrus engines <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROCESS TIMELINE ============ -->
+      <section class="section process" id="process">
+        <div class="wrap">
+          <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+            
+            <h2>Simple first. Then scale.</h2>
+            <p style="margin-left:auto;margin-right:auto;">Most automation projects fail by trying to do everything at once. We build in small, working phases you can see and use.</p>
+          </div>
+          <div class="timeline">
+            <div class="step">
+              <div class="step-num">01</div>
+              <div class="step-body">
+                <h3>Map — <span>find the one process worth fixing</span></h3>
+                <p>A short conversation about where the time actually goes, then a written plan with a clear first step and what it should save. No plan, no build.</p>
+                <div class="deliverable"><b>You get</b><span>A written plan: the process, the first step, the expected saving.</span></div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">02</div>
+              <div class="step-body">
+                <h3>Build — <span>make it work, end to end</span></h3>
+                <p>A working first version on real data, tested before it touches anything important. You use it, we watch it, then it goes live.</p>
+                <div class="deliverable"><b>You get</b><span>A working automation running on your real work.</span></div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">03</div>
+              <div class="step-body">
+                <h3>Grow — <span>scale what proves itself</span></h3>
+                <p>Once the first piece earns its keep, we add the next one — the same way, one at a time, each earning its place.</p>
+                <div class="deliverable"><b>You get</b><span>The next piece, plus documentation you keep either way.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about" style="background:var(--paper);">
+        <div class="wrap">
+          <div class="section-head">
+            
+            <h2>The person behind the forge</h2>
+          </div>
+          <div class="about-grid">
+            <aside class="founder-card">
+              <div class="founder-initials" aria-hidden="true">RL</div>
+              <h3>Robert Legorreta</h3>
+              <p class="role">Founder · Cyrus Forge Systems, LLC · Bedford, Texas</p>
+              <p>Telecommunications and enterprise systems professional. For nearly nine years at Verizon, he supported the telephony platforms behind large-scale contact centers and built the automations that fit their day-to-day workflows.</p>
+              <div class="founder-stats">
+                <div><b>~30 yrs</b><span>in telecom, since 1996</span></div>
+                <div><b>100+</b><span>contact centers supported</span></div>
+                <div><b>~9 yrs</b><span>enterprise telephony at Verizon</span></div>
+                <div><b>2026</b><span>Cyrus Forge founded</span></div>
+              </div>
+            </aside>
+            <div class="about-copy">
+              <p>Before Verizon, Robert spent <b>two decades in wireless retail and operations leadership</b> — from Best Buy's wireless division to directing employee relations and training at Cricket Wireless. That experience shapes how Cyrus Forge works: <b>automation only succeeds when it fits the people who use it.</b></p>
+              <p>He backs the work with study, and keeps adding to it. The tools we build for clients — and the ones we build for ourselves, like the Cyrus engines above — all follow the same rule: <b>start with one process, make it work end to end, then grow from there.</b></p>
+              <p class="cred-label">Credentials</p>
+              <ul class="cred-list">
+                <li>Artificial Intelligence</li>
+                <li>Data Analytics · SQL &amp; Tableau</li>
+                <li>Python Automation</li>
+                <li>AWS Amazon Connect</li>
+                <li>Google AI &amp; Prompting</li>
+              </ul>
+              <p class="cred-label">Known for</p>
+              <ul class="cred-list">
+                <li>A multi-day audit cut to minutes</li>
+                <li>A six-figure one-time license saving</li>
+                <li>Thousands of endpoints migrated</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="wrap contact-grid">
+          <div>
+            <span class="kicker on-dark">Let's talk</span>
+            <h2>Tell us which task eats the most time</h2>
+            <p class="lede">One process. That's the whole first conversation — what it is, how long it takes, and whether automation makes sense for it.</p>
+            <ul class="contact-points">
+              <li><span class="check">✓</span><span><b>Reply within one business day</b> — with a straight answer on whether it's worth automating.</span></li>
+              <li><span class="check">✓</span><span><b>No data needed yet.</b> Just describe the task. Please don't send files or records; we start with a conversation.</span></li>
+              <li><span class="check">✓</span><span><b>No platform pitch.</b> We build on the AI you already use, or the one that fits.</span></li>
+              <li><span class="check">✓</span><span><b>Prefer email?</b> <a href="mailto:contact@cyrusforgesystems.com">contact@cyrusforgesystems.com</a></span></li>
+            </ul>
+          </div>
+          <div class="contact-form">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <label>Your name
+                  <input type="text" name="name" placeholder="Jane Smith" autocomplete="name" required />
+                </label>
+                <label>Email
+                  <input type="email" name="email" placeholder="jane@company.com" autocomplete="email" required />
+                </label>
+              </div>
+              <label>Which task eats the most time?
+                <select name="process">
+                  <option>Weekly report</option>
+                  <option>Intake / data entry</option>
+                  <option>Inbox triage</option>
+                  <option>Scheduling</option>
+                  <option>Something else</option>
+                </select>
+              </label>
+              <label>Anything we should know?
+                <textarea name="notes" rows="3" placeholder="How long it takes now, what tools are involved…"></textarea>
+              </label>
+              <button class="btn btn-ember" type="submit" style="width:100%;">Send it to the forge</button>
+              <p class="form-promise"><span aria-hidden="true">◷</span> Opens your email app with the message ready. We reply within one business day.</p>
+            </form>
+            <div class="form-success" id="formSuccess" role="status">
+              <span class="check">✓</span>
+              <h3>Your email is ready to send</h3>
+              <p>Your email app should have opened with the message filled in. Press send and it's on its way. If nothing opened, write to <a href="mailto:contact@cyrusforgesystems.com">contact@cyrusforgesystems.com</a>.</p>
+              <button class="btn btn-ghost btn-sm" id="formReset" type="button">Back to the form</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <span>© 2026 Cyrus Forge Systems, LLC · Bedford, Texas</span>
+        <span>Architected around your business. Built to last.</span>
+        <span><a href="cyrus/index.html">Cyrus engines</a> · <a href="mailto:contact@cyrusforgesystems.com">Contact</a></span>
       </div>
-      <p class="platforms">Platforms we build on: <strong>Claude, ChatGPT, Gemini, Meta Muse, Microsoft Copilot, Google Workspace</strong>, and custom code where it fits better.</p>
-    </div>
-  </section>
+    </footer>
 
-  <section id="approach" class="wrap section" aria-labelledby="approach-title">
-    <h2 id="approach-title">Simple first. Then scale.</h2>
-    <p class="section-intro">Most automation projects fail by trying to do everything at once. We build in small, working phases you can see and use.</p>
-    <ol class="steps grid grid-260">
-      <li>
-        <p class="num">01 · MAP</p>
-        <h3>Find the one process worth fixing</h3>
-        <p>A short conversation about where time goes, then a written plan with a clear first step and what it should save.</p>
-      </li>
-      <li>
-        <p class="num">02 · BUILD</p>
-        <h3>Make it work, end to end</h3>
-        <p>A working first version on real data, tested before it touches anything important.</p>
-      </li>
-      <li>
-        <p class="num">03 · GROW</p>
-        <h3>Scale what proves itself</h3>
-        <p>Once the first piece earns its keep, we add the next one, with documentation you can keep.</p>
-      </li>
-    </ol>
-  </section>
-
-  <section class="wrap" style="padding-bottom:80px" aria-labelledby="cyrus-title">
-    <div class="dark-panel">
-      <div>
-        <p class="eyebrow">A live demonstration</p>
-        <h2 id="cyrus-title">Forecasting and decision support, with measurable results.</h2>
-        <p>Explore two distinct workflows: the Insight Engine estimates outcomes from historical data, while the Consolidation Analyzer validates and compares independent sources. Learn how each engine works, then explore a detailed application example.</p>
-      </div>
-      <a class="btn btn-light" href="cyrus/index.html">Explore the engines
-        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#0E1A2B" stroke-width="2"><path d="M4 9h10"/><path d="M10 5l4 4-4 4"/></svg></a>
-    </div>
-  </section>
-
-  <section id="about" class="band">
-    <div class="wrap section split">
-      <div><h2>About</h2></div>
-      <div>
-        <p style="margin:0 0 16px;font-size:18px;line-height:1.7">Cyrus Forge Systems, LLC was founded in 2026 by Robert Legorreta, a telecommunications and enterprise systems professional with nearly 30 years of experience. For nearly nine years at Verizon, a Fortune 500 company, he supported the telephony platforms behind more than 100 contact centers and built the automations that fit their day-to-day workflows.</p>
-        <p class="muted" style="margin:0 0 16px;font-size:17px;line-height:1.7">Robert is passionate about AI and automation, and he backs that passion with study. He holds credentials in artificial intelligence, data analytics with SQL and Tableau, Python automation, and AWS Amazon Connect, and he keeps adding to them. Cyrus Forge Systems is where that work becomes practical: the tools we build for clients, and the ones we build for ourselves, like the Cyrus engines.</p>
-        <p class="muted" style="margin:0;font-size:17px;line-height:1.7">Before Verizon, he spent two decades in wireless retail and operations leadership, from Best Buy's wireless division to directing employee relations and training at Cricket Wireless. That experience shapes how we work: automation only succeeds when it fits the people who use it.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="wrap section split">
-    <div>
-      <h2 style="margin-bottom:12px">Let's talk</h2>
-      <p class="muted" style="margin:0 0 16px;font-size:17px;line-height:1.6">Tell us which task eats the most time. We'll reply within one business day with whether automation makes sense for it.</p>
-      <p style="margin:0">Email: <a href="mailto:contact@cyrusforgesystems.com">contact@cyrusforgesystems.com</a></p>
-    </div>
-    <!-- For now the form opens the visitor's email app addressed to contact@cyrusforgesystems.com. -->
-    <form class="card form" id="contact-form" aria-label="Contact form" action="mailto:contact@cyrusforgesystems.com" method="get">
-      <label>Name
-        <input type="text" name="name" autocomplete="name" required>
-      </label>
-      <label>Email
-        <input type="email" name="email" autocomplete="email" required>
-      </label>
-      <label class="full">What would you like to automate?
-        <textarea name="message" rows="5" required></textarea>
-      </label>
-      <div class="full">
-        <button class="btn btn-primary" type="submit">Send message</button>
-        <p class="muted" style="margin:10px 0 0;font-size:14px">Opens your email app with your message ready to send.</p>
-      </div>
-    </form>
     <script>
-      document.getElementById('contact-form').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var f = e.target;
-        var subject = 'Automation inquiry from ' + f.name.value;
-        var body = f.message.value + '\n\n' + f.name.value + '\n' + f.email.value;
-        window.location.href = 'mailto:contact@cyrusforgesystems.com?subject=' +
-          encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      });
-    </script>
-  </section>
-</main>
+      (function(){
+        "use strict";
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div><p class="footer-brand">CYRUS FORGE SYSTEMS</p><p class="footer-motto">Automate one thing well. The rest will follow.</p></div>
-    <div class="footer-links">
-      <a href="#services">Services</a>
-      <a href="#approach">How we work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="cyrus/index.html">Cyrus engines</a>
-    </div>
-    <p class="footer-small">© 2026 Cyrus Forge Systems, LLC</p>
-  </div>
-</footer>
-</body>
+        /* Duplicate ticker content for a seamless loop */
+        var track = document.getElementById('tickerTrack');
+        track.innerHTML += track.innerHTML;
+
+        /* ---------- Process picker ---------- */
+        var PROCESSES = [
+          {
+            id:'intake', label:'Intake',
+            before:'New requests land in email, a form and a spreadsheet. Someone reads each one, retypes the details into the system, and chases whatever is missing.',
+            beforeTime:'~45 min per request, by hand',
+            after:'Requests arrive in one place, details land in the system on their own, and missing pieces get flagged back to the sender automatically.',
+            afterTime:'~2 min to review & approve',
+            phase:'BUILD JOB', note:'Usually the first build after a short Map — the flow is well understood and the saving shows up in week one.'
+          },
+          {
+            id:'entry', label:'Data entry',
+            before:'The same numbers get typed into two or three tools that never talk to each other. Typos travel with them, and nobody finds out until the report is wrong.',
+            beforeTime:'Hours a week, plus the cleanup',
+            after:'Enter it once. The workflow moves it everywhere else it belongs, checks it on the way, and logs what it did.',
+            afterTime:'Minutes — mostly spot-checking',
+            phase:'BUILD JOB', note:'A classic first automation: integrations plus a validation step, built on the tools already in place.'
+          },
+          {
+            id:'report', label:'Weekly report',
+            before:'Every week someone pulls numbers from three places, rebuilds the same spreadsheet, formats it the same way, and sends it — three hours of copy-paste wearing a report\u2019s clothes.',
+            beforeTime:'3 hours, every single week',
+            after:'The report builds itself from the source data and lands in your inbox ready to send. You read it instead of assembling it.',
+            afterTime:'5 minutes, start to sent',
+            phase:'BUILD JOB', note:'The same example leads the services section below — the most common place to start.'
+          },
+          {
+            id:'inbox', label:'Inbox triage',
+            before:'The inbox is the to-do list, the archive and the anxiety. Urgent mail hides under newsletters, and follow-ups depend on somebody remembering.',
+            beforeTime:'First hour of every day, gone',
+            after:'An assistant sorts, drafts and flags: routine mail answered from templates you approved, anything that matters surfaced at the top.',
+            afterTime:'10 minutes to clear the queue',
+            phase:'MAP FIRST', note:'Starts with a Map — we agree the sorting rules and what the assistant may never send without you.'
+          },
+          {
+            id:'scheduling', label:'Scheduling',
+            before:'Booking anything means a chain of emails, a calendar checked twice, and a reminder that lives in somebody\u2019s head until it doesn\u2019t.',
+            beforeTime:'~20 min of back-and-forth per booking',
+            after:'Availability is checked, the invite goes out, confirmations and reminders run themselves — you just show up.',
+            afterTime:'Booked in one reply',
+            phase:'GROW JOB', note:'Often the second piece we add once intake or reporting is already running — it plugs straight into them.'
+          }
+        ];
+
+        var chipsBox = document.getElementById('processChips');
+        var panel = document.getElementById('pickerPanel');
+        var els = {
+          before: document.getElementById('baBeforeText'),
+          beforeTime: document.getElementById('baBeforeTime'),
+          after: document.getElementById('baAfterText'),
+          afterTime: document.getElementById('baAfterTime'),
+          phase: document.getElementById('phaseTag'),
+          note: document.getElementById('phaseNote')
+        };
+
+        function selectProcess(p, btn){
+          var buttons = chipsBox.querySelectorAll('.chip');
+          for (var i=0;i<buttons.length;i++) buttons[i].setAttribute('aria-pressed','false');
+          btn.setAttribute('aria-pressed','true');
+          els.before.textContent = p.before;
+          els.beforeTime.textContent = p.beforeTime;
+          els.after.textContent = p.after;
+          els.afterTime.textContent = p.afterTime;
+          els.phase.textContent = 'This is a ' + p.phase;
+          els.note.textContent = p.note;
+          panel.classList.remove('swap');
+          void panel.offsetWidth;
+          panel.classList.add('swap');
+        }
+
+        PROCESSES.forEach(function(p, idx){
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'chip';
+          b.textContent = p.label;
+          b.setAttribute('aria-pressed', idx===2 ? 'true' : 'false');
+          b.addEventListener('click', function(){ selectProcess(p, b); });
+          chipsBox.appendChild(b);
+          if (idx===2) {
+            els.before.textContent = p.before;
+            els.beforeTime.textContent = p.beforeTime;
+            els.after.textContent = p.after;
+            els.afterTime.textContent = p.afterTime;
+            els.phase.textContent = 'This is a ' + p.phase;
+            els.note.textContent = p.note;
+          }
+        });
+
+        /* ---------- Insight Engine sample forecasts ---------- */
+        var FORECASTS = [
+          {
+            id:'calls', tab:'Monday call volume',
+            name:'Monday call volume — over the staffing plan', game:'Support queue · next Monday',
+            tier:'STRONG', chance:74,
+            why:'<b>Why:</b> Volume has topped the plan on three of the last four Mondays, and a billing cycle closes the Friday before.',
+            reasons:[
+              '<b>Trend:</b> The last four Mondays averaged 9% over plan.',
+              '<b>Calendar:</b> A billing cycle closes Friday, and the Monday after usually runs heavy.',
+              '<b>History:</b> The same week last year ran 12% over.',
+              '<b>Plan check:</b> The staffing plan assumes a normal Monday. The engine disagrees, and says why.'
+            ]
+          },
+          {
+            id:'invoices', tab:'Month-end invoices',
+            name:'Month-end invoices — late past the 5th', game:'Accounts payable · this month\u2019s close',
+            tier:'MODERATE', chance:61,
+            why:'<b>Why:</b> Two large vendors have slipped two months running, but a shorter approval chain trims the risk.',
+            reasons:[
+              '<b>Pattern:</b> Two of the five largest vendors were late in each of the last two closes.',
+              '<b>Change:</b> Approvals dropped from three sign-offs to two this month.',
+              '<b>Volume:</b> Invoice count is up 15% on last month.',
+              '<b>Confidence:</b> The process change is new and untested, which is why this is Moderate, not Strong.'
+            ]
+          }
+        ];
+
+        var tabsBox = document.getElementById('forecastTabs');
+        var fc = {
+          name: document.getElementById('fcName'),
+          game: document.getElementById('fcGame'),
+          pill: document.getElementById('fcPill'),
+          chance: document.getElementById('fcChance'),
+          fill: document.getElementById('fcFill'),
+          why: document.getElementById('fcWhy'),
+          reasons: document.getElementById('fcReasons'),
+          details: document.getElementById('fcDetails'),
+          toggle: document.getElementById('fcToggle')
+        };
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function countTo(el, target){
+          if (reduceMotion){ el.textContent = target; return; }
+          var start = null;
+          function frame(ts){
+            if (!start) start = ts;
+            var t = Math.min((ts - start) / 700, 1);
+            el.textContent = Math.round(target * t);
+            if (t < 1) requestAnimationFrame(frame);
+          }
+          requestAnimationFrame(frame);
+        }
+
+        function selectForecast(f, btn){
+          var buttons = tabsBox.querySelectorAll('.engine-tab');
+          for (var i=0;i<buttons.length;i++) buttons[i].setAttribute('aria-pressed','false');
+          btn.setAttribute('aria-pressed','true');
+          fc.name.textContent = f.name;
+          fc.game.textContent = f.game;
+          fc.pill.textContent = f.tier;
+          fc.pill.className = 'pill ' + (f.tier === 'STRONG' ? 'pill-strong' : 'pill-moderate');
+          fc.why.innerHTML = f.why;
+          fc.reasons.innerHTML = f.reasons.map(function(r){ return '<li>' + r + '</li>'; }).join('');
+          fc.fill.className = 'chance-fill' + (f.tier === 'STRONG' ? '' : ' moderate');
+          fc.fill.style.width = '0%';
+          requestAnimationFrame(function(){
+            requestAnimationFrame(function(){ fc.fill.style.width = f.chance + '%'; });
+          });
+          countTo(fc.chance, f.chance);
+        }
+
+        var firstBtn = null;
+        FORECASTS.forEach(function(f, idx){
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'engine-tab';
+          b.textContent = f.tab;
+          b.setAttribute('aria-pressed', idx===0 ? 'true' : 'false');
+          b.addEventListener('click', function(){ selectForecast(f, b); });
+          tabsBox.appendChild(b);
+          if (idx===0) firstBtn = b;
+        });
+
+        fc.toggle.addEventListener('click', function(){
+          var open = fc.details.classList.toggle('open');
+          fc.toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          fc.toggle.textContent = open ? 'Hide the working ↑' : 'Why this call? Show the working ↓';
+        });
+
+        /* Animate forecast + calibration bars when the engines section scrolls into view */
+        var enginesSeen = false;
+        function animateEngines(){
+          if (enginesSeen) return;
+          enginesSeen = true;
+          if (firstBtn) selectForecast(FORECASTS[0], firstBtn);
+          var fills = document.querySelectorAll('.calib-fill');
+          for (var i=0;i<fills.length;i++) fills[i].style.width = fills[i].getAttribute('data-w') + '%';
+        }
+        if ('IntersectionObserver' in window && !reduceMotion){
+          var io = new IntersectionObserver(function(entries){
+            entries.forEach(function(e){ if (e.isIntersecting){ animateEngines(); io.disconnect(); } });
+          }, { threshold: 0.25 });
+          io.observe(document.getElementById('engines'));
+        } else {
+          animateEngines();
+        }
+
+        /* ---------- Phone menu ---------- */
+        var navToggle = document.getElementById('navToggle');
+        var navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', function(){
+          var open = navLinks.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        navLinks.addEventListener('click', function(ev){
+          if (ev.target.tagName === 'A'){
+            navLinks.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        /* ---------- Contact form: opens the visitor's email app ---------- */
+        var form = document.getElementById('contactForm');
+        var success = document.getElementById('formSuccess');
+        form.addEventListener('submit', function(ev){
+          ev.preventDefault();
+          var name = form.querySelector('input[name="name"]');
+          var email = form.querySelector('input[name="email"]');
+          if (!name.value.trim()){ name.focus(); return; }
+          if (!email.value.trim() || email.value.indexOf('@') === -1){ email.focus(); return; }
+          var proc = form.querySelector('select[name="process"]').value;
+          var notes = form.querySelector('textarea[name="notes"]').value;
+          var who = name.value.trim();
+          var body = 'Task that eats the most time: ' + proc + '\n\n' + notes + '\n\n' + who + '\n' + email.value.trim();
+          window.location.href = 'mailto:contact@cyrusforgesystems.com?subject=' +
+            encodeURIComponent('Automation inquiry from ' + who) + '&body=' + encodeURIComponent(body);
+          form.style.display = 'none';
+          success.classList.add('show');
+        });
+        document.getElementById('formReset').addEventListener('click', function(){
+          success.classList.remove('show');
+          form.style.display = '';
+          form.reset();
+        });
+      })();
+    </script>
+  </body>
 </html>

@@ -1,115 +1,653 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cyrus Engines | Cyrus Forge Systems</title>
-<meta name="description" content="Explore Cyrus forecasting and decision-support methods, with potential applications in workflow automation, operational planning and AI-assisted analysis.">
-<link rel="icon" href="../assets/favicon.png" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css?v=202610282235">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" href="../assets/favicon.png" type="image/png" />
+    <title>Cyrus Engines | Cyrus Forge Systems</title>
+    <meta name="description" content="The Cyrus Insight Engine and the Cyrus Consolidation Analyzer: how each one works, with a detailed worked example." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --navy:#0E1A2B;
+        --navy-2:#132539;
+        --navy-3:#1B324E;
+        --green:#1E6B4A;
+        --green-bright:#2E9E6B;
+        --green-soft:#E3EFE8;
+        --ember:#E8622A;
+        --amber:#C98A2B;
+        --paper:#F6F7F9;
+        --paper-warm:#FAF5EC;
+        --card:#FFFFFF;
+        --ink:#16222F;
+        --ink-soft:#42536A;
+        --line:#DCE3EA;
+        --line-dark:#2A415C;
+        --on-navy:#EAF0F6;
+        --on-navy-soft:#A9BCD2;
+        --radius:14px;
+        --font-head:"Barlow Condensed", "Arial Narrow", sans-serif;
+        --font-body:"Inter", system-ui, sans-serif;
+        --font-mono:"JetBrains Mono", ui-monospace, monospace;
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0;
+        font-family:var(--font-body);
+        color:var(--ink);
+        background:var(--paper);
+        line-height:1.55;
+        -webkit-font-smoothing:antialiased;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]), textarea{ min-height:2.25rem; }
+      img{ max-width:100%; display:block; }
+      a{ color:var(--green); }
+      :focus-visible{ outline:3px solid var(--amber); outline-offset:2px; border-radius:4px; }
 
-<header class="site-header">
-  <nav class="wrap site-nav" aria-label="Site">
-    <a class="brand" href="../index.html">
-      <video class="brand-mark" autoplay muted loop playsinline preload="auto" poster="../assets/hawk-poster.jpg" aria-hidden="true" width="84" height="50"><source src="../assets/hawk-loop.webm" type="video/webm"><source src="../assets/hawk-loop.mp4" type="video/mp4"></video>
-      <span>CYRUS FORGE SYSTEMS</span>
-    </a>
-    <div class="nav-links">
-      <a href="../index.html">Home</a>
-      <a href="index.html" aria-current="page">Cyrus</a>
-      <a href="../index.html#contact">Contact</a>
-    </div>
-  </nav>
-</header>
+      .wrap{ max-width:1180px; margin:0 auto; padding:0 20px; }
 
-<main id="main">
-  <section class="wrap hero" style="padding-top:88px;padding-bottom:72px;gap:48px">
-    <div class="hero-text">
-      <p class="eyebrow">Cyrus Forge Systems · Tools and demonstrations</p>
-      <h1 style="font-size:clamp(42px,6vw,64px)">Cyrus Engines</h1>
-      <p class="lead" style="max-width:620px">Explore two different workflows: use historical data to estimate outcomes, or bring independent sources together for a traceable comparison. Start with how each engine works, then follow its detailed example.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#tools">Explore the engines
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M4 9h10"/><path d="M10 5l4 4-4 4"/></svg></a>
-        <a class="btn btn-secondary" href="#how">How it works</a>
+      h1,h2,h3{ font-family:var(--font-head); line-height:1.02; margin:0; letter-spacing:.01em; }
+      h2{ font-size:clamp(2rem, 4.6vw, 3.1rem); font-weight:600; text-transform:uppercase; }
+      h3{ font-size:1.45rem; font-weight:600; }
+      .section{ padding:72px 0; }
+      .section-head{ max-width:640px; margin-bottom:34px; }
+      .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin:12px 0 0; }
+      .kicker{
+        display:inline-block; font-family:var(--font-mono); font-size:.72rem; font-weight:600;
+        letter-spacing:.16em; text-transform:uppercase; color:var(--green);
+        border:1px solid currentColor; border-radius:999px; padding:5px 12px; margin-bottom:16px;
+      }
+      .kicker.on-dark{ color:#7FD1A8; }
+
+      /* ---------- Nav ---------- */
+      .nav{
+        position:sticky; top:0; z-index:50;
+        background:rgba(14,26,43,.97); color:var(--on-navy);
+        border-bottom:1px solid var(--line-dark);
+      }
+      .nav-inner{ display:flex; align-items:center; gap:18px; padding:12px 0; flex-wrap:wrap; }
+      .brand{ display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--on-navy); margin-right:auto; }
+      .brand-mark{
+        width:38px; height:38px; border-radius:9px; background:var(--green);
+        display:grid; place-items:center; font-family:var(--font-head); font-weight:700;
+        font-size:1.05rem; color:#fff; letter-spacing:.03em; flex:none;
+      }
+      .brand-name{ font-family:var(--font-head); font-size:1.3rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; line-height:1; }
+      .brand-name small{ display:block; font-family:var(--font-mono); font-size:.58rem; letter-spacing:.22em; color:var(--on-navy-soft); margin-top:3px; }
+      .nav-links{ display:flex; gap:4px; flex-wrap:wrap; }
+      .nav-links a{
+        color:var(--on-navy-soft); text-decoration:none; font-size:.92rem; font-weight:500;
+        padding:9px 12px; border-radius:8px; min-height:2.25rem; display:inline-flex; align-items:center;
+      }
+      .nav-links a:hover{ color:#fff; background:var(--navy-3); }
+
+      .btn{
+        display:inline-flex; align-items:center; justify-content:center; gap:8px;
+        font-family:var(--font-body); font-weight:600; font-size:.98rem;
+        padding:12px 22px; border-radius:10px; border:2px solid transparent;
+        text-decoration:none; cursor:pointer; min-height:3rem; transition:background .15s ease, transform .15s ease;
+      }
+      .btn-ember{ background:var(--ember); color:#fff; }
+      .btn-ember:hover{ background:#D14E1D; }
+      .btn-green{ background:var(--green); color:#fff; }
+      .btn-green:hover{ background:#17573C; }
+      .btn-ghost{ background:transparent; color:var(--on-navy); border-color:var(--line-dark); }
+      .btn-ghost:hover{ border-color:var(--on-navy-soft); }
+      .btn-ghost-dark{ background:transparent; color:var(--ink); border-color:#B9C6D2; }
+      .btn-ghost-dark:hover{ border-color:var(--ink); }
+      .btn-sm{ padding:8px 16px; min-height:2.5rem; font-size:.9rem; }
+
+      /* ---------- Hero ---------- */
+      .hero{ background:var(--navy); color:var(--on-navy); overflow:hidden; }
+      .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:0; align-items:stretch; }
+      .hero-copy{ padding:64px 20px 56px max(20px, calc((100vw - 1180px)/2 + 20px)); padding-right:28px; }
+      .hero h1{
+        font-size:clamp(2.9rem, 6.4vw, 4.9rem); font-weight:700; text-transform:uppercase;
+        line-height:.98; margin:18px 0 0;
+      }
+      .hero h1 .accent{ color:var(--ember); }
+      .hero-position{
+        font-family:var(--font-head); font-size:clamp(1.35rem,2.6vw,1.8rem); font-weight:500;
+        color:#7FD1A8; letter-spacing:.02em; margin:20px 0 0; text-transform:uppercase;
+      }
+      .hero-lede{ color:var(--on-navy-soft); font-size:1.08rem; max-width:34rem; margin:14px 0 0; }
+      .hero-cta{ display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+      .hero-stats{ display:flex; gap:0; flex-wrap:wrap; margin-top:40px; border-top:1px solid var(--line-dark); padding-top:22px; }
+      .hero-stat{ padding-right:26px; margin-right:26px; border-right:1px solid var(--line-dark); }
+      .hero-stat:last-child{ border-right:none; margin-right:0; padding-right:0; }
+      .hero-stat b{ display:block; font-family:var(--font-head); font-size:1.7rem; font-weight:600; color:#fff; line-height:1; }
+      .hero-stat span{ font-size:.8rem; color:var(--on-navy-soft); }
+      .hero-art{ position:relative; min-height:420px; }
+      .hero-art img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:72% center; }
+      .hero-art::after{
+        content:""; position:absolute; inset:0;
+        background:linear-gradient(to right, var(--navy) 0%, rgba(14,26,43,0) 26%);
+      }
+      .hero-badge{
+        position:absolute; left:18px; bottom:18px; z-index:2;
+        background:rgba(14,26,43,.88); border:1px solid var(--amber); color:#F3D9A4;
+        font-family:var(--font-mono); font-size:.72rem; letter-spacing:.08em;
+        padding:8px 13px; border-radius:999px;
+      }
+      .hero-badge b{ color:#fff; }
+
+      /* ---------- Ticker ---------- */
+      .ticker{ background:var(--green); color:#DFF2E7; overflow:hidden; }
+      .ticker-track{
+        display:flex; gap:0; white-space:nowrap; width:max-content;
+        animation:tick 30s linear infinite; padding:11px 0;
+        font-family:var(--font-mono); font-size:.82rem; letter-spacing:.14em; text-transform:uppercase;
+      }
+      .ticker-track span{ padding:0 26px; }
+      .ticker-track i{ color:#8FD3AE; font-style:normal; }
+      @keyframes tick{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+
+      /* ---------- Process picker ---------- */
+      .picker{ background:var(--paper); }
+      .chips{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
+      .chip{
+        font-family:var(--font-body); font-size:.95rem; font-weight:600;
+        background:var(--card); color:var(--ink); border:2px solid var(--line);
+        border-radius:999px; padding:10px 20px; cursor:pointer; min-height:2.75rem;
+      }
+      .chip:hover{ border-color:var(--green); }
+      .chip[aria-pressed="true"]{ background:var(--green); border-color:var(--green); color:#fff; }
+      .picker-panel{
+        background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+        padding:28px; display:grid; grid-template-columns:1fr auto 1fr; gap:22px; align-items:stretch;
+        box-shadow:0 10px 30px rgba(14,26,43,.06);
+      }
+      .picker-panel.swap{ animation:swap .28s ease; }
+      @keyframes swap{ from{ opacity:.25; transform:translateY(5px); } to{ opacity:1; transform:none; } }
+      .ba{ border-radius:10px; padding:18px 20px; }
+      .ba-before{ background:#FBEEE9; border:1px solid #F0CDBE; }
+      .ba-after{ background:var(--green-soft); border:1px solid #BCD8C8; }
+      .ba h4{ margin:0 0 8px; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; }
+      .ba-before h4{ color:#B34A24; }
+      .ba-after h4{ color:var(--green); }
+      .ba p{ margin:0; font-size:.98rem; }
+      .ba .big{ font-family:var(--font-head); font-size:1.6rem; font-weight:600; display:block; margin-top:10px; line-height:1.05; }
+      .picker-arrow{ align-self:center; font-size:1.7rem; color:var(--ember); font-weight:700; }
+      .picker-meta{ grid-column:1 / -1; display:flex; gap:12px; flex-wrap:wrap; align-items:center; border-top:1px dashed var(--line); padding-top:18px; }
+      .phase-tag{
+        font-family:var(--font-mono); font-size:.74rem; font-weight:600; letter-spacing:.1em;
+        background:var(--navy); color:#fff; border-radius:6px; padding:6px 11px; text-transform:uppercase;
+      }
+      .picker-meta p{ margin:0; color:var(--ink-soft); font-size:.94rem; flex:1; min-width:220px; }
+
+      /* ---------- Bento ---------- */
+      .bento-section{ background:var(--card); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+      .bento{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+      .bento-card{
+        border:1px solid var(--line); border-radius:var(--radius); padding:26px;
+        background:var(--paper); display:flex; flex-direction:column; gap:10px;
+      }
+      .bento-card h3{ font-size:1.55rem; text-transform:uppercase; }
+      .bento-card p{ margin:0; color:var(--ink-soft); font-size:.97rem; }
+      .bento-big{ grid-column:span 2; grid-row:span 2; background:var(--navy); color:var(--on-navy); border-color:var(--navy); padding:32px; }
+      .bento-big h3{ font-size:2.1rem; color:#fff; }
+      .bento-big p{ color:var(--on-navy-soft); font-size:1.02rem; max-width:30rem; }
+      .flow{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:14px 0 4px; }
+      .flow-step{
+        background:var(--navy-3); border:1px solid var(--line-dark); color:#fff;
+        font-family:var(--font-mono); font-size:.8rem; font-weight:600; letter-spacing:.06em;
+        padding:10px 14px; border-radius:8px;
+      }
+      .flow-arrow{ color:var(--ember); font-weight:700; }
+      .flow-note{ font-size:.85rem; color:var(--on-navy-soft); }
+      .big-example{
+        margin-top:auto; background:var(--navy-2); border:1px solid var(--line-dark);
+        border-left:4px solid var(--ember); border-radius:10px; padding:16px 18px;
+        display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+      }
+      .big-example .from{ font-family:var(--font-head); font-size:1.5rem; color:var(--on-navy-soft); text-decoration:line-through; text-decoration-color:var(--ember); text-decoration-thickness:2px; }
+      .big-example .to{ font-family:var(--font-head); font-size:2rem; font-weight:700; color:#7FD1A8; }
+      .big-example span{ font-size:.88rem; color:var(--on-navy-soft); }
+      .bento-num{ font-family:var(--font-mono); font-size:.72rem; color:var(--green); letter-spacing:.14em; font-weight:600; }
+      .bento-wide{ grid-column:span 3; background:var(--paper-warm); border-color:#EADFC8; flex-direction:row; align-items:center; gap:18px; flex-wrap:wrap; }
+      .bento-wide p{ flex:1; min-width:240px; }
+      .platform-list{ font-family:var(--font-mono); font-size:.8rem; letter-spacing:.05em; color:var(--ink); font-weight:600; }
+
+      /* ---------- Engines ---------- */
+      .engines{ background:var(--navy); color:var(--on-navy); }
+      .engines .section-head p{ color:var(--on-navy-soft); }
+      .engines h2{ color:#fff; }
+      .engine-grid{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+      .engine-card{
+        background:var(--navy-2); border:1px solid var(--line-dark); border-radius:var(--radius);
+        padding:28px; display:flex; flex-direction:column; gap:16px;
+      }
+      .engine-top{ display:flex; align-items:flex-start; gap:14px; }
+      .engine-icon{
+        width:46px; height:46px; flex:none; border-radius:11px; display:grid; place-items:center;
+        background:var(--green); color:#fff;
+      }
+      .engine-icon.amber{ background:var(--amber); color:#241A05; }
+      .engine-icon svg{ width:24px; height:24px; }
+      .engine-top h3{ color:#fff; font-size:1.7rem; text-transform:uppercase; }
+      .engine-top p{ margin:4px 0 0; color:var(--on-navy-soft); font-size:.93rem; }
+      .live-dot{ margin-left:auto; display:inline-flex; align-items:center; gap:7px; font-family:var(--font-mono); font-size:.68rem; letter-spacing:.14em; color:#7FD1A8; flex:none; padding-top:6px; }
+      .live-dot::before{ content:""; width:8px; height:8px; border-radius:50%; background:var(--green-bright); animation:pulse 1.8s ease infinite; }
+      @keyframes pulse{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+      .sample-note{ font-family:var(--font-mono); font-size:.68rem; letter-spacing:.1em; color:var(--on-navy-soft); text-transform:uppercase; }
+
+      .forecast{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:20px; }
+      .forecast-head{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+      .forecast-head b{ font-size:1.06rem; color:#fff; }
+      .forecast-head .game{ color:var(--on-navy-soft); font-size:.86rem; }
+      .pill{
+        margin-left:auto; font-family:var(--font-mono); font-size:.7rem; font-weight:600;
+        letter-spacing:.12em; padding:6px 12px; border-radius:999px; text-transform:uppercase;
+      }
+      .pill-strong{ background:var(--green); color:#fff; }
+      .pill-moderate{ background:#2F5D8A; color:#fff; }
+      .chance-row{ display:flex; align-items:center; gap:14px; margin-top:16px; }
+      .chance-num{ font-family:var(--font-head); font-size:2.5rem; font-weight:700; color:#fff; line-height:1; }
+      .chance-num small{ font-size:1.1rem; color:var(--on-navy-soft); font-weight:500; }
+      .chance-bar{ flex:1; height:12px; background:var(--navy-3); border-radius:999px; overflow:hidden; }
+      .chance-fill{ height:100%; width:0; background:linear-gradient(to right, var(--green), var(--green-bright)); border-radius:999px; transition:width 1s ease; }
+      .chance-fill.moderate{ background:linear-gradient(to right, #2F5D8A, #4E86B8); }
+      .forecast-why{ margin:14px 0 0; color:var(--on-navy-soft); font-size:.93rem; }
+      .forecast-why b{ color:var(--on-navy); }
+      .forecast-details{ display:none; margin-top:14px; border-top:1px dashed var(--line-dark); padding-top:14px; }
+      .forecast-details.open{ display:block; }
+      .forecast-details ul{ margin:0; padding-left:18px; color:var(--on-navy-soft); font-size:.92rem; }
+      .forecast-details li{ margin-bottom:6px; }
+      .forecast-details li b{ color:var(--on-navy); }
+      .text-btn{
+        background:none; border:none; color:#7FD1A8; font-family:var(--font-body); font-weight:600;
+        font-size:.92rem; cursor:pointer; padding:10px 4px; min-height:2.5rem; text-align:left;
+      }
+      .text-btn:hover{ text-decoration:underline; }
+      .engine-tabs{ display:flex; gap:8px; flex-wrap:wrap; }
+      .engine-tab{
+        font-family:var(--font-body); font-weight:600; font-size:.88rem; cursor:pointer;
+        background:var(--navy-3); color:var(--on-navy-soft); border:1px solid var(--line-dark);
+        border-radius:999px; padding:9px 16px; min-height:2.5rem;
+      }
+      .engine-tab[aria-pressed="true"]{ background:#fff; color:var(--navy); border-color:#fff; }
+
+      .source-row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+      .source-box{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:16px 18px; }
+      .source-box .src-name{ font-family:var(--font-head); font-size:1.25rem; font-weight:600; color:#fff; text-transform:uppercase; letter-spacing:.03em; }
+      .source-box .src-status{ display:flex; align-items:center; gap:8px; color:#7FD1A8; font-size:.88rem; font-weight:600; margin-top:4px; }
+      .check{
+        width:20px; height:20px; border-radius:50%; background:var(--green); color:#fff; flex:none;
+        display:inline-grid; place-items:center; font-size:.72rem; font-weight:700;
+      }
+      .source-box p{ margin:8px 0 0; color:var(--on-navy-soft); font-size:.86rem; }
+      .consensus{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; text-align:center; }
+      .consensus div{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:14px 8px; }
+      .consensus b{ display:block; font-family:var(--font-head); font-size:1.8rem; color:#fff; line-height:1; }
+      .consensus span{ font-size:.76rem; color:var(--on-navy-soft); letter-spacing:.04em; }
+      .exception-list{ margin:0; padding:0; list-style:none; }
+      .exception-list li{
+        display:flex; gap:10px; align-items:flex-start; padding:10px 0; border-top:1px dashed var(--line-dark);
+        color:var(--on-navy-soft); font-size:.92rem;
+      }
+      .exception-list li:first-child{ border-top:none; padding-top:2px; }
+      .flag{
+        flex:none; font-family:var(--font-mono); font-size:.64rem; font-weight:600; letter-spacing:.1em;
+        background:var(--amber); color:#241A05; border-radius:5px; padding:4px 8px; margin-top:2px; text-transform:uppercase;
+      }
+      .engine-foot{ margin-top:auto; display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+      .engine-foot .sample-note{ margin-left:auto; }
+
+      /* calibration mini chart */
+      .calib{ background:var(--navy); border:1px solid var(--line-dark); border-radius:12px; padding:18px 20px; }
+      .calib h4{ margin:0 0 12px; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.15em; text-transform:uppercase; color:var(--on-navy-soft); font-weight:600; }
+      .calib-row{ display:grid; grid-template-columns:86px 1fr 74px; gap:12px; align-items:center; margin-bottom:10px; font-size:.85rem; }
+      .calib-row:last-child{ margin-bottom:0; }
+      .calib-row .tier{ color:var(--on-navy); font-weight:600; }
+      .calib-track{ height:9px; background:var(--navy-3); border-radius:99px; position:relative; }
+      .calib-fill{ position:absolute; inset:0 auto 0 0; border-radius:99px; background:var(--green-bright); width:0; transition:width 1s ease; }
+      .calib-fill.mod{ background:#4E86B8; }
+      .calib-fill.slight{ background:#8CA3BC; }
+      .calib-row .vals{ font-family:var(--font-mono); font-size:.76rem; color:var(--on-navy-soft); text-align:right; }
+
+      /* ---------- Timeline ---------- */
+      .process{ background:var(--paper-warm); }
+      .timeline{ position:relative; max-width:760px; margin:0 auto; }
+      .timeline::before{
+        content:""; position:absolute; left:37px; top:12px; bottom:12px; width:3px;
+        background:linear-gradient(to bottom, var(--green), var(--ember));
+        border-radius:99px;
+      }
+      .step{ position:relative; display:grid; grid-template-columns:76px 1fr; gap:22px; padding:26px 0; }
+      .step-num{
+        width:76px; height:76px; border-radius:50%; background:var(--navy); color:#fff; z-index:1;
+        display:grid; place-items:center; font-family:var(--font-head); font-size:1.7rem; font-weight:700;
+        border:4px solid var(--paper-warm); box-shadow:0 0 0 2px var(--line);
+      }
+      .step:nth-child(2) .step-num{ background:var(--green); }
+      .step:nth-child(3) .step-num{ background:var(--ember); }
+      .step-body{ background:var(--card); border:1px solid #EADFC8; border-radius:var(--radius); padding:24px 26px; }
+      .step-body h3{ font-size:1.8rem; text-transform:uppercase; }
+      .step-body h3 span{ color:var(--green); }
+      .step-body p{ margin:8px 0 0; color:var(--ink-soft); }
+      .deliverable{
+        margin-top:14px; display:flex; gap:10px; align-items:flex-start;
+        background:var(--paper-warm); border-radius:9px; padding:12px 14px; font-size:.92rem;
+      }
+      .deliverable b{ font-family:var(--font-mono); font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ember); padding-top:3px; flex:none; }
+
+      /* ---------- About ---------- */
+      .about-grid{ display:grid; grid-template-columns:380px 1fr; gap:20px; align-items:start; }
+      .founder-card{ background:var(--navy); color:var(--on-navy); border-radius:var(--radius); padding:30px; }
+      .founder-initials{
+        width:74px; height:74px; border-radius:16px; background:var(--green); color:#fff;
+        display:grid; place-items:center; font-family:var(--font-head); font-size:1.9rem; font-weight:700;
+        margin-bottom:18px;
+      }
+      .founder-card h3{ color:#fff; font-size:1.9rem; }
+      .founder-card .role{ color:#7FD1A8; font-weight:600; font-size:.94rem; margin-top:2px; }
+      .founder-card p{ color:var(--on-navy-soft); font-size:.95rem; margin:14px 0 0; }
+      .founder-stats{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:22px; }
+      .founder-stats div{ border-top:1px solid var(--line-dark); padding-top:12px; }
+      .founder-stats b{ display:block; font-family:var(--font-head); font-size:1.55rem; color:#fff; line-height:1; }
+      .founder-stats span{ font-size:.78rem; color:var(--on-navy-soft); }
+      .about-copy{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:30px; }
+      .about-copy p{ margin:0 0 16px; color:var(--ink-soft); font-size:1rem; }
+      .about-copy p b{ color:var(--ink); }
+      .cred-label{ font-family:var(--font-mono); font-size:.7rem; letter-spacing:.15em; text-transform:uppercase; color:var(--ink-soft); margin:22px 0 10px; }
+      .cred-chips{ display:flex; gap:9px; flex-wrap:wrap; }
+      .cred-chips span{
+        background:var(--green-soft); color:var(--green); border:1px solid #BCD8C8; font-weight:600;
+        font-size:.86rem; border-radius:999px; padding:8px 15px;
+      }
+
+      /* ---------- Contact ---------- */
+      .contact{ background:var(--navy); color:var(--on-navy); }
+      .contact-grid{ display:grid; grid-template-columns:1fr 1.1fr; gap:36px; align-items:start; }
+      .contact h2{ color:#fff; }
+      .contact .lede{ color:var(--on-navy-soft); font-size:1.05rem; margin-top:14px; max-width:26rem; }
+      .contact-points{ margin:26px 0 0; padding:0; list-style:none; }
+      .contact-points li{ display:flex; gap:12px; padding:10px 0; color:var(--on-navy-soft); font-size:.97rem; align-items:flex-start; }
+      .contact-points b{ color:#fff; }
+      .contact-form{ background:var(--navy-2); border:1px solid var(--line-dark); border-top:4px solid var(--amber); border-radius:var(--radius); padding:28px; }
+      .contact-form label{ display:block; font-size:.86rem; font-weight:600; color:var(--on-navy); margin-bottom:16px; }
+      .contact-form input, .contact-form textarea, .contact-form select{
+        width:100%; margin-top:7px; background:var(--navy); border:1px solid var(--line-dark);
+        border-radius:9px; color:#fff; font-family:var(--font-body); font-size:.97rem; padding:12px 14px;
+      }
+      .contact-form input::placeholder, .contact-form textarea::placeholder{ color:#5F7794; }
+      .form-row{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+      .form-promise{ display:flex; gap:9px; align-items:center; color:#F3D9A4; font-size:.88rem; margin-top:14px; }
+      .form-success{ display:none; text-align:center; padding:26px 10px; }
+      .form-success.show{ display:block; }
+      .form-success .check{ width:52px; height:52px; font-size:1.3rem; margin-bottom:14px; }
+      .form-success h3{ color:#fff; font-size:1.7rem; text-transform:uppercase; }
+      .form-success p{ color:var(--on-navy-soft); margin:10px 0 18px; }
+
+      footer{ background:var(--navy); color:var(--on-navy-soft); border-top:1px solid var(--line-dark); padding:30px 0 38px; }
+      .footer-inner{ display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:space-between; font-size:.88rem; }
+      footer a{ color:var(--on-navy); }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 900px){
+        .hero-grid{ grid-template-columns:1fr; }
+        .hero-copy{ padding:44px 20px 34px; }
+        .hero-art{ min-height:300px; order:2; }
+        .hero-art::after{ background:linear-gradient(to bottom, var(--navy) 0%, rgba(14,26,43,0) 30%); }
+        .bento{ grid-template-columns:1fr 1fr; }
+        .bento-big{ grid-column:span 2; grid-row:auto; }
+        .bento-wide{ grid-column:span 2; }
+        .engine-grid{ grid-template-columns:1fr; }
+        .about-grid{ grid-template-columns:1fr; }
+        .contact-grid{ grid-template-columns:1fr; }
+        .section{ padding:54px 0; }
+      }
+      @media (max-width: 600px){
+        .nav-inner{ gap:8px; padding:10px 0; }
+        .brand-mark{ width:32px; height:32px; font-size:.9rem; border-radius:8px; }
+        .brand-name{ font-size:1.08rem; }
+        .brand-name small{ font-size:.52rem; }
+        .nav .btn-sm{ padding:7px 14px; min-height:2.25rem; font-size:.86rem; }
+        .nav-links{ gap:0; }
+        .nav-links a{ padding:7px 9px; font-size:.88rem; }
+        .picker-panel{ grid-template-columns:1fr; }
+        .picker-arrow{ transform:rotate(90deg); justify-self:center; }
+        .bento{ grid-template-columns:1fr; }
+        .bento-big, .bento-wide{ grid-column:span 1; }
+        .source-row, .form-row{ grid-template-columns:1fr; }
+        .consensus{ grid-template-columns:repeat(3,1fr); gap:8px; }
+        .step{ grid-template-columns:56px 1fr; gap:14px; }
+        .step-num{ width:56px; height:56px; font-size:1.25rem; }
+        .timeline::before{ left:27px; }
+        .hero-stat{ padding-right:16px; margin-right:16px; }
+        .nav-links{ order:3; width:100%; }
+        .chance-num{ font-size:2rem; }
+        .calib-row{ grid-template-columns:74px 1fr 64px; gap:8px; }
+      }
+      @media (prefers-reduced-motion: reduce){
+        html{ scroll-behavior:auto; }
+        .ticker-track{ animation:none; flex-wrap:wrap; width:auto; white-space:normal; }
+        .live-dot::before{ animation:none; }
+        .chance-fill, .calib-fill{ transition:none; }
+        .picker-panel.swap{ animation:none; }
+      }
+
+      /* ---------- v2 additions ---------- */
+      .skip{ position:absolute; left:-9999px; top:0; z-index:100; background:#fff; color:var(--navy); padding:10px 14px; font-weight:600; border-radius:0 0 8px 0; }
+      .skip:focus{ left:0; }
+      .brand-mark{ background:#fff; overflow:hidden; }
+      .brand-mark img{ width:90%; height:90%; object-fit:contain; }
+      .brand-mark video{ width:100%; height:100%; object-fit:contain; }
+      .nav-toggle{
+        display:none; background:transparent; color:var(--on-navy); border:1px solid var(--line-dark);
+        border-radius:8px; font-family:var(--font-body); font-weight:600; font-size:.88rem; padding:7px 12px; cursor:pointer;
+      }
+      .live-dot{ border:1px solid var(--line-dark); border-radius:999px; padding:5px 10px; color:var(--on-navy-soft); }
+      .live-dot::before{ display:none; }
+      .contact a:not(.btn){ color:#7FD1A8; }
+      .engines-more{ margin:22px 0 0; color:var(--on-navy-soft); font-size:.95rem; }
+      .engines-more a{ color:#7FD1A8; font-weight:600; }
+      .picker-fine{ margin:14px 0 0; color:var(--ink-soft); font-size:.84rem; }
+      .cred-list{ margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:8px 22px; color:var(--ink); font-size:.95rem; }
+      .cred-list li{ position:relative; padding-left:16px; }
+      .cred-list li::before{ content:""; position:absolute; left:0; top:.62em; width:6px; height:6px; border-radius:50%; background:var(--green); }
+      .nav-inner{ padding-left:20px; padding-right:20px; }
+      .nav-links .nav-cta-mobile{ display:none; }
+      section[id]{ scroll-margin-top:72px; }
+      .about-copy .cred-label{ margin:22px 0 10px; }
+      .engine-grid > *{ min-width:0; }
+      .engine-top > div{ min-width:0; }
+      @media (max-width: 600px){
+        .engine-card{ padding:20px; }
+        .engine-top{ flex-wrap:wrap; }
+        .engine-top .live-dot{ margin-left:auto; padding-top:5px; align-self:center; }
+        .engine-top > div{ order:1; flex-basis:100%; }
+        .nav-toggle{ display:inline-flex; align-items:center; order:1; }
+        .nav .btn-sm{ display:none; }
+        .nav-links .nav-cta-mobile{ display:inline-flex; color:#fff; background:var(--ember); margin:6px 0 4px; padding:9px 14px; align-self:flex-start; }
+        .nav-links{ display:none; flex-direction:column; order:3; width:100%; }
+        .nav-links.open{ display:flex; }
+        .cred-list{ grid-template-columns:1fr; }
+      }
+      .public-run{
+        margin-top:22px; display:flex; gap:26px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+        background:linear-gradient(100deg, #17304A 0%, #132539 60%); border:1px solid var(--line-dark);
+        border-left:6px solid var(--ember); border-radius:var(--radius); padding:30px 32px;
+      }
+      .public-run > div{ flex:1; min-width:260px; max-width:44rem; }
+      .public-tag{ font-family:var(--font-mono); font-size:.7rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:#F3D9A4; }
+      .public-run h3{ color:#fff; font-size:clamp(1.7rem,3.2vw,2.3rem); text-transform:uppercase; margin:8px 0 10px; }
+      .public-run p{ margin:0; color:var(--on-navy-soft); font-size:1rem; }
+      .btn-light{ background:#fff; color:var(--navy); font-size:1.05rem; padding:14px 26px; }
+      .btn-light:hover{ background:#E3EFE8; }
+    
+      /* ---------- engines page ---------- */
+      .eng-hero{ background:var(--navy); color:var(--on-navy); padding:64px 0 72px; }
+      .eng-hero h1{ font-size:clamp(2.9rem,6.4vw,4.6rem); font-weight:700; text-transform:uppercase; margin:16px 0 0; }
+      .eng-hero .lede{ color:var(--on-navy-soft); font-size:1.08rem; max-width:40rem; margin:14px 0 34px; }
+      .tool-card h2{ font-size:1.9rem; color:#fff; }
+      .tool-card p{ margin:0; color:var(--on-navy-soft); font-size:.98rem; }
+      .tool-chip{ font-family:var(--font-mono); font-size:.68rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#7FD1A8; }
+      .tool-chip.amber{ color:#F3D9A4; }
+      .tool-card .btn{ align-self:flex-start; margin-top:auto; }
+      .how-link{ display:inline-flex; align-items:center; gap:8px; margin-top:28px; color:#7FD1A8; font-weight:600; text-decoration:none; border-bottom:1px solid currentColor; padding-bottom:3px; }
+      .q-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+      .q-card{ background:var(--card); border:1px solid var(--line); border-top:4px solid var(--green); border-radius:var(--radius); padding:26px; }
+      .q-card.amber{ border-top-color:var(--amber); }
+      .q-card h3{ font-size:1.7rem; text-transform:uppercase; }
+      .q-card p{ margin:10px 0 0; color:var(--ink-soft); }
+      .q-card .uses{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--ink); font-weight:600; margin-top:14px; display:block; }
+      .app-grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:14px; }
+      .app-grid .bento-card{ padding:20px; }
+      .app-grid .bento-card h3{ font-size:1.25rem; }
+      .app-note{ margin:22px 0 0; color:var(--ink-soft); }
+      .research{ background:var(--paper-warm); }
+      .r-card{ background:var(--card); border:1px solid #EADFC8; border-radius:var(--radius); padding:26px; display:flex; flex-direction:column; gap:10px; }
+      .r-card h3{ font-size:1.6rem; text-transform:uppercase; }
+      .r-card p{ margin:0; color:var(--ink-soft); }
+      .r-status{ align-self:flex-start; font-family:var(--font-mono); font-size:.68rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; background:var(--navy); color:#fff; border-radius:6px; padding:5px 10px; }
+      .disclaimer{ max-width:34rem; font-size:.82rem; }
+      @media (max-width: 900px){ .app-grid{ grid-template-columns:1fr 1fr; } }
+      @media (max-width: 600px){ .q-grid, .app-grid{ grid-template-columns:1fr; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#top">Skip to content</a>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="../index.html" aria-label="Cyrus Forge Systems — home">
+          <span class="brand-mark"><video autoplay muted loop playsinline preload="auto" poster="../assets/hawk-poster.jpg" aria-hidden="true"><source src="../assets/hawk-loop.webm" type="video/webm"><source src="../assets/hawk-loop.mp4" type="video/mp4"></video></span>
+          <span class="brand-name">Cyrus Forge Systems<small>AI Automation · Bedford, Texas</small></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+        <nav class="nav-links" id="navLinks" aria-label="Site">
+          <a href="../index.html">Home</a>
+          <a href="#tools" aria-current="page">Cyrus engines</a>
+          <a href="#how">How it works</a>
+          <a href="#research">Planned work</a>
+          <a class="nav-cta-mobile" href="../index.html#contact">Let's talk</a>
+        </nav>
+        <a class="btn btn-ember btn-sm" href="../index.html#contact">Let's talk</a>
       </div>
-    </div>
-    <div class="hero-card-col">
-      <div class="card">
-        <div class="card-head"><p class="card-title">From data to decisions</p></div>
-        <div class="stack">
-          <p><strong>Collect:</strong> Bring relevant inputs into a consistent view.</p>
-          <p><strong>Forecast:</strong> Estimate outcomes and communicate uncertainty.</p>
-          <p><strong>Evaluate:</strong> Compare projections with observed results.</p>
+    </header>
+
+    <main id="top">
+      <section class="eng-hero" id="tools">
+        <div class="wrap">
+          <span class="kicker on-dark">Cyrus Forge Systems · Tools and demonstrations</span>
+          <h1>Cyrus Engines</h1>
+          <p class="lede">Two engines, two kinds of question. Pick the one that fits yours. Each page explains the inputs, the checks, the outputs and the limits, then walks through a worked example.</p>
+
+          <div class="engine-grid">
+            <article class="engine-card tool-card">
+              <div class="engine-top">
+                <span class="engine-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/></svg>
+                </span>
+                <div>
+                  <span class="tool-chip">Forecasting workflow</span>
+                  <h2>Cyrus Insight Engine</h2>
+                </div>
+              </div>
+              <p>Estimates outcomes from historical data, explains the contributing factors, and measures each result against a timestamped forecast. A person reviews before anything acts.</p>
+              <a class="btn btn-light btn-sm" href="nfl-predictor/index.html">How the Insight Engine works <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="engine-card tool-card">
+              <div class="engine-top">
+                <span class="engine-icon amber" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M7.5 10.5l2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <span class="tool-chip amber">Comparison workflow</span>
+                  <h2>Cyrus Consolidation Analyzer</h2>
+                </div>
+              </div>
+              <p>Collects and standardizes records from independent sources, checks their consistency, and presents agreement and exceptions with the evidence. Exceptions go to a person.</p>
+              <a class="btn btn-light btn-sm" href="consolidation-analyzer/index.html">How the Consolidation Analyzer works <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+
+          <a class="how-link" href="#how">Not sure which one fits? See how to choose <span aria-hidden="true">↓</span></a>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <section id="how" class="wrap section" aria-labelledby="choose-title">
-<h2 id="choose-title">Choose the workflow for your question</h2>
-<div class="grid grid-300">
-<article class="tile"><h3>What is likely to happen?</h3><p>The Insight Engine begins with historical measurements and context. It produces estimates, communicates uncertainty and evaluates outcomes.</p></article>
-<article class="tile"><h3>What do the sources say?</h3><p>The Consolidation Analyzer begins with separate records. It checks completeness and consistency, then displays agreement, differences and exceptions.</p></article>
-</div></section>
-  <section id="engine" class="band" aria-labelledby="engine-title">
-    <div class="wrap section" style="padding-top:52px;padding-bottom:64px">
-      <h2 id="engine-title" style="font-size:36px">Applications Across Industries</h2>
-      <p class="section-intro">The methods behind these engines can be adapted to help organizations evaluate options, forecast outcomes, consolidate information, and automate recurring analysis.</p>
-      <div class="grid grid-250">
-        <article class="tile"><h3>Workflow automation</h3><p>Streamline reporting, routing, and routine reviews.</p></article>
-        <article class="tile"><h3>Operational forecasting</h3><p>Anticipate demand, staffing needs, and workloads.</p></article>
-        <article class="tile"><h3>Decision support</h3><p>Compare options using consistent criteria.</p></article>
-        <article class="tile"><h3>Data consolidation</h3><p>Bring multiple sources into one clear view.</p></article>
-        <article class="tile"><h3>AI-assisted analysis</h3><p>Summarize findings and flag exceptions for human review.</p></article>
-      </div>
-      <p class="platforms" style="font-size:17px;color:var(--navy)">Each application requires relevant data, configuration, and validation for its intended use. <a href="../index.html#contact">Discuss your workflow with us.</a></p>
-    </div>
-  </section>
-  <section id="tools" class="wrap" style="padding-top:72px;padding-bottom:72px">
-    <h2 style="font-size:36px">Cyrus tools</h2>
-    <p class="section-intro" style="margin-bottom:28px">Each engine page explains its inputs, processing, validation, outputs and limitations. A worked example follows the explanation.</p>
-    <div class="grid grid-300">
-      <article class="tile" style="padding:28px;gap:14px">
-        <div class="tile-top">
-          <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#1E6B4A" stroke-width="1.8"><rect x="6" y="7" width="24" height="23" rx="3"/><path d="M11 24l6-7 5 3 5-9"/></svg>
-          <span class="chip chip-pill chip-best">Forecasting workflow</span>
+      <section class="section" id="how">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Choose the workflow for your question</h2>
+            <p>Most questions we hear come down to one of these two.</p>
+          </div>
+          <div class="q-grid">
+            <article class="q-card">
+              <h3>What is likely to happen?</h3>
+              <p>The Insight Engine begins with historical measurements and context. It produces estimates, states how confident it is, and grades itself against the outcome.</p>
+              <span class="uses">Uses: Cyrus Insight Engine</span>
+            </article>
+            <article class="q-card amber">
+              <h3>What do the sources say?</h3>
+              <p>The Consolidation Analyzer begins with separate records. It checks completeness and consistency, then shows agreement, differences and exceptions.</p>
+              <span class="uses">Uses: Cyrus Consolidation Analyzer</span>
+            </article>
+          </div>
         </div>
-        <h3 style="font-size:20px">Cyrus Insight Engine</h3>
-        <p>Estimate outcomes from historical data, explain the contributing factors and measure results against a timestamped forecast.</p>
-        <a class="tile-link" href="nfl-predictor/index.html">How Insight Engine works →</a>
-      </article>
-      <article class="tile" style="padding:28px;gap:14px">
-        <div class="tile-top"><span class="chip chip-pill chip-dev">Comparison workflow</span></div>
-        <h3 style="font-size:20px">Cyrus Consolidation Analyzer</h3>
-        <p>Collect and standardize records from independent sources, validate their consistency, and present agreement and exceptions with supporting evidence.</p>
-        <a class="tile-link" href="consolidation-analyzer/index.html">How Consolidation Analyzer works →</a>
-      </article>
-    </div>
-  </section>
-  <section class="wrap section" aria-labelledby="research-title">
-<h2 id="research-title">Research and planned work</h2>
-<p class="section-intro">These projects are documented separately from the two engines above and are not available as finished tools.</p>
-<div class="grid grid-300">
-<article class="tile"><span class="chip chip-pill chip-dev">Planned · not released</span><h3>Game-level forecasting</h3><p>Spread and total projections were excluded from the first player-model release so its existing outputs could be published and evaluated first. The model remains planned work.</p><a href="https://github.com/Ibmcleaner/cyrus-nfl-analytics#whats-next">View the roadmap →</a></article>
-<article class="tile"><span class="chip chip-pill chip-dev">Paused for redesign</span><h3>Cyrus Strategic Prediction Model</h3><p>A separate research project exploring controlled collaboration between multiple AI models. Its public repository is a design record and retrospective, not a runnable application. No restart date has been announced.</p><a href="https://github.com/Ibmcleaner/Cyrus-Strategic-Prediction-Model">Read the project status →</a></article>
-</div></section>
-</main>
+      </section>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner" style="padding-top:48px;padding-bottom:48px;align-items:flex-start">
-    <div style="flex:1 1 320px">
-      <p class="footer-brand" style="margin-bottom:10px">CYRUS FORGE SYSTEMS</p>
-      <p class="footer-small"><a href="../index.html#contact" style="color:#FFFFFF">Contact us</a></p>
-    </div>
-    <p class="footer-small disclaimer">For demonstration and informational purposes only. Projections are estimates, not guarantees. Performance in one application does not establish accuracy in another. © 2026 Cyrus Forge Systems, LLC.</p>
-  </div>
-</footer>
-</body>
+      <section class="section bento-section" id="applications">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Applications across industries</h2>
+            <p>The methods behind these engines can be adapted to help organizations evaluate options, forecast outcomes, consolidate information and automate recurring analysis.</p>
+          </div>
+          <div class="app-grid">
+            <article class="bento-card"><h3>Workflow automation</h3><p>Streamline reporting, routing and routine reviews.</p></article>
+            <article class="bento-card"><h3>Operational forecasting</h3><p>Anticipate demand, staffing needs and workloads.</p></article>
+            <article class="bento-card"><h3>Decision support</h3><p>Compare options using consistent criteria.</p></article>
+            <article class="bento-card"><h3>Data consolidation</h3><p>Bring multiple sources into one clear view.</p></article>
+            <article class="bento-card"><h3>AI-assisted analysis</h3><p>Summarize findings and flag exceptions for human review.</p></article>
+          </div>
+          <p class="app-note">Each application requires relevant data, configuration and validation for its intended use. <a href="../index.html#contact">Discuss your workflow with us.</a></p>
+        </div>
+      </section>
+
+      <section class="section research" id="research">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Research and planned work</h2>
+            <p>These projects are documented separately from the two engines above and are not available as finished tools.</p>
+          </div>
+          <div class="q-grid">
+            <article class="r-card">
+              <span class="r-status">Planned · not released</span>
+              <h3>Combined-outcome forecasting</h3>
+              <p>A broader model that brings many individual estimates together into one overall outcome forecast. It was held back from the first Insight Engine release so the existing outputs could be published and graded first. It remains planned work.</p>
+              <a href="https://github.com/Ibmcleaner/cyrus-nfl-analytics#whats-next">View the roadmap →</a>
+            </article>
+            <article class="r-card">
+              <span class="r-status">Paused for redesign</span>
+              <h3>Cyrus Strategic Prediction Model</h3>
+              <p>A separate research project exploring controlled collaboration between multiple AI models. Its public repository is a design record and retrospective, not a runnable application. No restart date has been announced.</p>
+              <a href="https://github.com/Ibmcleaner/Cyrus-Strategic-Prediction-Model">Read the project status →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner" style="align-items:flex-start;">
+        <span>© 2026 Cyrus Forge Systems, LLC · <a href="../index.html#contact">Contact us</a></span>
+        <span class="disclaimer">For demonstration and informational purposes only. Projections are estimates, not guarantees. Performance in one application does not establish accuracy in another.</span>
+      </div>
+    </footer>
+
+    <script>
+      (function(){
+        var t = document.getElementById('navToggle'), n = document.getElementById('navLinks');
+        t.addEventListener('click', function(){
+          var open = n.classList.toggle('open');
+          t.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      })();
+    </script>
+  </body>
 </html>
