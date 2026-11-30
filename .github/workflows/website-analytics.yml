@@ -16,4 +16,4 @@ jobs:
           node-version: '22'
       - run: node --check assets/analytics.js
       - run: node --check assets/predictor.js
-      - run: node --test tests/website-analytics.test.cjs
+      - run: node --test tests/website-analytics.test.cjs tests/lookup-analytics.test.cjs
