@@ -539,7 +539,8 @@
       .brand-mark{ background:#FAF5EC; box-shadow:0 0 0 2px var(--ember); }
       .brand-mark video, .brand-mark img{ mix-blend-mode:multiply; }
     </style>
-  </head>
+  <script defer src="assets/analytics.js"></script>
+</head>
   <body>
     <a class="skip" href="#top">Skip to content</a>
 
@@ -553,12 +554,12 @@
         <nav class="nav-links" id="navLinks" aria-label="Page sections">
           <a href="#picker">Start here</a>
           <a href="#services">What we build</a>
-          <a href="#engines">Engines</a>
+          <a href="#engines" data-analytics-event="engines_explore_click">Engines</a>
           <a href="#process">Process</a>
           <a href="#about">About</a>
-          <a class="nav-cta-mobile" href="#contact">Let's talk</a>
+          <a class="nav-cta-mobile" href="#contact" data-analytics-event="contact_click">Let's talk</a>
         </nav>
-        <a class="btn btn-ember btn-sm" href="#contact">Let's talk</a>
+        <a class="btn btn-ember btn-sm" href="#contact" data-analytics-event="contact_click">Let's talk</a>
       </div>
     </header>
 
@@ -572,7 +573,7 @@
             <p class="hero-lede">Practical AI automation, built around how you already work. Custom automations, integrations and AI assistants for small businesses and larger teams — starting with one process, made to work, then grown from there, on whichever AI platform fits you best.</p>
             <div class="hero-cta">
               <a class="btn btn-ember" href="#picker">Start with one process</a>
-              <a class="btn btn-ghost" href="#engines">See the engines at work</a>
+              <a class="btn btn-ghost" href="#engines" data-analytics-event="engines_explore_click">See the engines at work</a>
             </div>
             <div class="hero-stats">
               <div class="hero-stat"><b>100+</b><span>contact centers our founder supported</span></div>
@@ -618,7 +619,7 @@
             <div class="picker-meta">
               <span class="phase-tag" id="phaseTag"></span>
               <p id="phaseNote"></p>
-              <a class="btn btn-ember btn-sm" href="#contact">This is my process →</a>
+              <a class="btn btn-ember btn-sm" href="#contact" data-analytics-event="contact_click">This is my process →</a>
             </div>
           </div>
           <p class="picker-fine">Times shown are typical examples of each task, not client results.</p>
@@ -731,7 +732,7 @@
               </div>
 
               <div class="engine-foot">
-                <a class="btn btn-ember btn-sm" href="#contact">Talk through your numbers</a>
+                <a class="btn btn-ember btn-sm" href="#contact" data-analytics-event="contact_click">Talk through your numbers</a>
                 <span class="sample-note">Illustrative sample</span>
               </div>
             </article>
@@ -775,7 +776,7 @@
               </ul>
 
               <div class="engine-foot">
-                <a class="btn btn-ghost btn-sm" href="#contact">Talk through your sources</a>
+                <a class="btn btn-ghost btn-sm" href="#contact" data-analytics-event="contact_click">Talk through your sources</a>
                 <span class="sample-note">Illustrative sample</span>
               </div>
             </article>
@@ -787,7 +788,7 @@
               <h3>See both engines work on real NFL data, graded every week</h3>
               <p>The cards above are samples. The real thing runs on public NFL game and player statistics: analysis, weekly projections with the reasoning shown, and a scorecard that grades each one against what actually happened.</p>
             </div>
-            <a class="btn btn-light" href="cyrus/index.html">Explore the Cyrus engines <span aria-hidden="true">→</span></a>
+            <a class="btn btn-light" href="cyrus/index.html" data-analytics-event="engines_explore_click">Explore the Cyrus engines <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
@@ -882,7 +883,7 @@
               <li><span class="check">✓</span><span><b>Reply within one business day</b> — with a straight answer on whether it's worth automating.</span></li>
               <li><span class="check">✓</span><span><b>No data needed yet.</b> Just describe the task. Please don't send files or records; we start with a conversation.</span></li>
               <li><span class="check">✓</span><span><b>No platform pitch.</b> We build on the AI you already use, or the one that fits.</span></li>
-              <li><span class="check">✓</span><span><b>Prefer email?</b> <a href="mailto:contact@cyrusforgesystems.com">contact@cyrusforgesystems.com</a></span></li>
+              <li><span class="check">✓</span><span><b>Prefer email?</b> <a href="mailto:contact@cyrusforgesystems.com" data-analytics-event="contact_click">contact@cyrusforgesystems.com</a></span></li>
             </ul>
           </div>
           <div class="contact-form">
@@ -913,7 +914,7 @@
             <div class="form-success" id="formSuccess" role="status">
               <span class="check">✓</span>
               <h3>Your email is ready to send</h3>
-              <p>Your email app should have opened with the message filled in. Press send and it's on its way. If nothing opened, write to <a href="mailto:contact@cyrusforgesystems.com">contact@cyrusforgesystems.com</a>.</p>
+              <p>Your email app should have opened with the message filled in. Press send and it's on its way. If nothing opened, write to <a href="mailto:contact@cyrusforgesystems.com" data-analytics-event="contact_click">contact@cyrusforgesystems.com</a>.</p>
               <button class="btn btn-ghost btn-sm" id="formReset" type="button">Back to the form</button>
             </div>
           </div>
@@ -926,7 +927,7 @@
       <div class="wrap footer-inner">
         <span>© 2026 Cyrus Forge Systems, LLC · Bedford, Texas</span>
         <span>Architected around your business. Built to last.</span>
-        <span><a href="cyrus/index.html">Cyrus engines</a> · <a href="mailto:contact@cyrusforgesystems.com">Contact</a></span>
+        <span><a href="cyrus/index.html" data-analytics-event="engines_explore_click">Cyrus engines</a> · <a href="mailto:contact@cyrusforgesystems.com" data-analytics-event="contact_click">Contact</a></span>
       </div>
     </footer>
 
@@ -1014,7 +1015,7 @@
           b.className = 'chip';
           b.textContent = p.label;
           b.setAttribute('aria-pressed', idx===2 ? 'true' : 'false');
-          b.addEventListener('click', function(){ selectProcess(p, b); });
+          b.addEventListener('click', function(){ selectProcess(p, b); if (window.CyrusAnalytics) window.CyrusAnalytics.track('process_example_click'); });
           chipsBox.appendChild(b);
           if (idx===2) {
             els.before.textContent = p.before;
@@ -1105,13 +1106,14 @@
           b.className = 'engine-tab';
           b.textContent = f.tab;
           b.setAttribute('aria-pressed', idx===0 ? 'true' : 'false');
-          b.addEventListener('click', function(){ selectForecast(f, b); });
+          b.addEventListener('click', function(){ selectForecast(f, b); if (window.CyrusAnalytics) window.CyrusAnalytics.track('forecast_example_click'); });
           tabsBox.appendChild(b);
           if (idx===0) firstBtn = b;
         });
 
         fc.toggle.addEventListener('click', function(){
           var open = fc.details.classList.toggle('open');
+          if (open && window.CyrusAnalytics) window.CyrusAnalytics.track('forecast_explanation_click');
           fc.toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
           fc.toggle.textContent = open ? 'Hide the working ↑' : 'Why this call? Show the working ↓';
         });
@@ -1161,6 +1163,7 @@
           var notes = form.querySelector('textarea[name="notes"]').value;
           var who = name.value.trim();
           var body = 'Task that eats the most time: ' + proc + '\n\n' + notes + '\n\n' + who + '\n' + email.value.trim();
+          if (window.CyrusAnalytics) window.CyrusAnalytics.track('contact_email_initiated');
           window.location.href = 'mailto:contact@cyrusforgesystems.com?subject=' +
             encodeURIComponent('Automation inquiry from ' + who) + '&body=' + encodeURIComponent(body);
           form.style.display = 'none';
