@@ -6,11 +6,26 @@
   var events = ['engines_explore_click','insight_engine_click','consolidation_analyzer_click','engine_lookup_started','engine_lookup_completed','engine_lookup_no_match','engine_lookup_multiple_matches','results_dashboard_click','methodology_click','contact_click','contact_email_initiated','process_example_click','forecast_example_click','forecast_explanation_click'];
   var allowed = false, loaded = false, choice = null;
   try { choice = localStorage.getItem(key); } catch (_) {}
-  // Do not load analytics on URLs with arbitrary parameters or unrecognized fragments.
-  // Campaign attribution is deferred until a reviewed URL sanitization policy exists.
+  // Permit only pre-approved, non-personal campaign values. Unknown keys,
+  // duplicate keys and arbitrary values remain fail-closed.
+  var campaignValues = {
+    utm_source: ['facebook','instagram','linkedin','email'],
+    utm_medium: ['social','email','referral'],
+    utm_campaign: ['site_relaunch','website_update','professional_network']
+  };
+  function safeCampaign() {
+    if (!location.search) return true;
+    var seen = Object.create(null), valid = true;
+    new URLSearchParams(location.search).forEach(function (value, name) {
+      if (!Object.prototype.hasOwnProperty.call(campaignValues,name) ||
+          seen[name] || campaignValues[name].indexOf(value) === -1) valid = false;
+      seen[name] = true;
+    });
+    return valid;
+  }
   function safeUrl() {
     var knownAnchor = !location.hash || /^(?:#top|#picker|#services|#engines|#process|#about|#contact|#tools|#how|#research|#main|#example)$/.test(location.hash);
-    return !location.search && knownAnchor &&
+    return location.protocol === 'https:' && safeCampaign() && knownAnchor &&
       /^\/(?:index\.html|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(location.pathname) &&
       /^(?:www\.)?cyrusforgesystems\.com$/.test(location.hostname);
   }
@@ -28,6 +43,7 @@
     window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
     var script = document.createElement('script');
     script.async = true;
+    script.referrerPolicy = 'no-referrer';
     script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N9RXBXD4';
     document.head.appendChild(script);
   }
