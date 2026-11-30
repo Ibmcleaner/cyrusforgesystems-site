@@ -149,6 +149,19 @@
     <ul id="passed-list"></ul>
   </section>
 
+  <section class="panel dashboard" id="dashboard" aria-labelledby="dash-title">
+    <div class="panel-head">
+      <h2 id="dash-title">Season dashboard</h2>
+      <p id="dash-label">The season at a glance, drawn from the same ledger as the tables below.</p>
+    </div>
+    <div class="dash-tiles" id="dash-tiles"></div>
+    <div class="dash-grid">
+      <figure class="dash-chart"><figcaption>Hit rate by week</figcaption><div id="dash-hit"></div></figure>
+      <figure class="dash-chart"><figcaption>Season record by tier</figcaption><div id="dash-tier"></div></figure>
+      <figure class="dash-chart dash-wide"><figcaption>Running record (right minus wrong)</figcaption><div id="dash-net"></div></figure>
+    </div>
+  </section>
+
   <section class="panel record" aria-labelledby="record-title">
     <div class="panel-head">
       <h2 id="record-title">Track record</h2>
@@ -222,6 +235,7 @@
     document.write('<script src="../../data/latest.js?t=' + t + '"><\/script>');
     document.write('<script src="../../data/chronicle.js?t=' + t + '"><\/script>');
     document.write('<script src="../../assets/predictor.js?t=' + t + '"><\/script>');
+    document.write('<script src="../../assets/dashboard.js?t=' + t + '"><\/script>');
   })();
 </script>
 </body>
