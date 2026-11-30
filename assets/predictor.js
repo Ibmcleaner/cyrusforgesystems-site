@@ -289,7 +289,15 @@
       out.appendChild(cols);
       out.appendChild(el('p', 'lk-note', 'A "no call" means Cyrus does not see enough of an edge either way; it is not a prediction of the opposite. Lines move and injury reports change, so check again before kickoff.'));
     }
-    form.addEventListener('submit', function (e) { e.preventDefault(); render(find(input.value)); });
+    // Instrument explicit lookup submissions, not automatic change previews.
+    function trackLookup(name) { if (window.CyrusAnalytics) window.CyrusAnalytics.track(name); }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      trackLookup('engine_lookup_started');
+      var result = find(input.value);
+      render(result);
+      trackLookup(!result ? 'engine_lookup_no_match' : result.multi ? 'engine_lookup_multiple_matches' : 'engine_lookup_completed');
+    });
     input.addEventListener('change', function () { if (find(input.value) && !find(input.value).multi) render(find(input.value)); });
   })();
 
