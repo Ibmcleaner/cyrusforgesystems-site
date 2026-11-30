@@ -439,3 +439,60 @@ main.wrap > section:first-of-type { padding-top: 28px !important; }
 .full-numbers .fn-sub { font-weight: 400; color: var(--muted); font-size: 13.5px; }
 .full-numbers > .panel { border-radius: 0; border-top: 0; }
 .full-numbers > .panel:last-child { border-radius: 0 0 16px 16px; }
+
+/* ---- Insight Engine page: one dark scheme from the worked example down ---------------------------------------- */
+main.pred-dark > section#example { --band: var(--navy); color: var(--on-navy); border-top-color: var(--line-dark) !important; }
+main.pred-dark > section#example h1, main.pred-dark > section#example h2, main.pred-dark > section#example h3, main.pred-dark > section#example h4 { color: #fff; }
+main.pred-dark > section#example p, main.pred-dark > section#example li { color: var(--on-navy); }
+main.pred-dark > section#example .eyebrow { color: var(--mint); }
+main.pred-dark .why-sports { background: #132539; color: var(--on-navy); box-shadow: none; border-left-color: var(--ember); }
+main.pred-dark .why-sports strong { color: #fff; }
+main.pred-dark .pred-head h2 { color: #fff; }
+main.pred-dark .updated { color: var(--on-navy-soft); }
+main.pred-dark .week-badge { background: var(--mint); color: var(--navy); }
+/* panels, cards, tiles */
+main.pred-dark .card, main.pred-dark .panel, main.pred-dark .stat, main.pred-dark .tile { background: #132539; border-color: var(--line-dark); color: var(--on-navy); }
+main.pred-dark .panel-head { border-bottom-color: var(--line-dark); }
+main.pred-dark .panel-head h2, main.pred-dark .lookup-head h2, main.pred-dark .passed h2, main.pred-dark .read-me h2, main.pred-dark .card-title { color: #fff; }
+main.pred-dark .panel-head p, main.pred-dark .lookup-head p, main.pred-dark .read-me p, main.pred-dark .stat .label, main.pred-dark .passed ul, main.pred-dark .record-note { color: var(--on-navy-soft); }
+main.pred-dark .stat .value { color: #fff; }
+main.pred-dark .stat .label.best { color: var(--mint); }
+main.pred-dark .stat .label.bet { color: #9CC4F2; }
+main.pred-dark .passed strong { color: #fff; }
+main.pred-dark .record-note { border-top-color: var(--line-dark); }
+main.pred-dark .review-note { background: rgba(232,98,42,.14); border-left-color: var(--ember); color: var(--on-navy); }
+/* tables */
+main.pred-dark .picks th { color: var(--on-navy-soft); }
+main.pred-dark .picks td { border-top-color: var(--line-dark); color: var(--on-navy); }
+main.pred-dark .picks .strong { color: #fff; }
+main.pred-dark .picks .soft, main.pred-dark .picks .note, main.pred-dark .picks .empty { color: var(--on-navy-soft); }
+main.pred-dark .picks.rb tr, main.pred-dark .picks.qb tr { border-top-color: var(--line-dark); }
+main.pred-dark .picks.qb td:nth-child(5), main.pred-dark .picks.qb td:nth-child(6), main.pred-dark .picks.qb td:nth-child(7), main.pred-dark .picks.qb td:nth-child(8) { border-top-color: var(--line-dark); }
+main.pred-dark .picks.qb td::before { color: var(--on-navy-soft); }
+main.pred-dark .meter .track { background: var(--line-dark); }
+main.pred-dark .meter .fill { background: var(--mint); }
+main.pred-dark .meter .pct { color: #fff; }
+main.pred-dark .picks.chron .exp, main.pred-dark .picks.chron .test, main.pred-dark .chron-sum .cs-label, main.pred-dark .chron-summary .cs-note { color: var(--on-navy-soft); }
+main.pred-dark .chron-summary { border-bottom-color: var(--line-dark); }
+/* tabs, lookup, details */
+main.pred-dark .tab { background: #132539; color: var(--on-navy); border-color: var(--line-dark); }
+main.pred-dark .tab[aria-selected="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+main.pred-dark .lookup-form input { background: var(--navy); color: #fff; border-color: var(--line-dark); }
+main.pred-dark .lookup-form input::placeholder { color: var(--on-navy-soft); }
+main.pred-dark .lookup-result { border-top-color: var(--line-dark); }
+main.pred-dark .lookup-result p { color: var(--on-navy); }
+main.pred-dark .lookup-result .lk-name { color: #fff; }
+main.pred-dark .lookup-result .lk-game, main.pred-dark .lookup-result .lk-note, main.pred-dark .lookup-result .lk-none { color: var(--on-navy-soft); }
+main.pred-dark .lookup-result li { color: var(--on-navy); }
+main.pred-dark .full-numbers > summary { background: #132539; border-color: var(--line-dark); color: #fff; }
+main.pred-dark .full-numbers > summary::before { color: var(--mint); }
+main.pred-dark .full-numbers .fn-sub { color: var(--on-navy-soft); }
+main.pred-dark .milestones-panel .ms-list li { color: var(--on-navy); }
+main.pred-dark .milestones-panel .ms-date { color: #fff; }
+main.pred-dark .legend span:not(.chip) { color: var(--on-navy); }
+body:has(main.pred-dark) { background: var(--navy); }
+main.pred-dark { background: var(--navy); color: var(--on-navy); }
+main.pred-dark > section#example ~ section, main.pred-dark > section#example ~ details { color: var(--on-navy); }
+main.pred-dark .read-me h2 { color: #fff; }
+main.pred-dark > section#example strong, main.pred-dark > section#example > p strong, main.pred-dark > section#example b { color: #fff; }
+main.pred-dark > section#example > p a:not(.btn) { color: var(--mint); }
