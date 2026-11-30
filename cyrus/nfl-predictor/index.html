@@ -149,7 +149,7 @@
     <ul id="passed-list"></ul>
   </section>
 
-  <section class="panel dashboard" id="dashboard" aria-labelledby="dash-title">
+  <section class="panel dashboard dash-dark" id="dashboard" aria-labelledby="dash-title">
     <div class="panel-head">
       <h2 id="dash-title">Season dashboard</h2>
       <p id="dash-label">The season at a glance, drawn from the same ledger as the tables below.</p>
@@ -161,6 +161,14 @@
       <figure class="dash-chart dash-wide"><figcaption>Running record (right minus wrong)</figcaption><div id="dash-net"></div></figure>
     </div>
   </section>
+
+  <section class="panel milestones-panel" id="milestones" aria-labelledby="ms-title" hidden>
+    <div class="panel-head"><h2 id="ms-title">Milestones</h2><p>Where the system stands.</p></div>
+    <ul id="milestone-list" class="ms-list"></ul>
+  </section>
+
+  <details class="full-numbers" id="full-numbers">
+    <summary>Show the full numbers <span class="fn-sub">every tier, every week, voids and the publish log</span></summary>
 
   <section class="panel record" aria-labelledby="record-title">
     <div class="panel-head">
@@ -203,11 +211,8 @@
       </table>
     </div>
     <p class="record-note">Each row is one NFL week. The headline record and hit rate count only Strong and Moderate calls, wins-losses on the graded ones (voids left out); Slight calls, Cyrus's lowest-confidence tier, are shown underneath on their own so nothing is hidden. "Expected" is the average chance Cyrus gave those calls. Weeks before Week 8 were tests and do not count toward the record. Under Runs, each card the pipeline produced is listed with how it reached this page: <span class="run run-auto">published itself</span> means the scheduled job pushed the update and the site deployed with no one touching it; <span class="run run-manual">published by hand</span> means a person pushed it; <span class="run run-offline">logged</span> means the card was logged but the site was updated outside the automated path. Regenerated every run morning from the ledger and the site's own commit history.</p>
-    <div class="milestones" id="milestones" hidden>
-      <h3>Milestones</h3>
-      <ul id="milestone-list"></ul>
-    </div>
   </section>
+  </details>
 
   <section class="read-me grid grid-260" aria-label="How to read this">
     <div>

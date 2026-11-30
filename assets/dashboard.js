@@ -7,7 +7,7 @@
   if (!root || !ch || !ch.weeks) return;
 
   var NS = 'http://www.w3.org/2000/svg';
-  var C = { rb: '#1E6B4A', qb: '#E8622A', grid: '#E2E6EC', text: '#4A5568', dark: '#0E1A2B', loss: '#C9CFD8', guide: '#9AA5B5' };
+  var C = { rb: '#7FD1A8', qb: '#E8622A', grid: '#2A415C', text: '#A9BCD2', dark: '#FFFFFF', loss: '#5B7190', guide: '#A9BCD2' };
 
   function svg(tag, attrs, parent) {
     var e = document.createElementNS(NS, tag);
@@ -27,17 +27,17 @@
 
   // ---- stat tiles -------------------------------------------------------------------------------------------
   function tot(mk) {
-    var w = 0, l = 0;
-    weeks.forEach(function (x) { w += x[mk].core.wins; l += x[mk].core.losses; });
-    return { w: w, l: l, pct: (w + l) ? w / (w + l) : 0 };
+    var w = 0, l = 0, ex = 0;
+    weeks.forEach(function (x) { var c = x[mk].core; w += c.wins; l += c.losses; ex += (c.expected_pct || 0) * (c.wins + c.losses); });
+    return { w: w, l: l, pct: (w + l) ? w / (w + l) : 0, exp: (w + l) ? ex / (w + l) : 0 };
   }
   var rb = tot('rb'), qb = tot('qb');
   var autoRuns = 0, allRuns = 0;
   ch.weeks.forEach(function (x) { (x.runs || []).forEach(function (r) { allRuns++; if (r.published === 'auto') autoRuns++; }); });
   var tiles = document.getElementById('dash-tiles');
   [
-    ['RB anytime touchdown', rb.w + '–' + rb.l, pct(rb.pct) + ' hit rate, Strong + Moderate', 'rb'],
-    ['QB passing yards', qb.w + '–' + qb.l, pct(qb.pct) + ' hit rate, Strong + Moderate', 'qb'],
+    ['RB anytime touchdown', rb.w + '–' + rb.l, pct(rb.pct) + ' hit rate vs ' + pct(rb.exp) + ' expected, Strong + Moderate', 'rb'],
+    ['QB passing yards', qb.w + '–' + qb.l, pct(qb.pct) + ' hit rate vs ' + pct(qb.exp) + ' expected, Strong + Moderate', 'qb'],
     ['Cards published', String(allRuns), autoRuns + ' published themselves, no hands on the keyboard', 'auto']
   ].forEach(function (t) {
     var d = el('div', 'dash-tile dash-' + t[3]);
@@ -67,7 +67,7 @@
       var d = sr.values.map(function (v, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); }).join(' ');
       svg('path', { d: d, fill: 'none', stroke: sr.color, 'stroke-width': 2.5, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, s);
       sr.values.forEach(function (v, i) {
-        var c = svg('circle', { cx: x(i), cy: y(v), r: 4, fill: '#fff', stroke: sr.color, 'stroke-width': 2.5 }, s);
+        var c = svg('circle', { cx: x(i), cy: y(v), r: 4, fill: '#132539', stroke: sr.color, 'stroke-width': 2.5 }, s);
         var t = svg('title', {}, c); t.textContent = sr.name + ', Week ' + sr.labels[i] + ': ' + opts.fmt(v) + (sr.detail ? ' (' + sr.detail[i] + ')' : '') + (weeks[i].status === 'partial' ? ', week still in progress' : '');
       });
     });

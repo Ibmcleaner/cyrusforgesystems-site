@@ -409,3 +409,33 @@ main.wrap > section:first-of-type { padding-top: 28px !important; }
   .dash-grid { grid-template-columns: 1fr; padding: 12px 16px 16px; }
   .dash-tile-value { font-size: 34px; }
 }
+
+/* Dashboard on navy */
+.panel.dash-dark { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.dash-dark .panel-head { border-bottom-color: var(--line-dark); }
+.dash-dark .panel-head h2 { color: #fff; }
+.dash-dark .panel-head p { color: var(--on-navy-soft); }
+.dash-dark .dash-tile { background: #132539; border-color: var(--line-dark); }
+.dash-dark .dash-tile-label { color: var(--on-navy-soft); }
+.dash-dark .dash-tile-value { color: #fff; }
+.dash-dark .dash-tile-sub { color: var(--on-navy-soft); }
+.dash-dark .dash-tile.dash-rb { border-top-color: var(--mint); }
+.dash-dark .dash-tile.dash-qb { border-top-color: var(--ember); }
+.dash-dark .dash-tile.dash-auto { border-top-color: var(--on-navy-soft); }
+.dash-dark .dash-chart { background: #132539; border-color: var(--line-dark); }
+.dash-dark .dash-chart figcaption { color: #fff; }
+.dash-dark .dash-legend { color: var(--on-navy-soft); }
+.dash-dark .dash-key-guide i { border-top-color: var(--on-navy-soft); }
+/* Milestones panel + collapsed tables */
+.milestones-panel .ms-list { margin: 0; padding: 14px 20px 18px 38px; font-size: 14.5px; line-height: 1.7; }
+.milestones-panel .ms-list li { margin: 4px 0; }
+.milestones-panel .ms-date { font-weight: 600; margin-right: 6px; }
+.full-numbers { margin: 0 0 24px; }
+.full-numbers > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; padding: 14px 20px; border: 1px solid var(--border); border-radius: 16px; background: var(--white); font-weight: 600; color: var(--navy); }
+.full-numbers > summary::-webkit-details-marker { display: none; }
+.full-numbers > summary::before { content: "\25B8"; font-size: 14px; color: var(--accent); }
+.full-numbers[open] > summary::before { content: "\25BE"; }
+.full-numbers[open] > summary { border-radius: 16px 16px 0 0; margin-bottom: 0; }
+.full-numbers .fn-sub { font-weight: 400; color: var(--muted); font-size: 13.5px; }
+.full-numbers > .panel { border-radius: 0; border-top: 0; }
+.full-numbers > .panel:last-child { border-radius: 0 0 16px 16px; }
