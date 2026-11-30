@@ -1,0 +1,77 @@
+/* Optional first-party analytics consent and fixed event vocabulary. */
+(function () {
+  'use strict';
+  if (window.CyrusAnalytics) return;
+  var key = 'cyrus_analytics_consent_v1';
+  var events = ['engines_explore_click','insight_engine_click','consolidation_analyzer_click','engine_lookup_started','engine_lookup_completed','engine_lookup_no_match','engine_lookup_multiple_matches','results_dashboard_click','methodology_click','contact_click','contact_email_initiated','process_example_click','forecast_example_click','forecast_explanation_click'];
+  var allowed = false, loaded = false, choice = null;
+  try { choice = localStorage.getItem(key); } catch (_) {}
+  // Do not load analytics on URLs with arbitrary parameters or fragments.
+  // Campaign attribution is deferred until a reviewed URL sanitization policy exists.
+  function safeUrl() {
+    return !location.search && !location.hash &&
+      /^\/(?:index\.html|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(location.pathname) &&
+      /^(?:www\.)?cyrusforgesystems\.com$/.test(location.hostname);
+  }
+  function consent(value) {
+    return {analytics_storage:value,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};
+  }
+  function start() {
+    if (loaded || !safeUrl()) return;
+    loaded = true; allowed = true;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ window.dataLayer.push(arguments); }
+    gtag('consent','default',consent('denied'));
+    gtag('consent','update',consent('granted'));
+    window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N9RXBXD4';
+    document.head.appendChild(script);
+  }
+  function track(name) {
+    if (!allowed || events.indexOf(name) === -1) return;
+    window.dataLayer.push({event:name});
+  }
+  window.CyrusAnalytics = {track:track};
+  function remember(value) {
+    choice = value;
+    try { localStorage.setItem(key,value); } catch (_) {}
+  }
+  function button(label, action) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = label; b.addEventListener('click',action);
+    return b;
+  }
+  function init() {
+    var box = document.createElement('section');
+    box.className = 'cyrus-analytics-preferences';
+    box.setAttribute('aria-label','Optional website analytics');
+    var text = document.createElement('p');
+    text.textContent = 'Optional analytics: with your permission, Google Analytics helps us understand page visits and feature interactions. We do not intentionally send lookup inputs or contact messages. Advertising is not part of this setup. You can decline or change your choice at any time.';
+    var actions = document.createElement('div');
+    var status = document.createElement('p'); status.setAttribute('aria-live','polite');
+    function display() {
+      status.textContent = choice === 'yes' ? 'Analytics preference: allowed.' : choice === 'no' ? 'Analytics preference: declined.' : 'Analytics preference: not selected.';
+    }
+    actions.appendChild(button('Allow analytics',function(){ remember('yes'); display(); start(); }));
+    actions.appendChild(button('Decline analytics',function(){
+      remember('no'); allowed = false;
+      window['ga-disable-G-NVNLQSLN2W'] = true;
+      // Reload without the third-party container after a previously granted choice.
+      if (loaded) { location.reload(); return; }
+      display();
+    }));
+    box.appendChild(text); box.appendChild(actions); box.appendChild(status);
+    var footer = document.querySelector('footer');
+    (footer || document.body).appendChild(box);
+    display();
+    if (choice === 'yes') start();
+    document.addEventListener('click',function(e){
+      var target = e.target.closest && e.target.closest('[data-analytics-event]');
+      if (target) track(target.getAttribute('data-analytics-event'));
+    },true);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
