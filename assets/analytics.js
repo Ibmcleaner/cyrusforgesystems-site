@@ -41,6 +41,22 @@
     choice = value;
     try { localStorage.setItem(key,value); } catch (_) {}
   }
+  // Remove only first-party GA cookies; never touch unrelated site storage.
+  function clearAnalyticsCookies() {
+    var names = document.cookie.split(';').map(function (entry) { return entry.split('=')[0].trim(); });
+    var paths = ['/'];
+    var segments = location.pathname.split('/').filter(Boolean);
+    var prefix = '';
+    segments.forEach(function (segment) { prefix += '/' + segment; paths.push(prefix, prefix + '/'); });
+    names.filter(function (name) { return /^_ga(?:_|$)/.test(name); }).forEach(function (name) {
+      paths.forEach(function (path) {
+        var expired = name + '=; Max-Age=0; Path=' + path + '; Secure; SameSite=Lax';
+        document.cookie = expired;
+        document.cookie = expired + '; Domain=cyrusforgesystems.com';
+        document.cookie = expired + '; Domain=' + location.hostname;
+      });
+    });
+  }
   function button(label, action) {
     var b = document.createElement('button');
     b.type = 'button'; b.textContent = label;
@@ -63,6 +79,7 @@
     actions.appendChild(button('Decline analytics',function(){
       remember('no'); allowed = false;
       window['ga-disable-G-NVNLQSLN2W'] = true;
+      try { clearAnalyticsCookies(); } catch (_) {}
       // Reload without the third-party container after a previously granted choice.
       if (loaded) { location.reload(); return; }
       display();
@@ -72,6 +89,7 @@
     (footer || document.body).appendChild(box);
     display();
     if (choice === 'yes') start();
+    else if (choice === 'no') { try { clearAnalyticsCookies(); } catch (_) {} }
     document.addEventListener('click',function(e){
       var target = e.target.closest && e.target.closest('[data-analytics-event]');
       if (target) track(target.getAttribute('data-analytics-event'));
