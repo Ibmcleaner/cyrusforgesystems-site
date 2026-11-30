@@ -31,3 +31,8 @@ Lookup events describe explicit form submissions only; automatic selection previ
 - Exactly one correctly relative analytics script reference on each of five pages: PASS.
 - 16 mocked-DOM checks: default deny, no pre-consent event, opt-in, duplicate prevention, fixed event emission, unknown-event rejection, withdrawal persistence/reload, no post-withdrawal custom events, saved decline, allowed anchor, unknown anchor, query guard, preview host guard, known page, unknown page and unavailable storage: PASS.
 - These are isolated JavaScript checks, not real-browser, GTM Preview or deployment evidence. No production validation performed.
+
+## Owner configuration checkpoint
+- Owner screenshots confirm GA4 destination, custom GA4 Event tag with Event variable and required analytics_storage consent, attached named custom-event trigger, and three pending GTM workspace additions (internal rule, trigger, tag). Full saved regex and runtime behavior not independently verified. Do not publish yet.
+- Consent withdrawal hardening added first-party _ga cookie expiration attempts for visible cookies, current host/domain and path prefixes. Browser verification still required; this is not a guarantee of deletion across all hosts and paths.
+- Campaign attribution remains deliberately fail-closed pending a reviewed sanitization strategy. Do not enable arbitrary query collection merely to improve reporting.
