@@ -6,7 +6,7 @@ Scope: website only. No Ripley One or NFL pipeline modifications.
 ## Configuration and privacy
 - GTM-N9RXBXD4, GA4 G-NVNLQSLN2W. Load GTM only after an explicit first-party preference is allowed; no noscript iframe.
 - Advertising consent denied. Custom data layer messages contain only a fixed event name. Never map DOM text, form fields, player names, email contents, or lookup values to tags.
-- The draft conservatively skips URLs with query strings or fragments and non-production hostnames. This limits campaign attribution, hash navigation measurements and preview testing. Resolve with a reviewed URL/referrer sanitization and preview strategy before release. The guard alone cannot prevent automatic tag collection after navigation within a document.
+- The draft conservatively skips URLs with query strings or unrecognized fragments and non-production hostnames. This limits campaign attribution, hash navigation measurements and preview testing. Resolve with a reviewed URL/referrer sanitization and preview strategy before release. The guard alone cannot prevent automatic tag collection after navigation within a document.
 - Google Analytics redaction is defense in depth, not a privacy guarantee. Before publishing GTM, review actual container tags, turn off automatic outbound click tracking and history-based page views until payloads are verified, disable advertising features and user-provided data, and configure safe page_location/page_referrer handling. Validate actual outbound network payloads, including referrers and consent withdrawal. Do not use advertising tags.
 - Review privacy notice, applicable consent requirements, consent preference visibility/accessibility and analytics-cookie removal on withdrawal before production. Current footer preference and reload behavior are a draft, not a compliance certification.
 - Internal traffic filter stays Testing until confirmed; pending GTM workspace changes remain unpublished.
@@ -26,4 +26,8 @@ Lookup events describe explicit form submissions only; automatic selection previ
 6. Obtain owner approval for merge, GTM publication and production upload separately as appropriate; smoke test and retain rollback ZIP.
 7. Separate security follow-up: homepage fallback observed on nonexistent URL; verify sensitive files are absent from deployed package and correct 404 behavior independently. No security changes in this PR.
 
-No browser runtime, GTM preview or deployment validation has been performed by this draft.
+## Executed draft checks
+- JavaScript syntax parse: assets/analytics.js, assets/predictor.js, and inline scripts on all five pages: PASS.
+- Exactly one correctly relative analytics script reference on each of five pages: PASS.
+- 16 mocked-DOM checks: default deny, no pre-consent event, opt-in, duplicate prevention, fixed event emission, unknown-event rejection, withdrawal persistence/reload, no post-withdrawal custom events, saved decline, allowed anchor, unknown anchor, query guard, preview host guard, known page, unknown page and unavailable storage: PASS.
+- These are isolated JavaScript checks, not real-browser, GTM Preview or deployment evidence. No production validation performed.
