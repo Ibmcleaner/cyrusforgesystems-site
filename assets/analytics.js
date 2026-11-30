@@ -19,6 +19,7 @@
   function start() {
     if (loaded || !safeUrl()) return;
     loaded = true; allowed = true;
+    window['ga-disable-G-NVNLQSLN2W'] = false;
     window.dataLayer = window.dataLayer || [];
     function gtag(){ window.dataLayer.push(arguments); }
     gtag('consent','default',consent('denied'));
@@ -31,6 +32,7 @@
   }
   function track(name) {
     if (!allowed || events.indexOf(name) === -1) return;
+    if (!safeUrl()) return;
     window.dataLayer.push({event:name});
   }
   window.CyrusAnalytics = {track:track};
@@ -40,12 +42,14 @@
   }
   function button(label, action) {
     var b = document.createElement('button');
-    b.type = 'button'; b.textContent = label; b.addEventListener('click',action);
+    b.type = 'button'; b.textContent = label;
+    b.style.cssText = 'margin:.25rem;padding:.5rem .8rem;cursor:pointer;'; b.addEventListener('click',action);
     return b;
   }
   function init() {
     var box = document.createElement('section');
     box.className = 'cyrus-analytics-preferences';
+    box.style.cssText = 'max-width:72rem;margin:1rem auto;padding:1rem;border:1px solid currentColor;border-radius:.5rem;font-size:.9rem;';
     box.setAttribute('aria-label','Optional website analytics');
     var text = document.createElement('p');
     text.textContent = 'Optional analytics: with your permission, Google Analytics helps us understand page visits and feature interactions. We do not intentionally send lookup inputs or contact messages. Advertising is not part of this setup. You can decline or change your choice at any time.';
