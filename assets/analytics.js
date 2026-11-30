@@ -6,10 +6,11 @@
   var events = ['engines_explore_click','insight_engine_click','consolidation_analyzer_click','engine_lookup_started','engine_lookup_completed','engine_lookup_no_match','engine_lookup_multiple_matches','results_dashboard_click','methodology_click','contact_click','contact_email_initiated','process_example_click','forecast_example_click','forecast_explanation_click'];
   var allowed = false, loaded = false, choice = null;
   try { choice = localStorage.getItem(key); } catch (_) {}
-  // Do not load analytics on URLs with arbitrary parameters or fragments.
+  // Do not load analytics on URLs with arbitrary parameters or unrecognized fragments.
   // Campaign attribution is deferred until a reviewed URL sanitization policy exists.
   function safeUrl() {
-    return !location.search && !location.hash &&
+    var knownAnchor = !location.hash || /^(?:#top|#picker|#services|#engines|#process|#about|#contact|#tools|#how|#research|#main|#example)$/.test(location.hash);
+    return !location.search && knownAnchor &&
       /^\/(?:index\.html|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(location.pathname) &&
       /^(?:www\.)?cyrusforgesystems\.com$/.test(location.hostname);
   }
