@@ -5,3 +5,15 @@ Thumbs.db
 # local previews and packaging
 *.zip
 site_preview/
+
+# Local credentials and secret material (never commit real secrets)
+.env
+.env.*
+!.env.example
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
