@@ -4,17 +4,17 @@ const assert=require('node:assert/strict');
 const vm=require('node:vm');
 const fs=require('node:fs');
 const code=fs.readFileSync(require('node:path').join(__dirname,'../assets/analytics.js'),'utf8');
-function fixture(url='https://www.cyrusforgesystems.com/', saved=null, blocked=false) {
+function fixture(url='https://www.cyrusforgesystems.com/', saved=null, blocked=false, referrer='') {
   const scripts=[], buttons=[], messages=[], cookies=[], handlers={};
   let reloads=0, preference=saved;
   function node(tag){return {tag,style:{},children:[],setAttribute(){},appendChild(n){this.children.push(n);if(n.tag==='script')scripts.push(n);},addEventListener(name,fn){if(tag==='button'&&name==='click')this.click=fn;}};}
   const body=node('body'),head=node('head');
-  const document={readyState:'complete',body,head,querySelector(){return null;},createElement(tag){const n=node(tag);if(tag==='button')buttons.push(n);return n;},addEventListener(n,f){handlers[n]=f;}};
+  const document={referrer,readyState:'complete',body,head,querySelector(){return null;},createElement(tag){const n=node(tag);if(tag==='button')buttons.push(n);return n;},addEventListener(n,f){handlers[n]=f;}};
   Object.defineProperty(document,'cookie',{get(){return '_ga=one; _ga_TEST=two; unrelated=keep';},set(v){cookies.push(v);}});
   const location=new URL(url);location.reload=()=>{reloads++;};
   const window={dataLayer:messages};
   const localStorage={getItem(){if(blocked)throw Error('blocked');return preference;},setItem(k,v){if(blocked)throw Error('blocked');preference=v;}};
-  vm.runInNewContext(code,{window,document,location,localStorage,URLSearchParams});
+  vm.runInNewContext(code,{window,document,location,localStorage,URLSearchParams,URL});
   return {scripts,buttons,messages,cookies,window,handlers,get reloads(){return reloads;},get preference(){return preference;}};
 }
 test('default deny, opt-in and only one loader',()=>{const f=fixture();assert.equal(f.scripts.length,0);f.window.CyrusAnalytics.track('contact_click');assert.equal(f.messages.length,0);f.buttons[0].click();f.buttons[0].click();assert.equal(f.scripts.length,1);assert.equal(f.scripts[0].referrerPolicy,'no-referrer');assert.equal(f.preference,'yes');});
@@ -25,3 +25,5 @@ test('host, protocol, path and fragment guard',()=>{for(const url of ['http://ww
 test('unavailable preference storage does not auto-opt-in',()=>{assert.equal(fixture(undefined,null,true).scripts.length,0);});
 
 test('ChatGPT referral allowed but arbitrary additional parameters rejected',()=>{const root='https://cyrusforgesystems.com/cyrus/nfl-predictor/';assert.equal(fixture(root+'?utm_source=chatgpt.com','yes').scripts.length,1);assert.equal(fixture(root+'?utm_source=chatgpt.com&input=fictional','yes').scripts.length,0);assert.equal(fixture(root+'?utm_source=chatgpt.com','no').scripts.length,0);});
+
+test('referrer guard permits only reviewed site URLs and external HTTPS origins',()=>{for(const ref of ['', 'https://cyrusforgesystems.com/cyrus/', 'https://www.cyrusforgesystems.com/?utm_source=chatgpt.com','https://www.facebook.com/']) assert.equal(fixture(undefined,'yes',false,ref).scripts.length,1,ref);for(const ref of ['https://cyrusforgesystems.com/?token=fixture','https://cyrusforgesystems.com/private','https://example.com/private','https://example.com/?email=fictional','http://example.com/','not a URL','https://example.com/#fixture']) assert.equal(fixture(undefined,'yes',false,ref).scripts.length,0,ref);});
