@@ -9,7 +9,7 @@
   // Permit only pre-approved, non-personal campaign values. Unknown keys,
   // duplicate keys and arbitrary values remain fail-closed.
   var campaignValues = {
-    utm_source: ['facebook','instagram','linkedin','email'],
+    utm_source: ['facebook','instagram','linkedin','email','chatgpt.com'],
     utm_medium: ['social','email','referral'],
     utm_campaign: ['site_relaunch','website_update','professional_network']
   };
