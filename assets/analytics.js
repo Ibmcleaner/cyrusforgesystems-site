@@ -13,21 +13,40 @@
     utm_medium: ['social','email','referral'],
     utm_campaign: ['site_relaunch','website_update','professional_network']
   };
-  function safeCampaign() {
-    if (!location.search) return true;
+  function safeCampaign(search) {
+    if (!search) return true;
     var seen = Object.create(null), valid = true;
-    new URLSearchParams(location.search).forEach(function (value, name) {
+    new URLSearchParams(search).forEach(function (value, name) {
       if (!Object.prototype.hasOwnProperty.call(campaignValues,name) ||
           seen[name] || campaignValues[name].indexOf(value) === -1) valid = false;
       seen[name] = true;
     });
     return valid;
   }
+  function siteHost(host) {
+    return /^(?:www\.)?cyrusforgesystems\.com$/.test(host);
+  }
+  function safeSiteUrl(url) {
+    var knownAnchor = !url.hash || /^(?:#top|#picker|#services|#engines|#process|#about|#contact|#tools|#how|#research|#main|#example)$/.test(url.hash);
+    return url.protocol === 'https:' && !url.port && !url.username && !url.password &&
+      safeCampaign(url.search) && knownAnchor &&
+      /^\/(?:index\.html|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(url.pathname) &&
+      siteHost(url.hostname);
+  }
+  // A page guard alone is not a referrer guard. Fail closed for referrers
+  // containing unapproved paths, query values or fragments. Cross-site
+  // origin-only HTTPS referrers preserve ordinary acquisition attribution.
+  function safeReferrer() {
+    if (!document.referrer) return true;
+    try {
+      var ref = new URL(document.referrer);
+      if (siteHost(ref.hostname)) return safeSiteUrl(ref);
+      return ref.protocol === 'https:' && !ref.port && !ref.username && !ref.password &&
+        ref.pathname === '/' && !ref.search && !ref.hash;
+    } catch (_) { return false; }
+  }
   function safeUrl() {
-    var knownAnchor = !location.hash || /^(?:#top|#picker|#services|#engines|#process|#about|#contact|#tools|#how|#research|#main|#example)$/.test(location.hash);
-    return location.protocol === 'https:' && safeCampaign() && knownAnchor &&
-      /^\/(?:index\.html|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(location.pathname) &&
-      /^(?:www\.)?cyrusforgesystems\.com$/.test(location.hostname);
+    return safeSiteUrl(location) && safeReferrer();
   }
   function consent(value) {
     return {analytics_storage:value,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};
