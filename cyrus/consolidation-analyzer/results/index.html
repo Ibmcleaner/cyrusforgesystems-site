@@ -37,7 +37,7 @@
   .results-table tr:last-child td{border-bottom:0}
   .record{font-weight:800;color:var(--navy);white-space:nowrap}
   .badge{display:inline-flex;min-width:56px;justify-content:center;padding:5px 8px;border-radius:999px;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
-  .win{background:var(--green-soft);color:#15583d}.loss{background:var(--red-soft);color:#8d2f2f}.pending{background:var(--amber-soft);color:var(--amber)}.excluded{background:#edf0f4;color:#657080}
+  .win{background:var(--green-soft);color:#15583d}.loss{background:var(--red-soft);color:#8d2f2f}.push,.pending{background:var(--amber-soft);color:var(--amber)}.excluded{background:#edf0f4;color:#657080}
   .week-result{display:flex;align-items:center;gap:10px;min-width:155px}.bar{flex:1;min-width:70px;height:8px;border-radius:999px;background:#e9edf2;overflow:hidden}.bar span{display:block;height:100%;border-radius:inherit;background:var(--green)}
   .book-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .book-card{padding:21px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(150deg,#f8fbf9,#fff)}
@@ -68,16 +68,16 @@
   <p class="crumbs" style="margin-top:28px"><a href="../../index.html">Cyrus engines</a> / <a href="../index.html">Consolidation Analyzer</a> / Results</p>
 
   <section class="results-hero" aria-labelledby="results-title">
-    <p class="eyebrow" style="color:#f0c86a">Official grading · updated through 2026 Week 11</p>
+    <p class="eyebrow" style="color:#f0c86a">Official grading · updated through 2026 Week 12</p>
     <h1 id="results-title">Contest Results Dashboard</h1>
     <p class="lead">The consolidated picks are measured against each contest's original spread after final scores are official. This is the evidence layer that shows whether the leader-consensus process is useful over time.</p>
-    <div class="status-row"><span class="status-chip"><strong>10–8</strong> official record</span><span class="status-chip"><strong>55.6%</strong> cover rate</span><span class="status-chip"><strong>0</strong> pushes</span><span class="status-chip"><strong>WEEK 11</strong> excluded · unresolved tie</span></div>
+    <div class="status-row"><span class="status-chip"><strong>11–8–2</strong> official record</span><span class="status-chip"><strong>57.9%</strong> decided-pick cover rate</span><span class="status-chip"><strong>2</strong> pushes</span><span class="status-chip"><strong>WEEK 12</strong> graded · 1–0–2</span></div>
   </section>
 
   <section class="kpi-grid" aria-label="Season performance summary">
-    <article class="kpi"><span class="kpi-label">Official cover rate</span><span class="kpi-value">55.6%</span><span class="kpi-note">Wins divided by decided picks</span></article>
-    <article class="kpi"><span class="kpi-label">Official record</span><span class="kpi-value">10–8–0</span><span class="kpi-note">18 combined selections graded</span></article>
-    <article class="kpi"><span class="kpi-label">Winning weeks</span><span class="kpi-value">4 of 6</span><span class="kpi-note">Weeks 4, 5, 6 and 10 finished 2–1</span></article>
+    <article class="kpi"><span class="kpi-label">Official cover rate</span><span class="kpi-value">57.9%</span><span class="kpi-note">11 wins in 19 decided picks; pushes excluded</span></article>
+    <article class="kpi"><span class="kpi-label">Official record</span><span class="kpi-value">11–8–2</span><span class="kpi-note">21 combined selections graded</span></article>
+    <article class="kpi"><span class="kpi-label">Winning weeks</span><span class="kpi-value">5 of 7</span><span class="kpi-note">Weeks 4, 5, 6, 10 and 12 finished above .500</span></article>
     <article class="kpi"><span class="kpi-label">Line-changed outcomes</span><span class="kpi-value">0</span><span class="kpi-note">No cross-book line split changed a grade</span></article>
   </section>
 
@@ -93,12 +93,13 @@
       <tr><td><strong>Week 9</strong></td><td><span class="badge loss">Graded</span></td><td class="record">1–2</td><td><div class="week-result"><strong>33.3%</strong><span class="bar"><span style="width:33.3%"></span></span></div></td><td>8–7 · 53.3%</td><td>Buccaneers covered</td></tr>
       <tr><td><strong>Week 10</strong></td><td><span class="badge win">Graded</span></td><td class="record">2–1</td><td><div class="week-result"><strong>66.7%</strong><span class="bar"><span style="width:66.7%"></span></span></div></td><td>10–8 · 55.6%</td><td>Panthers and Rams covered</td></tr>
       <tr><td><strong>Week 11</strong></td><td><span class="badge excluded">Excluded</span></td><td class="record">—</td><td>—</td><td>10–8 · 55.6%</td><td>Four-way tie for third; no predeclared tiebreak</td></tr>
+      <tr><td><strong>Week 12</strong></td><td><span class="badge win">Graded</span></td><td class="record">1–0–2</td><td><div class="week-result"><strong>100.0% decided</strong><span class="bar"><span style="width:100%"></span></span></div></td><td>11–8–2 · 57.9%</td><td>Patriots won; Seahawks and Bengals pushed</td></tr>
     </tbody></table></div>
   </section>
 
   <section class="section-shell" aria-labelledby="book-title">
     <div class="section-head"><div><p class="eyebrow">Exact contest lines</p><h2 id="book-title">Book-specific grading</h2></div><p>Every side is graded independently against the spread printed on that contest's original card. The records match so far because no line difference has changed an outcome.</p></div>
-    <div class="book-grid"><article class="book-card"><p class="eyebrow">Westgate SuperContest</p><h3>Original Westgate lines</h3><div class="book-record">10–8–0 · 55.6%</div><p>Eighteen official combined selections graded.</p></article><article class="book-card circa"><p class="eyebrow">Circa Million VIII</p><h3>Original Circa lines</h3><div class="book-record">10–8–0 · 55.6%</div><p>Eighteen official combined selections graded.</p></article></div>
+    <div class="book-grid"><article class="book-card"><p class="eyebrow">Westgate SuperContest</p><h3>Original Westgate lines</h3><div class="book-record">11–8–2 · 57.9%</div><p>Twenty-one official combined selections graded.</p></article><article class="book-card circa"><p class="eyebrow">Circa Million VIII</p><h3>Original Circa lines</h3><div class="book-record">11–8–2 · 57.9%</div><p>Twenty-one official combined selections graded.</p></article></div>
   </section>
 
   <section class="section-shell" aria-labelledby="pick-title">
@@ -110,6 +111,7 @@
       <article class="pick-week"><header><h3>Week 9 · 1–2</h3><span>November 7–9</span></header><ul class="pick-list"><li><span class="pick-team">Buccaneers</span><span class="pick-line">+6.5 / +6</span><span class="badge win">Win</span><span class="pick-final">Bears 27, Buccaneers 24</span></li><li><span class="pick-team">Saints</span><span class="pick-line">-3 / -3</span><span class="badge loss">Loss</span><span class="pick-final">Saints 23, Browns 22 (OT)</span></li><li><span class="pick-team">Vikings</span><span class="pick-line">+3.5 / +3.5</span><span class="badge loss">Loss</span><span class="pick-final">Bills 23, Vikings 6</span></li></ul></article>
       <article class="pick-week"><header><h3>Week 10 · 2–1</h3><span>November 14–16</span></header><ul class="pick-list"><li><span class="pick-team">Panthers</span><span class="pick-line">+2.5 / +2.5</span><span class="badge win">Win</span><span class="pick-final">Panthers 20, Saints 17</span></li><li><span class="pick-team">Steelers</span><span class="pick-line">+3.5 / +3.5</span><span class="badge loss">Loss</span><span class="pick-final">Bengals 38, Steelers 18</span></li><li><span class="pick-team">Rams</span><span class="pick-line">-9.5 / -9.5</span><span class="badge win">Win</span><span class="pick-final">Rams 34, Cardinals 6</span></li></ul></article>
       <article class="pick-week"><header><h3>Week 11 · excluded audit 2–4</h3><span>November 21–23</span></header><ul class="pick-list"><li><span class="pick-team">Buccaneers</span><span class="pick-line">+7 / +6.5</span><span class="badge loss">Loss</span><span class="pick-final">Lions 31, Buccaneers 21</span></li><li><span class="pick-team">Commanders</span><span class="pick-line">+6.5 / +6.5</span><span class="badge win">Win</span><span class="pick-final">Commanders 22, Bengals 20</span></li><li><span class="pick-team">Dolphins · 3T</span><span class="pick-line">+16.5 / +16.5</span><span class="badge loss">Loss</span><span class="pick-final">Bills 26, Dolphins 9</span></li><li><span class="pick-team">Vikings · 3T</span><span class="pick-line">+3 / +3</span><span class="badge loss">Loss</span><span class="pick-final">49ers 35, Vikings 10</span></li><li><span class="pick-team">Bears · 3T</span><span class="pick-line">-11.5 / -11.5</span><span class="badge loss">Loss</span><span class="pick-final">Bears 21, Saints 13</span></li><li><span class="pick-team">49ers · 3T</span><span class="pick-line">-3 / -3</span><span class="badge win">Win</span><span class="pick-final">49ers 35, Vikings 10</span></li></ul></article>
+      <article class="pick-week"><header><h3>Week 12 · 1–0–2</h3><span>November 25–30</span></header><ul class="pick-list"><li><span class="pick-team">Patriots</span><span class="pick-line">+1.5 / PK</span><span class="badge win">Win</span><span class="pick-final">Patriots 35, Chargers 10</span></li><li><span class="pick-team">Seahawks</span><span class="pick-line">+3 / +3</span><span class="badge push">Push</span><span class="pick-final">49ers 20, Seahawks 17</span></li><li><span class="pick-team">Bengals</span><span class="pick-line">-10 / -10</span><span class="badge push">Push</span><span class="pick-final">Bengals 19, Saints 9</span></li></ul></article>
     </div>
     <h3 style="margin:24px 0 6px">Official grading evidence</h3>
     <p style="margin:0;color:var(--muted)">Each weekly grade remains tied to the original contest cards and official final-score source.</p>
@@ -120,13 +122,14 @@
       <div class="source-week"><strong>Week 9</strong><div class="source-links"><a href="https://www.westgateresorts.com/supercontest/download/2026%20SUPERCONTEST%20GAME%20SHEET%20WEEK%209.pdf?contest=/2026/SuperContest/Card">Westgate card</a><a href="https://www.circasports.com/wp-content/uploads/2026/11/Circa-Sports-Million-VIII-Contest-Point-Spreads-Week-9.pdf">Circa card</a><a href="https://www.nfl.com/schedules/2026/by-week/week-9">Official finals</a></div></div>
       <div class="source-week"><strong>Week 10</strong><div class="source-links"><a href="https://www.westgateresorts.com/supercontest/download/2026%20SUPERCONTEST%20GAME%20SHEET%20WK%2010.pdf?contest=/2026/SuperContest/Card">Westgate card</a><a href="https://www.circasports.com/wp-content/uploads/2026/11/Circa-Sports-Million-VIII-Contest-Point-Spreads-Week-10.pdf">Circa card</a><a href="https://www.nfl.com/schedules/2026/by-week/week-10">Official finals</a></div></div>
       <div class="source-week"><strong>Week 11 · excluded audit</strong><div class="source-links"><a href="https://www.westgateresorts.com/supercontest/download/2026%20SUPERCONTEST%20GAME%20SHEET%2011.pdf?contest=/2026/SuperContest/Card">Westgate card</a><a href="https://www.circasports.com/wp-content/uploads/2026/11/Circa-Sports-Million-VIII-Contest-Point-Spreads-Week_11.pdf">Circa card</a><a href="https://www.nfl.com/schedules/2026/by-week/week-11">Official finals</a></div></div>
+      <div class="source-week"><strong>Week 12</strong><div class="source-links"><a href="https://www.westgateresorts.com/supercontest/download/2026%20SUPERCONTEST%20GAME%20SHEET%20WEEK%2012.pdf?contest=/2026/SuperContest/Card">Westgate card</a><a href="https://www.circasports.com/wp-content/uploads/2026/11/Circa-Sports-Million-VIII-Contest-Point-Spreads-Week_12.pdf">Circa card</a><a href="https://www.nfl.com/schedules/2026/by-week/week-12">Official finals</a></div></div>
     </div>
   </section>
 
   <section class="section-shell" aria-labelledby="rules-title">
     <div class="section-head"><div><p class="eyebrow">Guardrails</p><h2 id="rules-title">What counts—and what does not</h2></div></div>
     <div class="method-grid"><div class="method-card"><strong>Cover rate</strong><span>Wins ÷ decided official picks. Pushes are tracked separately and removed from the denominator.</span></div><div class="method-card"><strong>Two exact grades</strong><span>Westgate and Circa are graded at their own recorded spread. A line split is flagged if it changes the result.</span></div><div class="method-card warn"><strong>No outcome leakage</strong><span>Weeks 7 and 11 are excluded because their combined rankings ended in unresolved pregame ties. Winners are never selected afterward.</span></div></div>
-    <div class="data-note"><strong>Pending and excluded:</strong> Week 3 remains pending because the required Circa source file was not verified. Week 7 is excluded because its five-way tie lacked a predeclared tiebreak. Week 11 is excluded because four teams tied for third and no third side was fixed before kickoff. Small samples can move the percentage sharply; 18 official selections are not enough to establish a durable forecasting edge.</div>
+    <div class="data-note"><strong>Pending and excluded:</strong> Week 3 remains pending because the required Circa source file was not verified. Week 7 is excluded because its five-way tie lacked a predeclared tiebreak. Week 11 is excluded because four teams tied for third and no third side was fixed before kickoff. Small samples can move the percentage sharply; 21 official selections are not enough to establish a durable forecasting edge.</div>
   </section>
 
   <div class="btn-row" style="justify-content:center;margin-top:28px"><a class="btn" href="../index.html">← Current contest board</a></div>
