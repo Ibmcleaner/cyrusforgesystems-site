@@ -496,3 +496,9 @@ main.pred-dark > section#example ~ section, main.pred-dark > section#example ~ d
 main.pred-dark .read-me h2 { color: #fff; }
 main.pred-dark > section#example strong, main.pred-dark > section#example > p strong, main.pred-dark > section#example b { color: #fff; }
 main.pred-dark > section#example > p a:not(.btn) { color: var(--mint); }
+/* 'Show N more calls' row under a capped card */
+.picks tr.more-row td { text-align: center; padding: 10px 14px 14px; }
+.more-btn { font: inherit; font-size: 13.5px; font-weight: 600; color: var(--navy); background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 7px 16px; cursor: pointer; }
+main.pred-dark .more-btn { color: #fff; background: #1B3049; border-color: var(--line-dark); }
+main.pred-dark .more-btn:hover { background: #23405F; }
+@media (max-width: 700px) { .picks.rb tr.more-row, .picks.qb tr.more-row { display: block; text-align: center; padding: 12px 16px; } .picks.rb tr.more-row td, .picks.qb tr.more-row td { display: inline-block; } }

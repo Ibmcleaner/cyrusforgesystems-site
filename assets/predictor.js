@@ -69,6 +69,27 @@
     // Only Strong and Moderate calls (and Rechecks waiting on an injury decision) are published on the card.
     // Slight leans are still logged and graded; they appear in the chronicle, not here.
     function published(r) { var t = norm(r.tier); return t === 'STRONG' || t === 'MODERATE' || t === 'RECHECK'; }
+    // The card shows at most five calls per market, Strong first, then by chance; the rest sit behind a 'show more' row
+    // so nothing published is hidden, and the ledger still logs and grades every Strong and Moderate call.
+    var CARD_MAX = 5, tierRank = { STRONG: 0, MODERATE: 1, RECHECK: 2 };
+    function topFive(rows) {
+      rows = rows.slice().sort(function (a, b) { return (tierRank[norm(a.tier)] - tierRank[norm(b.tier)]) || ((b.chance || 0) - (a.chance || 0)); });
+      return { shown: rows.slice(0, CARD_MAX), rest: rows.slice(CARD_MAX) };
+    }
+    function fillCapped(id, rows, cols, build) {
+      var split = topFive(rows);
+      fillBody(id, split.shown, cols, build);
+      if (!split.rest.length) return;
+      var body = document.getElementById(id), tr = el('tr', 'more-row'), td = el('td');
+      td.colSpan = cols;
+      var btn = el('button', 'more-btn', 'Show ' + split.rest.length + ' more ' + (split.rest.length === 1 ? 'call' : 'calls'));
+      btn.type = 'button';
+      btn.addEventListener('click', function () {
+        tr.remove();
+        split.rest.forEach(function (r) { body.appendChild(build(r)); });
+      });
+      td.appendChild(btn); tr.appendChild(td); body.appendChild(tr);
+    }
     // The biggest reason behind each call comes from the same explanation the player lookup shows.
     var whyByName = {};
     (data.players || []).forEach(function (p) { if (p.pros && p.pros.length) whyByName[p.pos + ':' + p.name] = p.pros[0]; });
@@ -82,7 +103,7 @@
       return [why, note].filter(function (x) { return x; }).join(' ');
     }
 
-    fillBody('rb-body', (data.rb || []).filter(published), 6, function (r) {
+    fillCapped('rb-body', (data.rb || []).filter(published), 6, function (r) {
       var tr = el('tr');
       tr.appendChild(chip(r.tier));
       tr.appendChild(el('td', 'strong', r.player));
@@ -93,7 +114,7 @@
       return tr;
     });
 
-    fillBody('qb-body', (data.qb || []).filter(published), 9, function (q) {
+    fillCapped('qb-body', (data.qb || []).filter(published), 9, function (q) {
       var tr = el('tr');
       tr.appendChild(chip(q.tier));
       tr.appendChild(el('td', 'strong', q.player));
