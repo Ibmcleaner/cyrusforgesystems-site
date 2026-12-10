@@ -17,7 +17,7 @@ window.CYRUS_DATA = {
       "kickoff": "Sun Dec 13, 12:00 PM CT",
       "chance": 81,
       "note": "",
-      "why": "The case for Jahmyr Gibbs: he is finding the end zone 1.58 times a game this season (19 TDs in 12 games), and the market expects Detroit to score about 32 points (their season average is 27). Matchup favors him: Tennessee gives up 3.2 rushing-and-receiving TDs a game to backs, 4th-most in the league; against the run they allow 123 rushing yards a game (12th-most in the league). Cyrus sees little working against him this week."
+      "why": "The case for Jahmyr Gibbs: he is finding the end zone 1.58 times a game this season (19 TDs in 12 games), and the market expects Detroit to score about 32 points (their season average is 27). Matchup favors him: Tennessee gives up 3.2 rushing-and-receiving TDs a game to backs, 4th-most in the league; against the run they allow 123 rushing yards a game (12th-most in the league). Cyrus sees little working against him this week. Bottom line: even with that, Cyrus still sees Jahmyr Gibbs as a Strong call at 81%: the scoring rate carries it (19 TDs in 12 games) and the goal-line work is his."
     },
     {
       "tier": "MODERATE",
@@ -26,7 +26,7 @@ window.CYRUS_DATA = {
       "kickoff": "Sun Dec 13, 3:25 PM CT",
       "chance": 67,
       "note": "",
-      "why": "The case for Christian McCaffrey: he is finding the end zone 1.33 times a game this season (16 TDs in 12 games), and his longer track record is solid (0.94 TDs a game going back to last season). Matchup works against him: the Rams allow just 1.4 rushing-and-receiving TDs a game, 2nd-fewest in the league; against the run they allow 92 rushing yards a game (5th-fewest in the league)."
+      "why": "The case for Christian McCaffrey: he is finding the end zone 1.33 times a game this season (16 TDs in 12 games), and his longer track record is solid (0.94 TDs a game going back to last season). Matchup works against him: the Rams allow just 1.4 rushing-and-receiving TDs a game, 2nd-fewest in the league; against the run they allow 92 rushing yards a game (5th-fewest in the league). Bottom line: even with that, Cyrus still sees Christian McCaffrey as a solid Moderate call at 67%: the scoring rate carries it (16 TDs in 12 games) and the goal-line work is his."
     },
     {
       "tier": "MODERATE",
@@ -35,7 +35,7 @@ window.CYRUS_DATA = {
       "kickoff": "Sun Dec 13, 12:00 PM CT",
       "chance": 63,
       "note": "",
-      "why": "The case for Derrick Henry: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and his longer track record is solid (0.89 TDs a game going back to last season). Matchup works against him: Tampa Bay allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; against the run they allow 90 rushing yards a game (4th-fewest in the league)."
+      "why": "The case for Derrick Henry: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and his longer track record is solid (0.89 TDs a game going back to last season). Matchup works against him: Tampa Bay allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; against the run they allow 90 rushing yards a game (4th-fewest in the league). Bottom line: even with that, Cyrus still sees Derrick Henry as a solid Moderate call at 63%: the scoring rate carries it (12 TDs in 12 games) and the goal-line work is his."
     },
     {
       "tier": "MODERATE",
@@ -44,7 +44,7 @@ window.CYRUS_DATA = {
       "kickoff": "Sun Dec 13, 12:00 PM CT",
       "chance": 63,
       "note": "",
-      "why": "The case for Kenneth Walker III: he is finding the end zone 1.33 times a game this season (12 TDs in 9 games), and the market expects Kansas City to score about 24 points (their season average is 24). Matchup works against him: Cincinnati allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; they give up yards on the ground (127 rushing yards a game (9th-most in the league)) but tighten up in the red zone. The catch: his longer track record is thinner (0.34 TDs a game going back to last season)."
+      "why": "The case for Kenneth Walker III: he is finding the end zone 1.33 times a game this season (12 TDs in 9 games), and the market expects Kansas City to score about 24 points (their season average is 24). Matchup works against him: Cincinnati allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; they give up yards on the ground (127 rushing yards a game (9th-most in the league)) but tighten up in the red zone. The catch: his longer track record is thinner (0.34 TDs a game going back to last season). Bottom line: even with that, Cyrus still sees Kenneth Walker III as a solid Moderate call at 63%: the scoring rate carries it (12 TDs in 9 games) and the goal-line work is his."
     },
     {
       "tier": "MODERATE",
@@ -53,7 +53,7 @@ window.CYRUS_DATA = {
       "kickoff": "Sun Dec 13, 12:00 PM CT",
       "chance": 61,
       "note": "",
-      "why": "The case for D'Andre Swift: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and the market expects Chicago to score about 28 points (their season average is 26). Matchup is neutral: Miami allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 114 rushing yards a game (16th-fewest in the league). Cyrus sees little working against him this week."
+      "why": "The case for D'Andre Swift: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and the market expects Chicago to score about 28 points (their season average is 26). Matchup is neutral: Miami allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 114 rushing yards a game (16th-fewest in the league). Cyrus sees little working against him this week. Bottom line: even with that, Cyrus still sees D'Andre Swift as a solid Moderate call at 61%: the scoring rate carries it (12 TDs in 12 games) and the goal-line work is his."
     },
     {
       "tier": "MODERATE",
@@ -62,7 +62,7 @@ window.CYRUS_DATA = {
       "kickoff": "Sun Dec 13, 12:00 PM CT",
       "chance": 61,
       "note": "",
-      "why": "The case for Chuba Hubbard: he is finding the end zone 1.17 times a game this season (14 TDs in 12 games), and the market expects Carolina to score about 26 points (their season average is 25). Matchup is neutral: New Orleans allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 128 rushing yards a game (8th-most in the league). The catch: he has scored in 2 of his last 6 meetings with New Orleans."
+      "why": "The case for Chuba Hubbard: he is finding the end zone 1.17 times a game this season (14 TDs in 12 games), and the market expects Carolina to score about 26 points (their season average is 25). Matchup is neutral: New Orleans allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 128 rushing yards a game (8th-most in the league). The catch: he has scored in 2 of his last 6 meetings with New Orleans. Bottom line: even with that, Cyrus still sees Chuba Hubbard as a solid Moderate call at 61%: the scoring rate carries it (14 TDs in 12 games) and the goal-line work is his."
     },
     {
       "tier": "SLIGHT",
@@ -121,7 +121,7 @@ window.CYRUS_DATA = {
       "projection": 238,
       "chance": 61,
       "note": "",
-      "why": "The case for the over on Matthew Stafford: Cyrus has him at 238 yards against a 201.5 line, a 36-yard edge to the over, and in his last 6 meetings with San Francisco he averaged 252 yards and went over 201.5 4 times. Matchup is neutral: San Francisco allows 237 passing yards a game, 16th-fewest in the league, middle of the pack. The catch: it is a division game, where passing yards run lower on average."
+      "why": "The case for the over on Matthew Stafford: Cyrus has him at 238 yards against a 201.5 line, a 36-yard edge to the over, and in his last 6 meetings with San Francisco he averaged 252 yards and went over 201.5 4 times. Matchup is neutral: San Francisco allows 237 passing yards a game, 16th-fewest in the league, middle of the pack. The catch: it is a division game, where passing yards run lower on average. Bottom line: even with the objections, Cyrus still likes the over 201.5 on Matthew Stafford at 61%, a Strong call: a 36-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "STRONG",
@@ -133,7 +133,7 @@ window.CYRUS_DATA = {
       "projection": 324,
       "chance": 59,
       "note": "",
-      "why": "The case for the over on Jared Goff: Cyrus has him at 324 yards against a 283.5 line, a 40-yard edge to the over, and a 54.5 total says the market expects a high-scoring game. Matchup favors the over: Tennessee gives up 280 passing yards a game, the most in the league. The catch: Detroit is favored by 9.5 (front-running teams throw less late)."
+      "why": "The case for the over on Jared Goff: Cyrus has him at 324 yards against a 283.5 line, a 40-yard edge to the over, and a 53.5 total says the market expects a high-scoring game. Matchup favors the over: Tennessee gives up 280 passing yards a game, the most in the league. The catch: Detroit is favored by 9.5 (front-running teams throw less late). Bottom line: even with the objections, Cyrus still likes the over 283.5 on Jared Goff at 59%, a Strong call: a 40-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "STRONG",
@@ -145,7 +145,7 @@ window.CYRUS_DATA = {
       "projection": 198,
       "chance": 52,
       "note": "",
-      "why": "The case for the under on Justin Herbert: in his last 6 meetings with Las Vegas he averaged 207 yards and went over 204.5 2 times, and it is a division game, where passing yards run lower on average. Matchup works against the under: Las Vegas gives up 248 passing yards a game, 7th-most in the league. The catch: the projection (198) sits only 6 yards from the line (204.5), too close to lean on hard."
+      "why": "The case for the under on Justin Herbert: in his last 6 meetings with Las Vegas he averaged 207 yards and went over 204.5 2 times, and it is a division game, where passing yards run lower on average. Matchup works against the under: Las Vegas gives up 248 passing yards a game, 7th-most in the league. The catch: the projection (198) sits only 6 yards from the line (204.5), too close to lean on hard. Bottom line: even with the objections, Cyrus still likes the under 204.5 on Justin Herbert at 52%, a Strong call: the projection and the matchup both point to the under, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -157,7 +157,7 @@ window.CYRUS_DATA = {
       "projection": 161,
       "chance": 67,
       "note": "",
-      "why": "The case for the under on J.J. McCarthy: Cyrus has him at 161 yards against a 211.5 line, a 50-yard edge to the under, and a 40.5 total says the market expects a low-scoring game. Matchup favors the under: Seattle allows just 175 passing yards a game, the fewest in the league. The catch: the Giants are a 7-point underdog (trailing teams throw more). Only 16 starts on record, so Cyrus caps this at Moderate until the history is deeper."
+      "why": "The case for the under on J.J. McCarthy: Cyrus has him at 161 yards against a 211.5 line, a 50-yard edge to the under, and a 40.5 total says the market expects a low-scoring game. Matchup favors the under: Seattle allows just 175 passing yards a game, the fewest in the league. The catch: the Giants are a 7.5-point underdog (trailing teams throw more). Bottom line: even with the objections, Cyrus still likes the under 211.5 on J.J. McCarthy at 67%, a solid Moderate call: a 50-yard edge to the under is a real edge, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -169,7 +169,7 @@ window.CYRUS_DATA = {
       "projection": 150,
       "chance": 61,
       "note": "",
-      "why": "The case for the under on Tommy DeVito: Cyrus has him at 150 yards against a 176.5 line, a 26-yard edge to the under, and a 39.5 total says the market expects a low-scoring game. Matchup favors the under: Minnesota allows just 201 passing yards a game, 2nd-fewest in the league. The catch: only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper. Only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper."
+      "why": "The case for the under on Tommy DeVito: Cyrus has him at 150 yards against a 176.5 line, a 26-yard edge to the under, and a 39.5 total says the market expects a low-scoring game. Matchup favors the under: Minnesota allows just 201 passing yards a game, 2nd-fewest in the league. The catch: New England is a 4.5-point underdog (trailing teams throw more). Bottom line: even with the objections, Cyrus still likes the under 176.5 on Tommy DeVito at 61%, a solid Moderate call: a 26-yard edge to the under is a real edge, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -181,7 +181,7 @@ window.CYRUS_DATA = {
       "projection": 213,
       "chance": 58,
       "note": "",
-      "why": "The case for the over on Shedeur Sanders: Cyrus has him at 213 yards against a 187.5 line, a 26-yard edge to the over. Matchup favors the over: Atlanta gives up 247 passing yards a game, 9th-most in the league. The catch: a 35.5 total says the market expects a low-scoring game. Only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper."
+      "why": "The case for the over on Shedeur Sanders: Cyrus has him at 213 yards against a 187.5 line, a 26-yard edge to the over. Matchup favors the over: Atlanta gives up 247 passing yards a game, 9th-most in the league. The catch: a 35.5 total says the market expects a low-scoring game. Bottom line: even with the objections, Cyrus still likes the over 187.5 on Shedeur Sanders at 58%, a solid Moderate call: a 26-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -193,7 +193,7 @@ window.CYRUS_DATA = {
       "projection": 259,
       "chance": 58,
       "note": "",
-      "why": "The case for the over on Trevor Lawrence: Cyrus has him at 259 yards against a 228.5 line, a 30-yard edge to the over. Matchup is neutral: Pittsburgh allows 241 passing yards a game, 13th-most in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game."
+      "why": "The case for the over on Trevor Lawrence: Cyrus has him at 259 yards against a 228.5 line, a 30-yard edge to the over. Matchup is neutral: Pittsburgh allows 241 passing yards a game, 13th-most in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game. Bottom line: even with the objections, Cyrus still likes the over 228.5 on Trevor Lawrence at 58%, a solid Moderate call: a 30-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -205,7 +205,7 @@ window.CYRUS_DATA = {
       "projection": 255,
       "chance": 56,
       "note": "",
-      "why": "The case for the over on Caleb Williams: Cyrus has him at 255 yards against a 231.5 line, a 24-yard edge to the over. Matchup works against the over: Miami allows just 230 passing yards a game, 10th-fewest in the league. The catch: Chicago is favored by 15.5 (front-running teams throw less late)."
+      "why": "The case for the over on Caleb Williams: Cyrus has him at 255 yards against a 231.5 line, a 24-yard edge to the over. Matchup works against the over: Miami allows just 230 passing yards a game, 10th-fewest in the league. The catch: Chicago is favored by 15.5 (front-running teams throw less late). Bottom line: even with the objections, Cyrus still likes the over 231.5 on Caleb Williams at 56%, a solid Moderate call: a 24-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -217,7 +217,7 @@ window.CYRUS_DATA = {
       "projection": 248,
       "chance": 56,
       "note": "",
-      "why": "The case for the under on Joe Burrow: Cyrus has him at 248 yards against a 271.5 line, a 24-yard edge to the under. Matchup favors the under: Kansas City allows just 201 passing yards a game, 3rd-fewest in the league."
+      "why": "The case for the under on Joe Burrow: Cyrus has him at 248 yards against a 271.5 line, a 24-yard edge to the under. Matchup favors the under: Kansas City allows just 201 passing yards a game, 3rd-fewest in the league. Bottom line: even with the objections, Cyrus still likes the under 271.5 on Joe Burrow at 56%, a solid Moderate call: a 24-yard edge to the under is a real edge, and that is what the number is built on."
     },
     {
       "tier": "MODERATE",
@@ -229,7 +229,7 @@ window.CYRUS_DATA = {
       "projection": 228,
       "chance": 55,
       "note": "",
-      "why": "The case for the over on Joe Milton III: Cyrus has him at 228 yards against a 210.5 line, a 18-yard edge to the over. Matchup is neutral: Indianapolis allows 238 passing yards a game, 15th-most in the league, middle of the pack. The catch: only 5 starts on record, so the history is thin."
+      "why": "The case for the over on Joe Milton III: Cyrus has him at 228 yards against a 210.5 line, a 18-yard edge to the over. Matchup is neutral: Indianapolis allows 238 passing yards a game, 15th-most in the league, middle of the pack. The catch: only 5 starts on record, so the history is thin. Bottom line: even with the objections, Cyrus still likes the over 210.5 on Joe Milton III at 55%, a solid Moderate call: a 18-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "SLIGHT",
@@ -241,7 +241,7 @@ window.CYRUS_DATA = {
       "projection": 195,
       "chance": 54,
       "note": "",
-      "why": "The case for the over on Mason Rudolph: Pittsburgh is a 6.5-point underdog (trailing teams throw more). Matchup is neutral: Jacksonville allows 233 passing yards a game, 12th-fewest in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean."
+      "why": "The case for the over on Mason Rudolph: Pittsburgh is a 6.5-point underdog (trailing teams throw more). Matchup is neutral: Jacksonville allows 233 passing yards a game, 12th-fewest in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 182.5 on Mason Rudolph at 54%, a lean worth noting: a 12-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "SLIGHT",
@@ -253,7 +253,7 @@ window.CYRUS_DATA = {
       "projection": 218,
       "chance": 54,
       "note": "",
-      "why": "Cyrus leans over 204.5 on Baker Mayfield at 54%. Matchup favors the over: Baltimore gives up 242 passing yards a game, 12th-most in the league. The catch: the projection (218) sits only 14 yards from the line (204.5), too close to lean on hard. Most of the visible factors point the other way, which is why this is only a lean."
+      "why": "Cyrus leans over 204.5 on Baker Mayfield at 54%. Matchup favors the over: Baltimore gives up 242 passing yards a game, 12th-most in the league. The catch: the projection (218) sits only 14 yards from the line (204.5), too close to lean on hard. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 204.5 on Baker Mayfield at 54%, a lean worth noting: a 14-yard edge to the over is a real edge, and that is what the number is built on."
     },
     {
       "tier": "SLIGHT",
@@ -265,7 +265,7 @@ window.CYRUS_DATA = {
       "projection": 243,
       "chance": 54,
       "note": "",
-      "why": "Cyrus leans under 257.5 on Jordan Love at 54%. Matchup is neutral: Buffalo allows 237 passing yards a game, 16th-most in the league, middle of the pack. The catch: a 49.5 total says the market expects a high-scoring game. Most of the visible factors point the other way, which is why this is only a lean."
+      "why": "Cyrus leans under 257.5 on Jordan Love at 54%. Matchup is neutral: Buffalo allows 237 passing yards a game, 16th-most in the league, middle of the pack. The catch: a 49.5 total says the market expects a high-scoring game. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the under 257.5 on Jordan Love at 54%, a lean worth noting: a 14-yard edge to the under is a real edge, and that is what the number is built on."
     },
     {
       "tier": "SLIGHT",
@@ -277,7 +277,7 @@ window.CYRUS_DATA = {
       "projection": 185,
       "chance": 54,
       "note": "",
-      "why": "The case for the over on Andy Dalton: Atlanta is a 3.5-point underdog (trailing teams throw more). Matchup works against the over: Cleveland allows just 225 passing yards a game, 8th-fewest in the league. The catch: a 35.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean."
+      "why": "The case for the over on Andy Dalton: Atlanta is a 3-point underdog (trailing teams throw more). Matchup works against the over: Cleveland allows just 225 passing yards a game, 8th-fewest in the league. The catch: a 35.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 175.5 on Andy Dalton at 54%, a lean worth noting: the projection and the matchup both point to the over, and that is what the number is built on."
     },
     {
       "tier": "SLIGHT",
@@ -289,7 +289,7 @@ window.CYRUS_DATA = {
       "projection": 210,
       "chance": 53,
       "note": "",
-      "why": "The case for the over on Geno Smith: the Jets are a 3-point underdog (trailing teams throw more). Matchup is neutral: Denver allows 235 passing yards a game, 15th-fewest in the league, middle of the pack. The catch: in his last 3 meetings with Denver he averaged 143 yards and never went over 199.5. Most of the visible factors point the other way, which is why this is only a lean."
+      "why": "The case for the over on Geno Smith: the Jets are a 3-point underdog (trailing teams throw more). Matchup is neutral: Denver allows 235 passing yards a game, 15th-fewest in the league, middle of the pack. The catch: in his last 3 meetings with Denver he averaged 143 yards and never went over 199.5. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 199.5 on Geno Smith at 53%, a lean worth noting: a 10-yard edge to the over is a real edge, and that is what the number is built on."
     }
   ],
   "passed": [
@@ -408,7 +408,7 @@ window.CYRUS_DATA = {
       "chance": 61,
       "verdict": "Strong projection",
       "summary": "Cyrus leans over 201.5 for Matthew Stafford (61% chance). Strong projection.",
-      "take": "The case for the over on Matthew Stafford: Cyrus has him at 238 yards against a 201.5 line, a 36-yard edge to the over, and in his last 6 meetings with San Francisco he averaged 252 yards and went over 201.5 4 times. Matchup is neutral: San Francisco allows 237 passing yards a game, 16th-fewest in the league, middle of the pack. The catch: it is a division game, where passing yards run lower on average.",
+      "take": "The case for the over on Matthew Stafford: Cyrus has him at 238 yards against a 201.5 line, a 36-yard edge to the over, and in his last 6 meetings with San Francisco he averaged 252 yards and went over 201.5 4 times. Matchup is neutral: San Francisco allows 237 passing yards a game, 16th-fewest in the league, middle of the pack. The catch: it is a division game, where passing yards run lower on average. Bottom line: even with the objections, Cyrus still likes the over 201.5 on Matthew Stafford at 61%, a Strong call: a 36-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 238 yards against a 201.5 line, a 36-yard edge to the over.",
         "In his last 6 meetings with San Francisco he averaged 252 yards and went over 201.5 4 times.",
@@ -443,11 +443,11 @@ window.CYRUS_DATA = {
       "chance": 59,
       "verdict": "Strong projection",
       "summary": "Cyrus leans over 283.5 for Jared Goff (59% chance). Strong projection.",
-      "take": "The case for the over on Jared Goff: Cyrus has him at 324 yards against a 283.5 line, a 40-yard edge to the over, and a 54.5 total says the market expects a high-scoring game. Matchup favors the over: Tennessee gives up 280 passing yards a game, the most in the league. The catch: Detroit is favored by 9.5 (front-running teams throw less late).",
+      "take": "The case for the over on Jared Goff: Cyrus has him at 324 yards against a 283.5 line, a 40-yard edge to the over, and a 53.5 total says the market expects a high-scoring game. Matchup favors the over: Tennessee gives up 280 passing yards a game, the most in the league. The catch: Detroit is favored by 9.5 (front-running teams throw less late). Bottom line: even with the objections, Cyrus still likes the over 283.5 on Jared Goff at 59%, a Strong call: a 40-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 324 yards against a 283.5 line, a 40-yard edge to the over.",
         "Tennessee gives up 280 passing yards a game, the most in the league.",
-        "A 54.5 total says the market expects a high-scoring game.",
+        "A 53.5 total says the market expects a high-scoring game.",
         "It is indoors, where passing numbers run a touch higher."
       ],
       "cons": [
@@ -474,7 +474,7 @@ window.CYRUS_DATA = {
       "chance": 52,
       "verdict": "Strong projection",
       "summary": "Cyrus leans under 204.5 for Justin Herbert (52% chance). Strong projection.",
-      "take": "The case for the under on Justin Herbert: in his last 6 meetings with Las Vegas he averaged 207 yards and went over 204.5 2 times, and it is a division game, where passing yards run lower on average. Matchup works against the under: Las Vegas gives up 248 passing yards a game, 7th-most in the league. The catch: the projection (198) sits only 6 yards from the line (204.5), too close to lean on hard.",
+      "take": "The case for the under on Justin Herbert: in his last 6 meetings with Las Vegas he averaged 207 yards and went over 204.5 2 times, and it is a division game, where passing yards run lower on average. Matchup works against the under: Las Vegas gives up 248 passing yards a game, 7th-most in the league. The catch: the projection (198) sits only 6 yards from the line (204.5), too close to lean on hard. Bottom line: even with the objections, Cyrus still likes the under 204.5 on Justin Herbert at 52%, a Strong call: the projection and the matchup both point to the under, and that is what the number is built on.",
       "pros": [
         "In his last 6 meetings with Las Vegas he averaged 207 yards and went over 204.5 2 times.",
         "It is a division game, where passing yards run lower on average."
@@ -482,8 +482,7 @@ window.CYRUS_DATA = {
       "cons": [
         "Las Vegas gives up 248 passing yards a game, 7th-most in the league.",
         "The projection (198) sits only 6 yards from the line (204.5), too close to lean on hard.",
-        "It is indoors, where passing numbers run a touch higher.",
-        "The Chargers are a 3-point underdog (trailing teams throw more)."
+        "It is indoors, where passing numbers run a touch higher."
       ],
       "history": [
         "2023 Wk 4: 167 yds",
@@ -510,15 +509,15 @@ window.CYRUS_DATA = {
       "chance": 67,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans under 211.5 for J.J. McCarthy (67% chance). Moderate projection.",
-      "take": "The case for the under on J.J. McCarthy: Cyrus has him at 161 yards against a 211.5 line, a 50-yard edge to the under, and a 40.5 total says the market expects a low-scoring game. Matchup favors the under: Seattle allows just 175 passing yards a game, the fewest in the league. The catch: the Giants are a 7-point underdog (trailing teams throw more). Only 16 starts on record, so Cyrus caps this at Moderate until the history is deeper.",
+      "take": "The case for the under on J.J. McCarthy: Cyrus has him at 161 yards against a 211.5 line, a 50-yard edge to the under, and a 40.5 total says the market expects a low-scoring game. Matchup favors the under: Seattle allows just 175 passing yards a game, the fewest in the league. The catch: the Giants are a 7.5-point underdog (trailing teams throw more). Bottom line: even with the objections, Cyrus still likes the under 211.5 on J.J. McCarthy at 67%, a solid Moderate call: a 50-yard edge to the under is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 161 yards against a 211.5 line, a 50-yard edge to the under.",
         "Seattle allows just 175 passing yards a game, the fewest in the league.",
         "A 40.5 total says the market expects a low-scoring game."
       ],
       "cons": [
-        "The Giants are a 7-point underdog (trailing teams throw more).",
-        "Only 16 starts on record, so Cyrus caps this at Moderate until the history is deeper."
+        "The Giants are a 7.5-point underdog (trailing teams throw more).",
+        "Only 16 starts on record, so the history is thin."
       ],
       "history": [],
       "lineup": ""
@@ -538,15 +537,15 @@ window.CYRUS_DATA = {
       "chance": 61,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans under 176.5 for Tommy DeVito (61% chance). Moderate projection.",
-      "take": "The case for the under on Tommy DeVito: Cyrus has him at 150 yards against a 176.5 line, a 26-yard edge to the under, and a 39.5 total says the market expects a low-scoring game. Matchup favors the under: Minnesota allows just 201 passing yards a game, 2nd-fewest in the league. The catch: only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper. Only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper.",
+      "take": "The case for the under on Tommy DeVito: Cyrus has him at 150 yards against a 176.5 line, a 26-yard edge to the under, and a 39.5 total says the market expects a low-scoring game. Matchup favors the under: Minnesota allows just 201 passing yards a game, 2nd-fewest in the league. The catch: New England is a 4.5-point underdog (trailing teams throw more). Bottom line: even with the objections, Cyrus still likes the under 176.5 on Tommy DeVito at 61%, a solid Moderate call: a 26-yard edge to the under is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 150 yards against a 176.5 line, a 26-yard edge to the under.",
         "Minnesota allows just 201 passing yards a game, 2nd-fewest in the league.",
         "A 39.5 total says the market expects a low-scoring game."
       ],
       "cons": [
-        "Only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper.",
-        "New England is a 4.5-point underdog (trailing teams throw more)."
+        "New England is a 4.5-point underdog (trailing teams throw more).",
+        "Only 9 starts on record, so the history is thin."
       ],
       "history": [],
       "lineup": ""
@@ -566,15 +565,15 @@ window.CYRUS_DATA = {
       "chance": 58,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans over 187.5 for Shedeur Sanders (58% chance). Moderate projection.",
-      "take": "The case for the over on Shedeur Sanders: Cyrus has him at 213 yards against a 187.5 line, a 26-yard edge to the over. Matchup favors the over: Atlanta gives up 247 passing yards a game, 9th-most in the league. The catch: a 35.5 total says the market expects a low-scoring game. Only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper.",
+      "take": "The case for the over on Shedeur Sanders: Cyrus has him at 213 yards against a 187.5 line, a 26-yard edge to the over. Matchup favors the over: Atlanta gives up 247 passing yards a game, 9th-most in the league. The catch: a 35.5 total says the market expects a low-scoring game. Bottom line: even with the objections, Cyrus still likes the over 187.5 on Shedeur Sanders at 58%, a solid Moderate call: a 26-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 213 yards against a 187.5 line, a 26-yard edge to the over.",
         "Atlanta gives up 247 passing yards a game, 9th-most in the league."
       ],
       "cons": [
         "A 35.5 total says the market expects a low-scoring game.",
-        "Only 9 starts on record, so Cyrus caps this at Moderate until the history is deeper.",
-        "Cleveland is favored by 3.5 (front-running teams throw less late)."
+        "Only 9 starts on record, so the history is thin.",
+        "Cleveland is favored by 3 (front-running teams throw less late)."
       ],
       "history": [],
       "lineup": ""
@@ -594,7 +593,7 @@ window.CYRUS_DATA = {
       "chance": 58,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans over 228.5 for Trevor Lawrence (58% chance). Moderate projection.",
-      "take": "The case for the over on Trevor Lawrence: Cyrus has him at 259 yards against a 228.5 line, a 30-yard edge to the over. Matchup is neutral: Pittsburgh allows 241 passing yards a game, 13th-most in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game.",
+      "take": "The case for the over on Trevor Lawrence: Cyrus has him at 259 yards against a 228.5 line, a 30-yard edge to the over. Matchup is neutral: Pittsburgh allows 241 passing yards a game, 13th-most in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game. Bottom line: even with the objections, Cyrus still likes the over 228.5 on Trevor Lawrence at 58%, a solid Moderate call: a 30-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 259 yards against a 228.5 line, a 30-yard edge to the over."
       ],
@@ -624,7 +623,7 @@ window.CYRUS_DATA = {
       "chance": 56,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans over 231.5 for Caleb Williams (56% chance). Moderate projection.",
-      "take": "The case for the over on Caleb Williams: Cyrus has him at 255 yards against a 231.5 line, a 24-yard edge to the over. Matchup works against the over: Miami allows just 230 passing yards a game, 10th-fewest in the league. The catch: Chicago is favored by 15.5 (front-running teams throw less late).",
+      "take": "The case for the over on Caleb Williams: Cyrus has him at 255 yards against a 231.5 line, a 24-yard edge to the over. Matchup works against the over: Miami allows just 230 passing yards a game, 10th-fewest in the league. The catch: Chicago is favored by 15.5 (front-running teams throw less late). Bottom line: even with the objections, Cyrus still likes the over 231.5 on Caleb Williams at 56%, a solid Moderate call: a 24-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 255 yards against a 231.5 line, a 24-yard edge to the over."
       ],
@@ -651,7 +650,7 @@ window.CYRUS_DATA = {
       "chance": 56,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans under 271.5 for Joe Burrow (56% chance). Moderate projection.",
-      "take": "The case for the under on Joe Burrow: Cyrus has him at 248 yards against a 271.5 line, a 24-yard edge to the under. Matchup favors the under: Kansas City allows just 201 passing yards a game, 3rd-fewest in the league.",
+      "take": "The case for the under on Joe Burrow: Cyrus has him at 248 yards against a 271.5 line, a 24-yard edge to the under. Matchup favors the under: Kansas City allows just 201 passing yards a game, 3rd-fewest in the league. Bottom line: even with the objections, Cyrus still likes the under 271.5 on Joe Burrow at 56%, a solid Moderate call: a 24-yard edge to the under is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 248 yards against a 271.5 line, a 24-yard edge to the under.",
         "Kansas City allows just 201 passing yards a game, 3rd-fewest in the league."
@@ -678,13 +677,14 @@ window.CYRUS_DATA = {
       "chance": 55,
       "verdict": "Moderate projection",
       "summary": "Cyrus leans over 210.5 for Joe Milton III (55% chance). Moderate projection.",
-      "take": "The case for the over on Joe Milton III: Cyrus has him at 228 yards against a 210.5 line, a 18-yard edge to the over. Matchup is neutral: Indianapolis allows 238 passing yards a game, 15th-most in the league, middle of the pack. The catch: only 5 starts on record, so the history is thin.",
+      "take": "The case for the over on Joe Milton III: Cyrus has him at 228 yards against a 210.5 line, a 18-yard edge to the over. Matchup is neutral: Indianapolis allows 238 passing yards a game, 15th-most in the league, middle of the pack. The catch: only 5 starts on record, so the history is thin. Bottom line: even with the objections, Cyrus still likes the over 210.5 on Joe Milton III at 55%, a solid Moderate call: a 18-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Cyrus has him at 228 yards against a 210.5 line, a 18-yard edge to the over."
       ],
       "cons": [
         "Indianapolis allows 238 passing yards a game, 15th-most in the league, middle of the pack.",
-        "Only 5 starts on record, so the history is thin."
+        "Only 5 starts on record, so the history is thin.",
+        "Philadelphia is favored by 3 (front-running teams throw less late)."
       ],
       "history": [],
       "lineup": ""
@@ -704,7 +704,7 @@ window.CYRUS_DATA = {
       "chance": 54,
       "verdict": "Slight lean",
       "summary": "Cyrus leans over 182.5 for Mason Rudolph (54% chance). Slight lean.",
-      "take": "The case for the over on Mason Rudolph: Pittsburgh is a 6.5-point underdog (trailing teams throw more). Matchup is neutral: Jacksonville allows 233 passing yards a game, 12th-fewest in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean.",
+      "take": "The case for the over on Mason Rudolph: Pittsburgh is a 6.5-point underdog (trailing teams throw more). Matchup is neutral: Jacksonville allows 233 passing yards a game, 12th-fewest in the league, middle of the pack. The catch: a 38.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 182.5 on Mason Rudolph at 54%, a lean worth noting: a 12-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Pittsburgh is a 6.5-point underdog (trailing teams throw more)."
       ],
@@ -735,7 +735,7 @@ window.CYRUS_DATA = {
       "chance": 54,
       "verdict": "Slight lean",
       "summary": "Cyrus leans over 204.5 for Baker Mayfield (54% chance). Slight lean.",
-      "take": "Cyrus leans over 204.5 on Baker Mayfield at 54%. Matchup favors the over: Baltimore gives up 242 passing yards a game, 12th-most in the league. The catch: the projection (218) sits only 14 yards from the line (204.5), too close to lean on hard. Most of the visible factors point the other way, which is why this is only a lean.",
+      "take": "Cyrus leans over 204.5 on Baker Mayfield at 54%. Matchup favors the over: Baltimore gives up 242 passing yards a game, 12th-most in the league. The catch: the projection (218) sits only 14 yards from the line (204.5), too close to lean on hard. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 204.5 on Baker Mayfield at 54%, a lean worth noting: a 14-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "Baltimore gives up 242 passing yards a game, 12th-most in the league."
       ],
@@ -763,7 +763,7 @@ window.CYRUS_DATA = {
       "chance": 54,
       "verdict": "Slight lean",
       "summary": "Cyrus leans under 257.5 for Jordan Love (54% chance). Slight lean.",
-      "take": "Cyrus leans under 257.5 on Jordan Love at 54%. Matchup is neutral: Buffalo allows 237 passing yards a game, 16th-most in the league, middle of the pack. The catch: a 49.5 total says the market expects a high-scoring game. Most of the visible factors point the other way, which is why this is only a lean.",
+      "take": "Cyrus leans under 257.5 on Jordan Love at 54%. Matchup is neutral: Buffalo allows 237 passing yards a game, 16th-most in the league, middle of the pack. The catch: a 49.5 total says the market expects a high-scoring game. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the under 257.5 on Jordan Love at 54%, a lean worth noting: a 14-yard edge to the under is a real edge, and that is what the number is built on.",
       "pros": [],
       "cons": [
         "A 49.5 total says the market expects a high-scoring game.",
@@ -788,9 +788,9 @@ window.CYRUS_DATA = {
       "chance": 54,
       "verdict": "Slight lean",
       "summary": "Cyrus leans over 175.5 for Andy Dalton (54% chance). Slight lean.",
-      "take": "The case for the over on Andy Dalton: Atlanta is a 3.5-point underdog (trailing teams throw more). Matchup works against the over: Cleveland allows just 225 passing yards a game, 8th-fewest in the league. The catch: a 35.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean.",
+      "take": "The case for the over on Andy Dalton: Atlanta is a 3-point underdog (trailing teams throw more). Matchup works against the over: Cleveland allows just 225 passing yards a game, 8th-fewest in the league. The catch: a 35.5 total says the market expects a low-scoring game. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 175.5 on Andy Dalton at 54%, a lean worth noting: the projection and the matchup both point to the over, and that is what the number is built on.",
       "pros": [
-        "Atlanta is a 3.5-point underdog (trailing teams throw more)."
+        "Atlanta is a 3-point underdog (trailing teams throw more)."
       ],
       "cons": [
         "Cleveland allows just 225 passing yards a game, 8th-fewest in the league.",
@@ -816,7 +816,7 @@ window.CYRUS_DATA = {
       "chance": 53,
       "verdict": "Slight lean",
       "summary": "Cyrus leans over 199.5 for Geno Smith (53% chance). Slight lean.",
-      "take": "The case for the over on Geno Smith: the Jets are a 3-point underdog (trailing teams throw more). Matchup is neutral: Denver allows 235 passing yards a game, 15th-fewest in the league, middle of the pack. The catch: in his last 3 meetings with Denver he averaged 143 yards and never went over 199.5. Most of the visible factors point the other way, which is why this is only a lean.",
+      "take": "The case for the over on Geno Smith: the Jets are a 3-point underdog (trailing teams throw more). Matchup is neutral: Denver allows 235 passing yards a game, 15th-fewest in the league, middle of the pack. The catch: in his last 3 meetings with Denver he averaged 143 yards and never went over 199.5. Most of the visible factors point the other way, which is why this is only a lean. Bottom line: even with the objections, Cyrus still likes the over 199.5 on Geno Smith at 53%, a lean worth noting: a 10-yard edge to the over is a real edge, and that is what the number is built on.",
       "pros": [
         "The Jets are a 3-point underdog (trailing teams throw more)."
       ],
@@ -847,13 +847,12 @@ window.CYRUS_DATA = {
       "chance": 59,
       "verdict": "No call",
       "summary": "Not a call this week. Cyrus leans under 232.5 for Jayden Daniels, but only at 59%, which is not enough of an edge to publish.",
-      "take": "Why Jayden Daniels is off the card: the schedule and the box score disagree about who starts, and Washington is a 3-point underdog (trailing teams throw more). Matchup works against the under: Houston gives up 254 passing yards a game, 4th-most in the league. There is a case for the under (Cyrus has him at 204 yards against a 232.5 line, a 28-yard edge to the under), but at 59% it is not enough of an edge to publish.",
+      "take": "Why Jayden Daniels is off the card: Washington is a 3-point underdog (trailing teams throw more). Matchup works against the under: Houston gives up 254 passing yards a game, 4th-most in the league. There is a case for the under (Cyrus has him at 204 yards against a 232.5 line, a 28-yard edge to the under), but at 59% it is not enough of an edge to publish.",
       "pros": [
         "Cyrus has him at 204 yards against a 232.5 line, a 28-yard edge to the under."
       ],
       "cons": [
         "Houston gives up 254 passing yards a game, 4th-most in the league.",
-        "The schedule and the box score disagree about who starts.",
         "Washington is a 3-point underdog (trailing teams throw more)."
       ],
       "history": [],
@@ -935,9 +934,10 @@ window.CYRUS_DATA = {
       "chance": 52,
       "verdict": "No call",
       "summary": "Not a call this week. Cyrus leans over 166.5 for Anthony Richardson, but only at 52%, which is not enough of an edge to publish.",
-      "take": "Why Anthony Richardson is off the card: the projection (173) sits only 6 yards from the line (166.5), too close to lean on hard, and only 11 starts on record, so the history is thin. Matchup favors the over: Philadelphia gives up 249 passing yards a game, 6th-most in the league. At 52% there is not enough of an edge either way to publish.",
+      "take": "Why Anthony Richardson is off the card: the projection (173) sits only 6 yards from the line (166.5), too close to lean on hard, and only 11 starts on record, so the history is thin. Matchup favors the over: Philadelphia gives up 249 passing yards a game, 6th-most in the league. There is a case for the over (Indianapolis is a 3-point underdog (trailing teams throw more)), but at 52% it is not enough of an edge to publish.",
       "pros": [
-        "Philadelphia gives up 249 passing yards a game, 6th-most in the league."
+        "Philadelphia gives up 249 passing yards a game, 6th-most in the league.",
+        "Indianapolis is a 3-point underdog (trailing teams throw more)."
       ],
       "cons": [
         "The projection (173) sits only 6 yards from the line (166.5), too close to lean on hard.",
@@ -991,11 +991,11 @@ window.CYRUS_DATA = {
       "chance": 52,
       "verdict": "No call",
       "summary": "Not a call this week. Cyrus leans under 236.5 for Cam Ward, but only at 52%, which is not enough of an edge to publish.",
-      "take": "Why Cam Ward is off the card: a 54.5 total says the market expects a high-scoring game, and Tennessee is a 9.5-point underdog (trailing teams throw more). Matchup works against the under: Detroit gives up 265 passing yards a game, 2nd-most in the league. At 52% there is not enough of an edge either way to publish.",
+      "take": "Why Cam Ward is off the card: a 53.5 total says the market expects a high-scoring game, and Tennessee is a 9.5-point underdog (trailing teams throw more). Matchup works against the under: Detroit gives up 265 passing yards a game, 2nd-most in the league. At 52% there is not enough of an edge either way to publish.",
       "pros": [],
       "cons": [
         "Detroit gives up 265 passing yards a game, 2nd-most in the league.",
-        "A 54.5 total says the market expects a high-scoring game.",
+        "A 53.5 total says the market expects a high-scoring game.",
         "Tennessee is a 9.5-point underdog (trailing teams throw more).",
         "The projection (228) sits only 8 yards from the line (236.5), too close to lean on hard.",
         "It is indoors, where passing numbers run a touch higher."
@@ -1082,8 +1082,7 @@ window.CYRUS_DATA = {
         "The Chargers allow 232 passing yards a game, 11th-fewest in the league, middle of the pack.",
         "The projection (204) sits only 4 yards from the line (199.5), too close to lean on hard.",
         "It is a division game, where passing yards run lower on average.",
-        "Only 3 starts on record, so the history is thin.",
-        "Las Vegas is favored by 3 (front-running teams throw less late)."
+        "Only 3 starts on record, so the history is thin."
       ],
       "history": [],
       "lineup": ""
@@ -1130,10 +1129,10 @@ window.CYRUS_DATA = {
       "chance": 51,
       "verdict": "No call",
       "summary": "Not a call this week. Cyrus leans under 217.5 for Sam Darnold, but only at 51%, which is not enough of an edge to publish.",
-      "take": "Why Sam Darnold is off the card: the projection (214) sits only 4 yards from the line (217.5), too close to lean on hard. Matchup favors the under: the Giants allow just 214 passing yards a game, 7th-fewest in the league. There is a case for the under (Seattle is favored by 7 (front-running teams throw less late)), but at 51% it is not enough of an edge to publish.",
+      "take": "Why Sam Darnold is off the card: the projection (214) sits only 4 yards from the line (217.5), too close to lean on hard. Matchup favors the under: the Giants allow just 214 passing yards a game, 7th-fewest in the league. There is a case for the under (Seattle is favored by 7.5 (front-running teams throw less late)), but at 51% it is not enough of an edge to publish.",
       "pros": [
         "The Giants allow just 214 passing yards a game, 7th-fewest in the league.",
-        "Seattle is favored by 7 (front-running teams throw less late).",
+        "Seattle is favored by 7.5 (front-running teams throw less late).",
         "A 40.5 total says the market expects a low-scoring game."
       ],
       "cons": [
@@ -1268,7 +1267,7 @@ window.CYRUS_DATA = {
       "chance": 81,
       "verdict": "Strong projection",
       "summary": "Cyrus gives Jahmyr Gibbs a 81% chance to score. Strong projection.",
-      "take": "The case for Jahmyr Gibbs: he is finding the end zone 1.58 times a game this season (19 TDs in 12 games), and the market expects Detroit to score about 32 points (their season average is 27). Matchup favors him: Tennessee gives up 3.2 rushing-and-receiving TDs a game to backs, 4th-most in the league; against the run they allow 123 rushing yards a game (12th-most in the league). Cyrus sees little working against him this week.",
+      "take": "The case for Jahmyr Gibbs: he is finding the end zone 1.58 times a game this season (19 TDs in 12 games), and the market expects Detroit to score about 32 points (their season average is 27). Matchup favors him: Tennessee gives up 3.2 rushing-and-receiving TDs a game to backs, 4th-most in the league; against the run they allow 123 rushing yards a game (12th-most in the league). Cyrus sees little working against him this week. Bottom line: even with that, Cyrus still sees Jahmyr Gibbs as a Strong call at 81%: the scoring rate carries it (19 TDs in 12 games) and the goal-line work is his.",
       "pros": [
         "He is finding the end zone 1.58 times a game this season (19 TDs in 12 games).",
         "The market expects Detroit to score about 32 points (their season average is 27).",
@@ -1297,7 +1296,7 @@ window.CYRUS_DATA = {
       "chance": 67,
       "verdict": "Moderate projection",
       "summary": "Cyrus gives Christian McCaffrey a 67% chance to score. Moderate projection.",
-      "take": "The case for Christian McCaffrey: he is finding the end zone 1.33 times a game this season (16 TDs in 12 games), and his longer track record is solid (0.94 TDs a game going back to last season). Matchup works against him: the Rams allow just 1.4 rushing-and-receiving TDs a game, 2nd-fewest in the league; against the run they allow 92 rushing yards a game (5th-fewest in the league).",
+      "take": "The case for Christian McCaffrey: he is finding the end zone 1.33 times a game this season (16 TDs in 12 games), and his longer track record is solid (0.94 TDs a game going back to last season). Matchup works against him: the Rams allow just 1.4 rushing-and-receiving TDs a game, 2nd-fewest in the league; against the run they allow 92 rushing yards a game (5th-fewest in the league). Bottom line: even with that, Cyrus still sees Christian McCaffrey as a solid Moderate call at 67%: the scoring rate carries it (16 TDs in 12 games) and the goal-line work is his.",
       "pros": [
         "He is finding the end zone 1.33 times a game this season (16 TDs in 12 games).",
         "His longer track record is solid (0.94 TDs a game going back to last season).",
@@ -1330,7 +1329,7 @@ window.CYRUS_DATA = {
       "chance": 63,
       "verdict": "Moderate projection",
       "summary": "Cyrus gives Derrick Henry a 63% chance to score. Moderate projection.",
-      "take": "The case for Derrick Henry: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and his longer track record is solid (0.89 TDs a game going back to last season). Matchup works against him: Tampa Bay allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; against the run they allow 90 rushing yards a game (4th-fewest in the league).",
+      "take": "The case for Derrick Henry: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and his longer track record is solid (0.89 TDs a game going back to last season). Matchup works against him: Tampa Bay allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; against the run they allow 90 rushing yards a game (4th-fewest in the league). Bottom line: even with that, Cyrus still sees Derrick Henry as a solid Moderate call at 63%: the scoring rate carries it (12 TDs in 12 games) and the goal-line work is his.",
       "pros": [
         "He is finding the end zone 1.00 times a game this season (12 TDs in 12 games).",
         "His longer track record is solid (0.89 TDs a game going back to last season).",
@@ -1360,7 +1359,7 @@ window.CYRUS_DATA = {
       "chance": 63,
       "verdict": "Moderate projection",
       "summary": "Cyrus gives Kenneth Walker III a 63% chance to score. Moderate projection.",
-      "take": "The case for Kenneth Walker III: he is finding the end zone 1.33 times a game this season (12 TDs in 9 games), and the market expects Kansas City to score about 24 points (their season average is 24). Matchup works against him: Cincinnati allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; they give up yards on the ground (127 rushing yards a game (9th-most in the league)) but tighten up in the red zone. The catch: his longer track record is thinner (0.34 TDs a game going back to last season).",
+      "take": "The case for Kenneth Walker III: he is finding the end zone 1.33 times a game this season (12 TDs in 9 games), and the market expects Kansas City to score about 24 points (their season average is 24). Matchup works against him: Cincinnati allows just 2.0 rushing-and-receiving TDs a game, 7th-fewest in the league; they give up yards on the ground (127 rushing yards a game (9th-most in the league)) but tighten up in the red zone. The catch: his longer track record is thinner (0.34 TDs a game going back to last season). Bottom line: even with that, Cyrus still sees Kenneth Walker III as a solid Moderate call at 63%: the scoring rate carries it (12 TDs in 9 games) and the goal-line work is his.",
       "pros": [
         "He is finding the end zone 1.33 times a game this season (12 TDs in 9 games).",
         "The market expects Kansas City to score about 24 points (their season average is 24)."
@@ -1390,7 +1389,7 @@ window.CYRUS_DATA = {
       "chance": 61,
       "verdict": "Moderate projection",
       "summary": "Cyrus gives D'Andre Swift a 61% chance to score. Moderate projection.",
-      "take": "The case for D'Andre Swift: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and the market expects Chicago to score about 28 points (their season average is 26). Matchup is neutral: Miami allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 114 rushing yards a game (16th-fewest in the league). Cyrus sees little working against him this week.",
+      "take": "The case for D'Andre Swift: he is finding the end zone 1.00 times a game this season (12 TDs in 12 games), and the market expects Chicago to score about 28 points (their season average is 26). Matchup is neutral: Miami allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 114 rushing yards a game (16th-fewest in the league). Cyrus sees little working against him this week. Bottom line: even with that, Cyrus still sees D'Andre Swift as a solid Moderate call at 61%: the scoring rate carries it (12 TDs in 12 games) and the goal-line work is his.",
       "pros": [
         "He is finding the end zone 1.00 times a game this season (12 TDs in 12 games).",
         "The market expects Chicago to score about 28 points (their season average is 26).",
@@ -1420,7 +1419,7 @@ window.CYRUS_DATA = {
       "chance": 61,
       "verdict": "Moderate projection",
       "summary": "Cyrus gives Chuba Hubbard a 61% chance to score. Moderate projection.",
-      "take": "The case for Chuba Hubbard: he is finding the end zone 1.17 times a game this season (14 TDs in 12 games), and the market expects Carolina to score about 26 points (their season average is 25). Matchup is neutral: New Orleans allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 128 rushing yards a game (8th-most in the league). The catch: he has scored in 2 of his last 6 meetings with New Orleans.",
+      "take": "The case for Chuba Hubbard: he is finding the end zone 1.17 times a game this season (14 TDs in 12 games), and the market expects Carolina to score about 26 points (their season average is 25). Matchup is neutral: New Orleans allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 128 rushing yards a game (8th-most in the league). The catch: he has scored in 2 of his last 6 meetings with New Orleans. Bottom line: even with that, Cyrus still sees Chuba Hubbard as a solid Moderate call at 61%: the scoring rate carries it (14 TDs in 12 games) and the goal-line work is his.",
       "pros": [
         "He is finding the end zone 1.17 times a game this season (14 TDs in 12 games).",
         "The market expects Carolina to score about 26 points (their season average is 25)."
@@ -1705,13 +1704,12 @@ window.CYRUS_DATA = {
       "chance": 45,
       "verdict": "No call",
       "summary": "Cyrus gives Bhayshul Tuten a 45% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Bhayshul Tuten is off the card: he missed his team's last game, so his workload this week is less certain, and his longer track record is thinner (0.49 TDs a game going back to last season). Matchup works against him: Pittsburgh allows just 1.5 rushing-and-receiving TDs a game, 3rd-fewest in the league; against the run they allow 81 rushing yards a game (the fewest in the league). In his favor, he is finding the end zone 0.80 times a game this season (8 TDs in 10 games), but Cyrus still has him below even money at 45%.",
+      "take": "Why Bhayshul Tuten is off the card: his longer track record is thinner (0.49 TDs a game going back to last season). Matchup works against him: Pittsburgh allows just 1.5 rushing-and-receiving TDs a game, 3rd-fewest in the league; against the run they allow 81 rushing yards a game (the fewest in the league). In his favor, he is finding the end zone 0.80 times a game this season (8 TDs in 10 games), but Cyrus still has him below even money at 45%.",
       "pros": [
         "He is finding the end zone 0.80 times a game this season (8 TDs in 10 games)."
       ],
       "cons": [
         "Pittsburgh allows just 1.5 rushing-and-receiving TDs a game, 3rd-fewest in the league; against the run they allow 81 rushing yards a game (the fewest in the league).",
-        "He missed his team's last game, so his workload this week is less certain.",
         "His longer track record is thinner (0.49 TDs a game going back to last season)."
       ],
       "history": [],
@@ -1734,7 +1732,8 @@ window.CYRUS_DATA = {
       "summary": "Cyrus gives Zach Charbonnet a 44% chance to score, which is below even money. Not a call this week.",
       "take": "Why Zach Charbonnet is off the card: he has scored in 0 of his last 2 meetings with the Giants, and he has 2 TDs in 5 games this season (0.40 a game). Matchup is neutral: the Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league). In his favor, his longer track record is solid (0.72 TDs a game going back to last season), but Cyrus still has him below even money at 44%.",
       "pros": [
-        "His longer track record is solid (0.72 TDs a game going back to last season)."
+        "His longer track record is solid (0.72 TDs a game going back to last season).",
+        "The market expects Seattle to score about 24 points (their season average is 23)."
       ],
       "cons": [
         "He has scored in 0 of his last 2 meetings with the Giants.",
@@ -1963,8 +1962,10 @@ window.CYRUS_DATA = {
       "chance": 34,
       "verdict": "No call",
       "summary": "Cyrus gives Emanuel Wilson a 34% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Emanuel Wilson is off the card: his longer track record is thinner (0.24 TDs a game going back to last season), and he has 4 TDs in 8 games this season (0.50 a game). Matchup is neutral: the Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league). Cyrus has him below even money at 34%.",
-      "pros": [],
+      "take": "Why Emanuel Wilson is off the card: his longer track record is thinner (0.24 TDs a game going back to last season), and he has 4 TDs in 8 games this season (0.50 a game). Matchup is neutral: the Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league). In his favor, the market expects Seattle to score about 24 points (their season average is 23), but Cyrus still has him below even money at 34%.",
+      "pros": [
+        "The market expects Seattle to score about 24 points (their season average is 23)."
+      ],
       "cons": [
         "His longer track record is thinner (0.24 TDs a game going back to last season).",
         "The Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league).",
@@ -2019,14 +2020,13 @@ window.CYRUS_DATA = {
       "chance": 34,
       "verdict": "No call",
       "summary": "Cyrus gives Cam Skattebo a 34% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Cam Skattebo is off the card: the market only has the Giants at about 17 points (fewer team points, fewer scoring chances), and he missed his team's last game, so his workload this week is less certain. Matchup works against him: Seattle allows just 1.7 rushing-and-receiving TDs a game, 5th-fewest in the league; against the run they allow 87 rushing yards a game (3rd-fewest in the league). In his favor, his longer track record is solid (0.79 TDs a game going back to last season), but Cyrus still has him below even money at 34%.",
+      "take": "Why Cam Skattebo is off the card: the market only has the Giants at about 16 points (fewer team points, fewer scoring chances), and he has 4 TDs in 9 games this season (0.44 a game). Matchup works against him: Seattle allows just 1.7 rushing-and-receiving TDs a game, 5th-fewest in the league; against the run they allow 87 rushing yards a game (3rd-fewest in the league). In his favor, his longer track record is solid (0.79 TDs a game going back to last season), but Cyrus still has him below even money at 34%.",
       "pros": [
         "His longer track record is solid (0.79 TDs a game going back to last season)."
       ],
       "cons": [
         "Seattle allows just 1.7 rushing-and-receiving TDs a game, 5th-fewest in the league; against the run they allow 87 rushing yards a game (3rd-fewest in the league).",
-        "The market only has the Giants at about 17 points (fewer team points, fewer scoring chances).",
-        "He missed his team's last game, so his workload this week is less certain.",
+        "The market only has the Giants at about 16 points (fewer team points, fewer scoring chances).",
         "He has 4 TDs in 9 games this season (0.44 a game)."
       ],
       "history": [],
@@ -2075,12 +2075,11 @@ window.CYRUS_DATA = {
       "chance": 33,
       "verdict": "No call",
       "summary": "Cyrus gives Dameon Pierce a 33% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Dameon Pierce is off the card: he missed his team's last game, so his workload this week is less certain, and his longer track record is thinner (0.22 TDs a game going back to last season). Matchup is neutral: Indianapolis allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 134 rushing yards a game (3rd-most in the league). In his favor, he is finding the end zone 0.67 times a game this season (2 TDs in 3 games), but Cyrus still has him below even money at 33%.",
+      "take": "Why Dameon Pierce is off the card: his longer track record is thinner (0.22 TDs a game going back to last season), and he has scored in 0 of his last 4 meetings with Indianapolis. Matchup is neutral: Indianapolis allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 134 rushing yards a game (3rd-most in the league). In his favor, he is finding the end zone 0.67 times a game this season (2 TDs in 3 games), but Cyrus still has him below even money at 33%.",
       "pros": [
         "He is finding the end zone 0.67 times a game this season (2 TDs in 3 games)."
       ],
       "cons": [
-        "He missed his team's last game, so his workload this week is less certain.",
         "His longer track record is thinner (0.22 TDs a game going back to last season).",
         "Indianapolis allows 2.8 TDs a game, 14th-most in the league, middle of the pack; against the run they allow 134 rushing yards a game (3rd-most in the league).",
         "He has scored in 0 of his last 4 meetings with Indianapolis."
@@ -2108,14 +2107,14 @@ window.CYRUS_DATA = {
       "chance": 33,
       "verdict": "No call",
       "summary": "Cyrus gives Quinshon Judkins a 33% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Quinshon Judkins is off the card: he has 4 TDs in 11 games this season (0.36 a game), and the market only has Cleveland at about 20 points (fewer team points, fewer scoring chances). Matchup favors him: Atlanta gives up 2.8 rushing-and-receiving TDs a game to backs, 9th-most in the league; against the run they allow 116 rushing yards a game (16th-most in the league). In his favor, his longer track record is solid (0.51 TDs a game going back to last season), but Cyrus still has him below even money at 33%.",
+      "take": "Why Quinshon Judkins is off the card: he has 4 TDs in 11 games this season (0.36 a game), and the market only has Cleveland at about 19 points (fewer team points, fewer scoring chances). Matchup favors him: Atlanta gives up 2.8 rushing-and-receiving TDs a game to backs, 9th-most in the league; against the run they allow 116 rushing yards a game (16th-most in the league). In his favor, his longer track record is solid (0.51 TDs a game going back to last season), but Cyrus still has him below even money at 33%.",
       "pros": [
         "Atlanta gives up 2.8 rushing-and-receiving TDs a game to backs, 9th-most in the league; against the run they allow 116 rushing yards a game (16th-most in the league).",
         "His longer track record is solid (0.51 TDs a game going back to last season)."
       ],
       "cons": [
         "He has 4 TDs in 11 games this season (0.36 a game).",
-        "The market only has Cleveland at about 20 points (fewer team points, fewer scoring chances)."
+        "The market only has Cleveland at about 19 points (fewer team points, fewer scoring chances)."
       ],
       "history": [],
       "lineup": ""
@@ -2135,12 +2134,11 @@ window.CYRUS_DATA = {
       "chance": 29,
       "verdict": "No call",
       "summary": "Cyrus gives J.K. Dobbins a 29% chance to score, which is below even money. Not a call this week.",
-      "take": "Why J.K. Dobbins is off the card: he missed his team's last game, so his workload this week is less certain, and he has 3 TDs in 10 games this season (0.30 a game). Matchup favors him: the Jets give up 2.8 rushing-and-receiving TDs a game to backs, 9th-most in the league; against the run they allow 132 rushing yards a game (5th-most in the league). Cyrus has him below even money at 29%.",
+      "take": "Why J.K. Dobbins is off the card: he has 3 TDs in 10 games this season (0.30 a game), and his longer track record is thinner (0.44 TDs a game going back to last season). Matchup favors him: the Jets give up 2.8 rushing-and-receiving TDs a game to backs, 9th-most in the league; against the run they allow 132 rushing yards a game (5th-most in the league). Cyrus has him below even money at 29%.",
       "pros": [
         "The Jets give up 2.8 rushing-and-receiving TDs a game to backs, 9th-most in the league; against the run they allow 132 rushing yards a game (5th-most in the league)."
       ],
       "cons": [
-        "He missed his team's last game, so his workload this week is less certain.",
         "He has 3 TDs in 10 games this season (0.30 a game).",
         "His longer track record is thinner (0.44 TDs a game going back to last season)."
       ],
@@ -2165,13 +2163,13 @@ window.CYRUS_DATA = {
       "chance": 29,
       "verdict": "No call",
       "summary": "Cyrus gives Jadarian Price a 29% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Jadarian Price is off the card: he has 1 TD in 7 games this season (0.14 a game), and he missed his team's last game, so his workload this week is less certain. Matchup is neutral: the Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league). In his favor, his longer track record is solid (0.58 TDs a game going back to last season), but Cyrus still has him below even money at 29%.",
+      "take": "Why Jadarian Price is off the card: he has 1 TD in 7 games this season (0.14 a game). Matchup is neutral: the Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league). In his favor, the market expects Seattle to score about 24 points (their season average is 23), but Cyrus still has him below even money at 29%.",
       "pros": [
+        "The market expects Seattle to score about 24 points (their season average is 23).",
         "His longer track record is solid (0.58 TDs a game going back to last season)."
       ],
       "cons": [
         "He has 1 TD in 7 games this season (0.14 a game).",
-        "He missed his team's last game, so his workload this week is less certain.",
         "The Giants allow 2.7 TDs a game, 16th-most in the league, middle of the pack; against the run they allow 125 rushing yards a game (11th-most in the league)."
       ],
       "history": [],
@@ -2199,7 +2197,6 @@ window.CYRUS_DATA = {
       "cons": [
         "The market only has Miami at about 12 points (fewer team points, fewer scoring chances).",
         "He has not scored in 3 games this season.",
-        "He missed his team's last game, so his workload this week is less certain.",
         "Chicago allows 2.2 TDs a game, 13th-fewest in the league, middle of the pack; against the run they allow 108 rushing yards a game (13th-fewest in the league)."
       ],
       "history": [],
@@ -2313,12 +2310,11 @@ window.CYRUS_DATA = {
       "chance": 25,
       "verdict": "No call",
       "summary": "Cyrus gives Kendre Miller a 25% chance to score, which is below even money. Not a call this week.",
-      "take": "Why Kendre Miller is off the card: he missed his team's last game, so his workload this week is less certain, and he has 2 TDs in 6 games this season (0.33 a game). Matchup favors him: Carolina gives up 3.0 rushing-and-receiving TDs a game to backs, 6th-most in the league; against the run they allow 131 rushing yards a game (6th-most in the league). Cyrus has him below even money at 25%.",
+      "take": "Why Kendre Miller is off the card: he has 2 TDs in 6 games this season (0.33 a game), and his longer track record is thinner (0.27 TDs a game going back to last season). Matchup favors him: Carolina gives up 3.0 rushing-and-receiving TDs a game to backs, 6th-most in the league; against the run they allow 131 rushing yards a game (6th-most in the league). Cyrus has him below even money at 25%.",
       "pros": [
         "Carolina gives up 3.0 rushing-and-receiving TDs a game to backs, 6th-most in the league; against the run they allow 131 rushing yards a game (6th-most in the league)."
       ],
       "cons": [
-        "He missed his team's last game, so his workload this week is less certain.",
         "He has 2 TDs in 6 games this season (0.33 a game).",
         "His longer track record is thinner (0.27 TDs a game going back to last season).",
         "The market only has New Orleans at about 20 points (fewer team points, fewer scoring chances)."
