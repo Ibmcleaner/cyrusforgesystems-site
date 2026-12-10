@@ -488,6 +488,8 @@
       .public-run p{ margin:0; color:var(--on-navy-soft); font-size:1rem; }
       .btn-light{ background:#fff; color:var(--navy); font-size:1.05rem; padding:14px 26px; }
       .btn-light:hover{ background:#E3EFE8; }
+      .business-run{ border-left-color:var(--green-bright); }
+      .business-run .public-tag{ color:#7FD1A8; }
 
       /* ---------- dark-dominant palette ---------- */
       body{ background:var(--navy); }
@@ -555,6 +557,7 @@
           <a href="#picker">Start here</a>
           <a href="#services">What we build</a>
           <a href="#engines" data-analytics-event="engines_explore_click">Engines</a>
+          <a href="examples/index.html">Examples</a>
           <a href="#process">Process</a>
           <a href="#about">About</a>
           <a class="nav-cta-mobile" href="#contact" data-analytics-event="contact_click">Let's talk</a>
@@ -782,6 +785,15 @@
             </article>
           </div>
 
+          <div class="public-run business-run">
+            <div>
+              <span class="public-tag">On business data</span>
+              <h3>See our builds on ordinary business work</h3>
+              <p>A request tracker built two ways, a sales-versus-warehouse reconciliation run by the Consolidation Analyzer, and what we build in Google Sheets, Apps Script and code.</p>
+            </div>
+            <a class="btn btn-light" href="examples/index.html">See the business examples <span aria-hidden="true">→</span></a>
+          </div>
+
           <div class="public-run">
             <div>
               <span class="public-tag">Running in public</span>
@@ -927,7 +939,7 @@
       <div class="wrap footer-inner">
         <span>© 2026 Cyrus Forge Systems, LLC · Bedford, Texas</span>
         <span>Architected around your business. Built to last.</span>
-        <span><a href="cyrus/index.html" data-analytics-event="engines_explore_click">Cyrus engines</a> · <a href="mailto:contact@cyrusforgesystems.com" data-analytics-event="contact_click">Contact</a></span>
+        <span><a href="cyrus/index.html" data-analytics-event="engines_explore_click">Cyrus engines</a> · <a href="examples/index.html">Examples</a> · <a href="mailto:contact@cyrusforgesystems.com" data-analytics-event="contact_click">Contact</a></span>
       </div>
     </footer>
 

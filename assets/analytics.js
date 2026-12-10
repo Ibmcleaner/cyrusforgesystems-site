@@ -27,10 +27,10 @@
     return /^(?:www\.)?cyrusforgesystems\.com$/.test(host);
   }
   function safeSiteUrl(url) {
-    var knownAnchor = !url.hash || /^(?:#top|#picker|#services|#engines|#process|#about|#contact|#tools|#how|#research|#main|#example)$/.test(url.hash);
+    var knownAnchor = !url.hash || /^(?:#top|#picker|#services|#engines|#process|#about|#contact|#tools|#how|#research|#main|#example|#adjust|#reconcile|#stack)$/.test(url.hash);
     return url.protocol === 'https:' && !url.port && !url.username && !url.password &&
       safeCampaign(url.search) && knownAnchor &&
-      /^\/(?:index\.html|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(url.pathname) &&
+      /^\/(?:index\.html|examples\/(?:index\.html)?|cyrus\/(?:index\.html|nfl-predictor\/(?:index\.html)?|consolidation-analyzer\/(?:index\.html|results\/(?:index\.html)?)?)?)?$/.test(url.pathname) &&
       siteHost(url.hostname);
   }
   // A page guard alone is not a referrer guard. Fail closed for referrers
