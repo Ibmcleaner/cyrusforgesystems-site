@@ -11,6 +11,7 @@ The public site for [Cyrus Forge Systems, LLC](https://cyrusforgesystems.com), a
 | Page | Path | Purpose |
 |---|---|---|
 | Home | `index.html` | Services, how we work, about, contact |
+| Examples | `examples/index.html` | Business examples: a request tracker built two ways, a two-system reconciliation, and what we build |
 | Cyrus | `cyrus/index.html` | Our sports-analytics product line |
 | NFL Predictor | `cyrus/nfl-predictor/index.html` | This week's projections and the running accuracy record |
 
