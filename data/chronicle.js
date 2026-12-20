@@ -2,7 +2,7 @@
 window.CYRUS_CHRONICLE = {
  "season": 2026,
  "start_week": 8,
- "generated": "Sat Dec 19, 7:40 AM CT",
+ "generated": "Sun Dec 20, 7:40 AM CT",
  "label": "2026 Weeks 8-15",
  "core_tiers": [
   "STRONG",
@@ -723,12 +723,12 @@ window.CYRUS_CHRONICLE = {
    "official": true,
    "status": "partial",
    "rb": {
-    "logged": 13,
+    "logged": 12,
     "picks": 1,
     "wins": 1,
     "losses": 0,
     "voids": 0,
-    "pending": 12,
+    "pending": 11,
     "win_pct": 1.0,
     "expected_pct": 0.707,
     "core": {
@@ -742,23 +742,23 @@ window.CYRUS_CHRONICLE = {
      "expected_pct": 0.707
     },
     "slight": {
-     "logged": 7,
+     "logged": 6,
      "picks": 0,
      "wins": 0,
      "losses": 0,
      "voids": 0,
-     "pending": 7,
+     "pending": 6,
      "win_pct": null,
      "expected_pct": null
     }
    },
    "qb": {
-    "logged": 19,
+    "logged": 21,
     "picks": 1,
     "wins": 0,
     "losses": 1,
     "voids": 0,
-    "pending": 18,
+    "pending": 20,
     "win_pct": 0.0,
     "expected_pct": 0.526,
     "core": {
@@ -772,12 +772,12 @@ window.CYRUS_CHRONICLE = {
      "expected_pct": 0.526
     },
     "slight": {
-     "logged": 5,
+     "logged": 7,
      "picks": 0,
      "wins": 0,
      "losses": 0,
      "voids": 0,
-     "pending": 5,
+     "pending": 7,
      "win_pct": null,
      "expected_pct": null
     }
@@ -796,18 +796,25 @@ window.CYRUS_CHRONICLE = {
      "published": "manual",
      "pushed": "Fri Dec 18, 6:47 PM CT",
      "commit": "c42653a"
+    },
+    {
+     "logged": "Sat Dec 19, 6:47 PM CT",
+     "day": "Sat",
+     "published": "manual",
+     "pushed": "Sat Dec 19, 6:47 PM CT",
+     "commit": "0076e70"
     }
    ]
   }
  ],
  "totals": {
   "rb": {
-   "logged": 83,
+   "logged": 82,
    "picks": 64,
    "wins": 43,
    "losses": 21,
    "voids": 7,
-   "pending": 12,
+   "pending": 11,
    "win_pct": 0.671875,
    "expected_pct": 0.612625,
    "core": {
@@ -821,23 +828,23 @@ window.CYRUS_CHRONICLE = {
     "expected_pct": 0.6649411764705883
    },
    "slight": {
-    "logged": 40,
+    "logged": 39,
     "picks": 30,
     "wins": 19,
     "losses": 11,
     "voids": 3,
-    "pending": 7,
+    "pending": 6,
     "win_pct": 0.6333333333333333,
     "expected_pct": 0.5533333333333333
    }
   },
   "qb": {
-   "logged": 148,
+   "logged": 150,
    "picks": 130,
    "wins": 61,
    "losses": 69,
    "voids": 0,
-   "pending": 18,
+   "pending": 20,
    "win_pct": 0.46923076923076923,
    "expected_pct": 0.5604461538461539,
    "core": {
@@ -851,12 +858,12 @@ window.CYRUS_CHRONICLE = {
     "expected_pct": 0.5715157894736842
    },
    "slight": {
-    "logged": 40,
+    "logged": 42,
     "picks": 35,
     "wins": 10,
     "losses": 25,
     "voids": 0,
-    "pending": 5,
+    "pending": 7,
     "win_pct": 0.2857142857142857,
     "expected_pct": 0.5304
    }
@@ -865,12 +872,12 @@ window.CYRUS_CHRONICLE = {
  "last_week": {
   "week": 15,
   "rb": {
-   "logged": 13,
+   "logged": 12,
    "picks": 1,
    "wins": 1,
    "losses": 0,
    "voids": 0,
-   "pending": 12,
+   "pending": 11,
    "win_pct": 1.0,
    "expected_pct": 0.707,
    "core": {
@@ -884,23 +891,23 @@ window.CYRUS_CHRONICLE = {
     "expected_pct": 0.707
    },
    "slight": {
-    "logged": 7,
+    "logged": 6,
     "picks": 0,
     "wins": 0,
     "losses": 0,
     "voids": 0,
-    "pending": 7,
+    "pending": 6,
     "win_pct": null,
     "expected_pct": null
    }
   },
   "qb": {
-   "logged": 19,
+   "logged": 21,
    "picks": 1,
    "wins": 0,
    "losses": 1,
    "voids": 0,
-   "pending": 18,
+   "pending": 20,
    "win_pct": 0.0,
    "expected_pct": 0.526,
    "core": {
@@ -914,12 +921,12 @@ window.CYRUS_CHRONICLE = {
     "expected_pct": 0.526
    },
    "slight": {
-    "logged": 5,
+    "logged": 7,
     "picks": 0,
     "wins": 0,
     "losses": 0,
     "voids": 0,
-    "pending": 5,
+    "pending": 7,
     "win_pct": null,
     "expected_pct": null
    }
